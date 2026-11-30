@@ -1,5 +1,20 @@
 {
  "day": "2026-11-30",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 5.99,
+   "price": 5.99,
+   "price_obs": 160,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-11-30T23:24:28Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Masters - B28 - Prismatic Clash - Booster [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b28-prismatic-clash-booster-eng"
+  }
+ ]
 }
