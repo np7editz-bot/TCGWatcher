@@ -363,3 +363,35 @@ def test_send_uses_real_photo_for_short_texts(monkeypatch):
     assert tg.send("kort", photo="https://a/1.jpg", buttons=[[("x", "https://b")]], chat_id="1")
     assert calls[-1][0] == "sendPhoto" and calls[-1][1]["photo"] == "https://a/1.jpg" and "reply_markup" in calls[-1][1]
     assert tg.send("x" * 1500, photo="https://a/1.jpg", chat_id="1") and calls[-1][0] == "sendMessage"
+
+
+def test_real_buy_checks():
+    from tcgwatcher.alerts import real_buy_checks
+    buy = {"real": {"min_ratio": 0.85, "min_age_days": 28, "valuation": "cardmarket", "min_offers": 3, "max_per_set_per_month": 1, "games": ["dbfw", "dbs"]}}
+    s = {"code": "BT31", "published": "2026-07-03", "valuation": "cardmarket", "best_buy": {"ratio": 1.37, "offers": 4}}
+    checks, verdict = real_buy_checks("dbs", {"short": "Masters"}, s, buy)
+    assert all(c[0] for c in checks) and "Voldoet aan alle inkoopregels" in verdict
+    checks, verdict = real_buy_checks("riftbound", {"short": "Riftbound"}, dict(s, code="VEN"), buy)
+    assert [c[1] for c in checks if not c[0]] == ["Riftbound vrijgegeven"] and "Papiersignaal" in verdict
+    young = dict(s, published=__import__("datetime").date.today().isoformat())
+    assert not real_buy_checks("dbs", {"short": "Masters"}, young, buy)[0][1][0]
+
+
+def test_best_buy_ignores_gbp_shops_outliers_and_all_language_cardmarket_lows():
+    from tcgwatcher.build import best_buy
+    base = {"flags": [], "ev_eu_excl_saa": 151.0, "ebay_box": None, "box": {"eu": {"landed": 253.63, "median": 260, "landed_via": "zero", "url": "c", "n": 17}}}
+    s = dict(base, retail=[{"retailer": "totalcards", "currency": "GBP", "price": 74.13, "status": "in_stock", "kind": "box", "url": "t"},
+                           {"retailer": "fantasiacards", "currency": "EUR", "price": 99.0, "status": "in_stock", "kind": "box", "url": "f"}],
+             cm_box={"low": 149, "landed": 167, "trend": 202.4, "url": "m"})
+    b = best_buy(s, min_offers=3)
+    assert b["source"].startswith("CardTrader") and b["price"] == 253.63                       # GBP shop, €99 outlier and CM €149 all skipped
+    assert any(o["source"] == "Cardmarket" and o.get("indicative") and "andere taal" in o["note"] for o in b["options"])
+
+
+def test_real_slab_position_without_grade_does_not_crash(tmp_path, monkeypatch):
+    import yaml, tcgwatcher.paper as paper
+    monkeypatch.setattr(paper, "ROOT", tmp_path); (tmp_path / "config").mkdir()
+    yaml.safe_dump({"positions": [{"game": "dbfw", "kind": "slab", "code": "dbfw:FB05:FB05-120:SAA", "price": 900, "source": "eBay", "date": "2026-12-02"}]},
+                   open(tmp_path / "config" / "real_positions.yaml", "w"))
+    r = paper.real_positions()[0]
+    assert paper.value_now(r, {"games": {"dbfw": {}}}, None) == (None, None)

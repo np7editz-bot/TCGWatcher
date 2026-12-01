@@ -369,15 +369,24 @@ def best_buy(s, min_offers=3, cardmarket_buy=True):
         cm_opt = {"price": cmb["landed"], "source": "Cardmarket", "url": cmb["url"], "status": "in_stock", "n": 0,     # guide row ≠ listing count
                   "note": f"laagste aanbod €{cmb['low']:.2f} + ±€18 verzending" + (f" · 30d-verkopen €{cmb['avg30']:.0f}" if cmb.get("avg30") else "")}
         outlier = bool(cmb.get("trend")) and cmb["low"] < 0.5 * cmb["trend"]     # one damaged/mislisted copy: Origins low €69 vs trend €178
+        under = bool(cmb.get("trend")) and not outlier and cmb["low"] < 0.85 * cmb["trend"]
         if outlier:
             cm_opt["note"] += f" · uitschieter t.o.v. trend €{cmb['trend']:.0f}"; cm_opt["indicative"] = True
+        elif under:           # the guide's low covers ALL languages; > 15% under trend is usually a JP/CN copy (FB01 €149 vs trend €202)
+            cm_opt["note"] += f" · ver onder trend €{cmb['trend']:.0f} (mogelijk andere taal)"; cm_opt["indicative"] = True
         elif not cardmarket_buy:                # price guide mixes languages (JP/FR boxes far cheaper): comparison only, never the buy price
             cm_opt["note"] += " · alle talen, indicatie"; cm_opt["indicative"] = True
         if not cm_opt.get("indicative"):
             opts.append(cm_opt)
+    ref = (box_eu or {}).get("median") or (box_eu or {}).get("landed") or (cmb or {}).get("trend")
     for r in s.get("retail", []):
-        if r.get("price") and r["status"] in ("in_stock", "preorder") and r.get("kind", "box") == "box" and r["price"] >= 40:
-            opts.append({"price": r["price"], "source": r["retailer"], "url": r["url"], "status": r["status"], "n": 1})
+        if not (r.get("price") and r["status"] in ("in_stock", "preorder") and r.get("kind", "box") == "box" and r["price"] >= 40):
+            continue
+        if r.get("currency", "EUR") != "EUR":
+            continue          # UK shops: GBP prices, plus import VAT/duty to NL — never a buy price (Total Cards FB09 '74.13')
+        if ref and r["price"] < 0.6 * ref:
+            continue          # far under the marketplace: a mislisted pack/single or a placeholder, not a box price
+        opts.append({"price": r["price"], "source": r["retailer"], "url": r["url"], "status": r["status"], "n": 1})
     if not opts:
         return None
     opts.sort(key=lambda o: o["price"])
@@ -400,6 +409,7 @@ def retail_by_set(game_id, game=None):
     by = {}
     from .retail import set_code_of, kind_with_price, load_retailers
     enabled = {r["id"] for r in load_retailers()["retailers"] if r.get("enabled", True)}
+    currency = {r["id"]: r.get("currency", "EUR") for r in load_retailers()["retailers"]}
     for url, p in st["products"].items():
         if p.get("retailer") not in enabled:
             continue          # shop since disabled/untrusted: its old observations must not feed the page or best_buy
@@ -409,7 +419,8 @@ def retail_by_set(game_id, game=None):
         kind = kind_with_price(p.get("title") or "", url, p.get("price"))   # recomputed: the stored kind may predate a rule fix
         if kind not in ("box", "case") or not p.get("trusted"):
             continue          # only shops whose availability comes from their own API (Shopify/Woo) reach the page and best_buy
-        by.setdefault(code, []).append({"retailer": p["retailer"], "title": p["title"], "price": p.get("price"),
+        cur = currency.get(p["retailer"], "EUR")
+        by.setdefault(code, []).append({"retailer": p["retailer"], "currency": cur, "title": p["title"], "price": p.get("price"),
                                         "status": p["status"], "url": url, "seen": p["seen"], "kind": kind})
     for code in by:
         by[code].sort(key=lambda x: (x["status"] not in ("in_stock", "preorder"), x["price"] or 9e9))

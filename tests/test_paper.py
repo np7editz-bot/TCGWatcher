@@ -44,7 +44,7 @@ def test_report_values_with_same_yardstick(tmp_path, monkeypatch):
     md = paper.report("2026-11-01", L2, send=False)
     assert "| 🎯 boxen (koop) | 1/1 | €187 | €210 | +23 (+12.3%) | 1/1 |" in md
     assert "| ⚪ controlegroep | 1/1 | €168 | €150 | -18 (-10.7%) | 0/1 |" in md
-    assert "📈 raw kaarten | 1/1 | €63 | €81 | +18" in md and "de ratio voegt iets toe" in md
+    assert "📈 raw kaarten ≤ €500 | 1/1 | €63 | €81 | +18" in md and "de ratio voegt iets toe" in md
     assert (tmp_path / "docs" / "paper-2026-11.md").exists()
 
 

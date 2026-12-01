@@ -195,3 +195,18 @@ def test_only_bandai_naruto_card_game_messages():
           mk("Kayou Naruto Heaven Scroll Booster Box", 39.0), mk("NARUTO CARD GAME Booster Pack 01 Display (Bandai)", 99.0)]
     out = format_alerts(ts, first_run=False, latest={"games": {}})
     assert len(out) == 1 and "NARUTO CARD GAME Booster Pack 01" in out[0]["text"]
+
+
+def test_retail_uses_game_threshold_case_size_and_skips_young_ratio():
+    from tcgwatcher.retail import format_alerts
+    latest = {"games": {"riftbound": {"alerts": True, "box": {"case_boxes": 4}, "sets": [{"code": "VEN", "flags": [], "ev_eu_excl_saa": 112.0}]},
+                        "dbs": {"alerts": True, "box": {"case_boxes": 12}, "sets": [{"code": "BT32", "flags": ["young"], "ev_eu_excl_saa": 213.0}]}}}
+    mk = lambda title, price, kind: {"trusted": True, "retailer": "fantasiacards", "title": title, "url": "https://f/" + title.replace(" ", "-"),
+                                     "price": price, "status": "in_stock", "kind": "new_listing", "product_kind": kind}
+    buy = {"threshold": 0.8, "near": 0.7, "threshold_by_game": {"riftbound": 0.9, "dbs": 0.85}}
+    out = format_alerts([mk("Riftbound Vendetta Booster Display Case", 480.0, "case"), mk("Dragon Ball Masters B32 Chromatic Ascension Display", 150.0, "box")],
+                        first_run=False, latest=latest, buy=buy)
+    ven = next(o["text"] for o in out if "VEN" in o["text"])
+    assert "Ratio <b>0.93</b>" in ven and "drempel 0.9" in ven                     # 480 / 4 boxes, Riftbound threshold
+    bt = next(o["text"] for o in out if "BT32" in o["text"])
+    assert "Indicatie" in bt and "Ratio <b>" not in bt                              # young: no 'koopwaardig' ratio

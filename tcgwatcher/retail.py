@@ -54,7 +54,7 @@ KIND_SINGLE = re.compile(r"(\b(FB|SB|ST|FS|BT|BE|SD|EB)\d{2}-\d{3}[a-z]?\b|\b\d{
 KIND_DECK = re.compile(r"(starter|\bdeck\b)", re.I)
 KIND_PACK = re.compile(r"(booster\s*pack|\bpacks?\b|sleeved|blister|\bbooster\b)", re.I)
 KIND_OTHER = re.compile(r"(sleeves?\b|playmat|promo|binder|bundle|lot\b|collector'?s?\b|\b[A-Z]{1,2}\d{2}-C\b|mystery|pre-?release"
-                        r"|proving grounds|jumbo|\bkit\b|gift box|box set|vault|showdown|chin[oe]s?e?\b|\bchino\b|acrylic)", re.I)   # not a booster box
+                        r"|proving grounds|jumbo|\bkit\b|gift box|box set|vault|showdown|chin[oe]s?e?\b|\bchino\b|acrylic|card\s*case|deck\s*case|storage)", re.I)   # not a booster box
 # English market only: Japanese-language product is a different market (and much cheaper) → never a box/case for us
 LANG_JP = re.compile(r"(\[\s*j[ap]\s*\]|\bjp\b|japan(ese|isch|s)?\b|\bjap\b|日本|-jp(-|$)|\(jp\))", re.I)
 
@@ -386,13 +386,16 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
                          f"{len({t['retailer'] for t in transitions})} shops. Vanaf nu meld ik alleen koopwaardige voorraad en pre-orders.", "buttons": None}]
     import re as _re
     buy = buy or {"threshold": 0.8, "near": 0.7}
-    sets, silent = {}, set()
+    sets, silent, game_of = {}, set(), {}
     if latest:
-        for g in latest.get("games", {}).values():
+        for gid, g in latest.get("games", {}).items():
             for st in g.get("sets", []):
                 sets[st["code"]] = st
+                game_of[st["code"]] = (gid, g)
                 if not g.get("alerts", True):
                     silent.add(st["code"])                 # silent game (Masters): no retail messages either
+    thr_by = buy.get("threshold_by_game") or {}
+    currency = {r["id"]: r.get("currency", "EUR") for r in load_retailers()["retailers"]}
     out = []
     enabled = {r["id"] for r in load_retailers()["retailers"] if r.get("enabled", True)}
     for t in transitions:
@@ -416,26 +419,33 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
         code = set_code_of(t.get("title"), t["url"])
         if code and (code in muted or code in silent):
             continue
+        if currency.get(t.get("retailer"), "EUR") != "EUR":
+            continue                                   # UK shops (GBP, import VAT): never a buy message
         st = None if naruto else sets.get(code)
+        gid, gd = game_of.get(code, (None, {}))
+        thr = thr_by.get(gid, buy["threshold"])        # same per-game threshold as the KOOP signal
+        case_n = (gd.get("box") or {}).get("case_boxes") or 12
         ratio = None
-        if st and st.get("ev_eu_excl_saa") and "no_cards" not in st["flags"]:
-            per_box = t["price"] / 12 if t.get("product_kind") == "case" else t["price"]
+        if st and st.get("ev_eu_excl_saa") and "no_cards" not in st["flags"] and "young" not in st["flags"]:
+            per_box = t["price"] / case_n if t.get("product_kind") == "case" else t["price"]
             ratio = st["ev_eu_excl_saa"] / per_box
             if ratio < buy["near"] or any(f in st["flags"] for f in ("manga", "story", "low_coverage")):
                 continue          # buyable, but not worth a message
-            if cheaper and ratio < buy["threshold"]:
+            if cheaper and ratio < thr:
                 continue
         elif cheaper:
             continue              # price drop on an unscored set: not actionable
         proxy = (st or {}).get("ev_proxy") if ratio is None else None
+        if ratio is None and st and "young" in st["flags"] and st.get("ev_eu_excl_saa") and not proxy:
+            proxy = {"ev": st["ev_eu_excl_saa"], "from": ["eerste verkopen (set < 4 weken)"], "low": st["ev_eu_excl_saa"], "high": st["ev_eu_excl_saa"]}
         label = {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]] if becomes_buyable else "📉 GOEDKOPER"
         if naruto:
             label = "🍥 NARUTO · " + label
         price = f"€{t['price']:.2f}".replace(".", ",")
         old = f" (was €{t['old_price']:.2f})".replace(".", ",") if cheaper and t.get("old_price") else ""
-        per_box = t["price"] / 12 if t.get("product_kind") == "case" else t["price"]
+        per_box = t["price"] / case_n if t.get("product_kind") == "case" else t["price"]
         if ratio is not None:
-            verdict = f"Ratio <b>{ratio:.2f}</b> → {'koopwaardig' if ratio >= buy['threshold'] else 'bijna koopwaardig'} (hits €{st['ev_eu_excl_saa']:.0f} per box)"
+            verdict = f"Ratio <b>{ratio:.2f}</b> → {'koopwaardig' if ratio >= thr else 'bijna koopwaardig'} (hits €{st['ev_eu_excl_saa']:.0f} per box, drempel {thr})"
         elif proxy:
             verdict = (f"Nog geen kaartenlijst. <b>Indicatie</b> op basis van {', '.join(proxy['from'])}: EV ~€{proxy['ev']:.0f} per box "
                        f"(spreiding €{proxy['low']:.0f}–€{proxy['high']:.0f}) → ratio ~<b>{proxy['ev'] / per_box:.2f}</b>.\n"

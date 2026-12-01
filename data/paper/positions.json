@@ -37,7 +37,8 @@
    "price": 399.95,
    "ratio_then": 0.426,
    "source": "collgamers",
-   "status": "open"
+   "status": "void",
+   "void_reason": "2026-12-01: shop price never moves, so it measured nothing; control is priced at CardTrader/Cardmarket from December"
   },
   {
    "code": "FB10",
@@ -63,7 +64,8 @@
    "price": 185.0,
    "ratio_then": 0.586,
    "source": "breakthecase",
-   "status": "open"
+   "status": "void",
+   "void_reason": "2026-12-01: shop price never moves, so it measured nothing; control is priced at CardTrader/Cardmarket from December"
   },
   {
    "code": "SB02",
@@ -90,7 +92,8 @@
    "price": 85.0,
    "ratio_then": 0.633,
    "source": "cardcollector",
-   "status": "open"
+   "status": "void",
+   "void_reason": "2026-12-01: shop price never moves, so it measured nothing; control is priced at CardTrader/Cardmarket from December"
   },
   {
    "code": "SB01",
@@ -169,7 +172,8 @@
    "price": 450.0,
    "ratio_then": 0.229,
    "source": "breakthecase",
-   "status": "open"
+   "status": "void",
+   "void_reason": "2026-12-01: shop price never moves, so it measured nothing; control is priced at CardTrader/Cardmarket from December"
   },
   {
    "code": "ST01",
@@ -659,8 +663,9 @@
    "price": 85.0,
    "ratio_then": 0.569,
    "source": "cardcollector",
-   "status": "open",
-   "valuation": "cardmarket"
+   "status": "void",
+   "valuation": "cardmarket",
+   "void_reason": "2026-12-01: shop price never moves, so it measured nothing; control is priced at CardTrader/Cardmarket from December"
   },
   {
    "code": "FB05",
