@@ -103,7 +103,9 @@ def main(argv=None):
                 month = dt.date.today().strftime("%Y-%m")
                 older = any(p["status"] == "open" and p["opened"][:7] < month for p in _load()["positions"])
                 if older and not (ROOT / "docs" / f"paper-{month}.md").exists():
-                    paper_report(day, latest, send=not a.no_send)
+                    # named after the month the report is FOR (today), not the data day: on 1 Dec the data day is
+                    # 30 Nov, and naming by it overwrote the November report (2026-12-01)
+                    paper_report(dt.date.today().isoformat(), latest, send=not a.no_send)
     if a.step == "paper":
         from .paper import report as paper_report
         from .build import LATEST
