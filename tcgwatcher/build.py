@@ -114,6 +114,7 @@ def build(day, quality=None):
             # chain is per card. `valuation` tells how much of the set rests on Cardmarket sales; US EV stays as reference.
             s["ev_us_excl_saa"] = s["ev_eu_excl_saa"]
             s["ev_cm_excl_saa"], s["cm_coverage"] = ev_cm(s, cards, rate) if g.get("eu_sources") else (None, "0/0")
+            s["ev_lottery_eu"] = ev_lottery_eu(s, cards, rate) if g.get("eu_sources") else None
             cov_n, cov_t = (int(x) for x in s["cm_coverage"].split("/"))
             if s["ev_cm_excl_saa"] is not None and cov_t:
                 s["ev_eu_excl_saa"] = s["ev_cm_excl_saa"]
@@ -296,6 +297,28 @@ def pack_bundles(g, sets, products, eu, landed_cfg, fx, cm_bundles=None, cm_card
                     "note": f"EV = packs × (set-EV excl. loterij ÷ {ppb}) + geprijsde promo's; sleeves/runes/doos niet meegeteld",
                     "contents": sorted(items, key=lambda x: -(x["price_eur"] or 0))})
     return out
+
+
+def ev_lottery_eu(s, cards, rate):
+    """Expected value per box of the LOTTERY classes (Signatures, Ultimates, ★★ …) on the same EU chain as ev_cm. The
+    composition's own lottery EV used TCGplayer × rate, about 2× Cardmarket for Riftbound signatures (Kai'Sa SIG: TCGplayer
+    $3,131 vs Cardmarket €1,100, 2026-12-01). Used for 'box openen' in the monthly report and the page; never in the buy ratio."""
+    ev = 0.0
+    for cid, comp in s["composition"].items():
+        if not comp.get("lottery"):
+            continue
+        prices = []
+        for c in cards:
+            if c["set"] != s["code"] or c["class"] != cid:
+                continue
+            cm = c.get("cm") or {}
+            v = cm.get("avg30") or cm.get("avg7") or cm.get("trend") or ((c.get("eu") or {}).get("low") or 0) * ASK_TO_SALE \
+                or (c["price"] * rate if c.get("price") is not None else None)
+            if v:
+                prices.append(v)
+        if prices:
+            ev += comp["est"] * (sum(prices) / len(prices))
+    return round(ev, 2)
 
 
 def ev_cm(s, cards, rate):
