@@ -205,10 +205,68 @@ def report(day, latest=None, send=True):
         verdict = (f"Koopsignalen {box_pct:+.1f}% vs controlegroep {ctl_pct:+.1f}% → "
                    + ("de ratio voegt iets toe." if box_pct > ctl_pct + 2 else "geen aantoonbaar voordeel; drempel/EV-schatting herzien."))
         lines += ["", f"**Oordeel:** {verdict}"]; tg.append(verdict)
+    gname = {"dbfw": "Fusion World", "dbs": "Masters", "riftbound": "Riftbound", "naruto": "Naruto"}
+    # per game: which kind works where (Riftbound boxes and DBS boxes behave differently)
+    pg = {}
+    for p, v, pnl, ev_now in rows:
+        if v is None:
+            continue
+        t = pg.setdefault(p.get("game", "dbfw"), {}).setdefault(p["kind"], {"cost": 0.0, "value": 0.0, "n": 0, "wins": 0})
+        t["cost"] += p["price"]; t["value"] += v; t["n"] += 1; t["wins"] += pnl > 0
+    lines += ["", "## Per game", "", "| game | soort | posities | kostprijs | waarde nu | P&L | winnaars |", "|---|---|---|---|---|---|---|"]
+    for gid in sorted(pg):
+        for k in ("real", "box", "control", "raw", "slab"):
+            t = pg[gid].get(k)
+            if t:
+                pct = (t["value"] - t["cost"]) / t["cost"] * 100 if t["cost"] else 0
+                lines.append(f"| {gname.get(gid, gid)} | {label[k]} | {t['n']} | €{t['cost']:.0f} | €{t['value']:.0f} | {t['value'] - t['cost']:+.0f} ({pct:+.1f}%) | {t['wins']}/{t['n']} |")
+    # sealed vs opened: what would the same boxes be worth opened today (hits + lottery on Cardmarket, × realisation)
+    REAL = 0.8                                           # selling singles: fees, shipping, unsold commons
+    so, tg_open = [], {}
+    for p, v, pnl, ev_now in rows:
+        if p["kind"] not in ("box", "real") or (p["kind"] == "real" and p.get("real_kind", "box") != "box"):
+            continue
+        st = next((x for x in latest["games"].get(p.get("game", "dbfw"), {}).get("sets", []) if x["code"] == p["code"]), None)
+        if not st or not st.get("ev_eu_excl_saa"):
+            continue
+        opened = (st["ev_eu_excl_saa"] + (st.get("ev_lottery_eu") or 0)) * REAL
+        so.append(f"| {gname.get(p.get('game', 'dbfw'))} | {p['code']} | €{p['price']:.0f} | {'—' if v is None else f'€{v:.0f}'} | €{st['ev_eu_excl_saa']:.0f} + €{st.get('ev_lottery_eu') or 0:.0f} → €{opened:.0f} | "
+                  + ("sealed" if (v or 0) >= opened else "openen") + " |")
+        t = tg_open.setdefault(p.get("game", "dbfw"), {"cost": 0.0, "sealed": 0.0, "open": 0.0})
+        t["cost"] += p["price"]; t["sealed"] += v or 0; t["open"] += opened
+    if so:
+        lines += ["", "## Box sealed houden of openen?", "",
+                  f"Openen = hits + loterij (Signature/Ultimate/★★, gemiddeld per box) op Cardmarket-verkopen × {REAL} (fees, verzending, onverkochte kaarten). "
+                  "Loterij middelt pas uit over meerdere boxen.", "",
+                  "| game | set | koop | sealed nu | open: hits + loterij → netto | beter |", "|---|---|---|---|---|---|"] + so
+        for gid, t in tg_open.items():
+            best = "sealed houden" if t["sealed"] >= t["open"] else "openen"
+            lines.append(f"\n**{gname.get(gid, gid)}:** kost €{t['cost']:.0f} · sealed €{t['sealed']:.0f} ({(t['sealed'] - t['cost']) / t['cost'] * 100:+.1f}%) · "
+                         f"open €{t['open']:.0f} ({(t['open'] - t['cost']) / t['cost'] * 100:+.1f}%) → {best}")
+            tg.append(f"{gname.get(gid, gid)}: sealed {(t['sealed'] - t['cost']) / t['cost'] * 100:+.1f}% · openen {(t['open'] - t['cost']) / t['cost'] * 100:+.1f}%")
+    # slab chances sent on Telegram: still profitable today?
+    sent = store.read_json(store.state_path("alerts"), {}).get("sent_slabs", {})
+    gs = {f"{gid}:{x['key']}": x for gid, g in latest["games"].items() for x in g.get("grade_signals", [])}
+    if sent:
+        per = {}
+        for k, v0 in sent.items():
+            gid = k.split(":")[0]
+            now = gs.get(k)
+            t = per.setdefault(gid, {"n": 0, "still": 0, "net0": 0.0, "net1": 0.0})
+            t["n"] += 1; t["net0"] += v0.get("net") or 0
+            if now:
+                t["still"] += 1; t["net1"] += now["net"]
+        lines += ["", "## Slab-kansen (verstuurd op Telegram)", "",
+                  "Netto = verwachte opbrengst na grading en fees min rawprijs (vraagprijzen, aanname 40% PSA 10). 'Nog rendabel' = vandaag nog ≥ €50 netto.", "",
+                  "| game | gemeld | nog rendabel | gem. netto toen | gem. netto nu (rendabele) |", "|---|---|---|---|---|"]
+        for gid, t in sorted(per.items()):
+            lines.append(f"| {gname.get(gid, gid)} | {t['n']} | {t['still']} ({t['still'] / t['n']:.0%}) | €{t['net0'] / t['n']:.0f} | "
+                         + (f"€{t['net1'] / t['still']:.0f}" if t["still"] else "—") + " |")
+            tg.append(f"Slabs {gname.get(gid, gid)}: {t['still']}/{t['n']} nog rendabel")
     lines += ["", "## Posities", "", "| soort | set/kaart | geopend | koop € | bron | nu € | P&L | EV toen → nu |", "|---|---|---|---|---|---|---|---|"]
     for p, v, pnl, ev_now in sorted(rows, key=lambda r: (r[0]["kind"], r[0]["opened"])):
         ev = f"€{p['ev_then']:.0f} → €{ev_now:.0f}" if p.get("ev_then") is not None and ev_now is not None else "—"
-        lines.append(f"| {p['kind']} | {p['code']} {p['name'][:40]} | {p['opened']} | {p['price']:.0f} | {p['source']} | {v if v is None else f'{v:.0f}'} | {'—' if pnl is None else f'{pnl:+.0f}'} | {ev} |")
+        lines.append(f"| {p['kind']} · {gname.get(p.get('game', 'dbfw'), '')} | {p['code']} {p['name'][:40]} | {p['opened']} | {p['price']:.0f} | {p['source']} | {v if v is None else f'{v:.0f}'} | {'—' if pnl is None else f'{pnl:+.0f}'} | {ev} |")
     lines += ["", "## Wat bijstellen", "", "- Boxen die onder aankoop staan: was de EU-prijs te hoog ingeschat (verzending) of daalde de markt (aanbod na release)?",
               "- EV toen → nu: zakt de EV structureel na de eerste weken, dan is de koopdrempel bij jonge sets te laag.",
               "- Raw kaarten: stijgers zijn kandidaten voor een echte test-inzending (gem-rate meten)."]
