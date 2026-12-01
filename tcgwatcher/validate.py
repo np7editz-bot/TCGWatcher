@@ -5,6 +5,7 @@ status: ok | warn | fail
 - warn  → published, but the page shows the warnings and the report lists them.
 Checks are deliberately simple and explainable; every finding carries the ids needed to look it up at the source.
 """
+import datetime as dt
 from collections import Counter
 from statistics import median
 from .config import load_games
@@ -76,8 +77,15 @@ def validate(day):
             if all(p.presale for p in hits):
                 continue
             cov = sum(1 for p in hits if p.price_src == "market") / len(hits)
+            pub = (meta.get("published") or "")[:10]
+            try:
+                fresh = bool(pub) and (dt.date.fromisoformat(day) - dt.date.fromisoformat(pub)).days < 21
+            except ValueError:
+                fresh = False
             if cov < 0.5:
-                findings.append(_f("warn", "low_market_coverage", f"{code}: only {cov:.0%} of {len(hits)} hit cards have a market price"))
+                # a set out for < 3 weeks has few sales yet (BT32, 27 Nov): expected, not a data problem — the set's own
+                # low_coverage flag already keeps it out of buy signals
+                findings.append(_f("info" if fresh else "warn", "low_market_coverage", f"{code}: only {cov:.0%} of {len(hits)} hit cards have a market price"))
         # 6. day-over-day: a set that lost >20% of its products or price rows vs the previous day → fail (source glitch)
         days = store.list_price_days(cat)
         prev = [d for d in days if d < day]
@@ -91,8 +99,8 @@ def validate(day):
         status = "ok"
         if any(f["level"] == "fail" for f in findings):
             status = "fail"
-        elif findings:
-            status = "warn"
+        elif any(f["level"] == "warn" for f in findings):
+            status = "warn"                            # info findings (e.g. a fresh set without sales yet) keep 'ok'
         report["games"][gid] = {"status": status, "findings": findings,
                                 "products": len(prods), "priced": sum(1 for p in prods if p.price is not None),
                                 "market_priced": sum(1 for p in prods if p.price_src == "market")}
