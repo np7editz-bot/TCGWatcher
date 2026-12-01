@@ -113,7 +113,7 @@ def run(day, quality=None, send=True):
             for pos, s in enumerate(ranked, 1):
                 key = f"buy:{gid}:{s['code']}"
                 bb = s.get("best_buy")
-                if not bb or set(s["flags"]) & set(cfg.get("exclude_flags", [])) or "presale" in s["flags"] or s["code"] in muted:
+                if not bb or set(s["flags"]) & set(cfg.get("exclude_flags", [])) or "presale" in s["flags"] or s["code"] in muted or "ALL" in muted:
                     state["active"].pop(key, None)
                     continue
                 ratio = bb["ratio"] or 0
@@ -131,6 +131,10 @@ def run(day, quality=None, send=True):
             for b in gdata.get("bundles", []):
                 if b.get("kind") != "packs" or not b.get("buy") or not b.get("ratio"):
                     continue
+                if b.get("presale") or b.get("code") in muted or "ALL" in muted:
+                    continue                                # not released yet (young by definition) or muted
+                if b["buy"]["source"] == "Cardmarket" and not gdata.get("cardmarket_box_buy", True):
+                    continue                                # all-language Cardmarket low (Riftbound has a Chinese edition)
                 key = f"buy_bundle:{gid}:{b.get('code') or b['name']}"
                 if b["ratio"] < buy["threshold"] or b["priced"] < b["n"] - 1:      # at most one unpriced part (the promo)
                     state["active"].pop(key, None)
@@ -251,6 +255,35 @@ def run(day, quality=None, send=True):
     return msgs
 
 
+def real_buy_checks(gid, gdata, s, buy):
+    """The rules for a REAL purchase (config buy.real; plan 2026-11 §2, review 2026-12) checked on this set, so a KOOP message
+    says at once whether it is a real buy or a paper signal. Returns ([(ok, label)], verdict line)."""
+    import datetime as dt
+    from .paper import real_positions
+    r = buy.get("real") or {}
+    bb = s["best_buy"]
+    day = dt.date.today()
+    try:
+        age = (day - dt.date.fromisoformat((s.get("published") or "")[:10])).days
+    except ValueError:
+        age = None
+    month = day.strftime("%Y-%m")
+    held = sum(1 for p in real_positions() if p.get("game") == gid and p.get("code") == s["code"] and str(p.get("opened", ""))[:7] == month)
+    checks = [
+        ((bb.get("ratio") or 0) >= r.get("min_ratio", 0.85), f"ratio ≥ {r.get('min_ratio', 0.85)}"),
+        (age is not None and age >= r.get("min_age_days", 28), f"≥ {r.get('min_age_days', 28) // 7} wk uit" + (f" ({age} d)" if age is not None else "")),
+        (s.get("valuation") == r.get("valuation", "cardmarket"), "Cardmarket-waardering"),
+        ((bb.get("offers") or 0) >= r.get("min_offers", 3) and not bb.get("indicative"), f"≥ {r.get('min_offers', 3)} aanbieders"),
+        (held < r.get("max_per_set_per_month", 1), "nog geen box deze maand"),
+        (gid in r.get("games", []), f"{gdata.get('short', gid)} vrijgegeven"),
+    ]
+    if all(c[0] for c in checks):
+        verdict = "🟢 <b>Voldoet aan alle inkoopregels</b> → echte aankoop mag (max 1 box per set per maand; zet hem in real_positions.yaml)"
+    else:
+        verdict = "📝 <b>Papiersignaal</b> — niet alle inkoopregels gehaald:"
+    return checks, verdict
+
+
 def buy_card(gid, gdata, s, pos, n, buy, again=False):
     bb = s["best_buy"]
     comp = s["composition"]
@@ -266,10 +299,13 @@ def buy_card(gid, gdata, s, pos, n, buy, again=False):
     if ind:
         where += "\n" + "\n".join(f"<i>◦ Cardmarket €{o['price']:.0f} — indicatie ({'uitschieter' if 'uitschieter' in o.get('note', '') else 'alle talen'})</i>" for o in ind[:1])
     us = f" · US-ratio {s['ratio_excl_saa']:.2f}" if s.get("ratio_excl_saa") is not None else ""
-    head = "🎯 <b>KOOP" + (" · goedkoper geworden" if again else "") + f" · {s['code']} {s['name']}</b>"
+    checks, verdict = real_buy_checks(gid, gdata, s, buy)
+    ok = all(c[0] for c in checks)
+    head = ("🟢" if ok else "🎯") + " <b>KOOP" + (" · goedkoper geworden" if again else "") + f" · {s['code']} {s['name']}</b>"
     txt = (f"{head}\n"
            f"Hits per box <b>€{s['ev_eu_excl_saa']:.0f}</b> / box vanaf <b>€{bb['price']:.0f}</b> → ratio <b>{bb['ratio']:.2f}</b> (drempel {buy['threshold']})\n"
-           f"#{pos} van {n}{us}\n\n"
+           f"#{pos} van {n}{us}\n"
+           f"{verdict}\n" + "  ".join(("✅ " if c[0] else "❌ ") + c[1] for c in checks) + "\n\n"
            f"🛒 <b>Waar kopen</b> ({bb.get('offers', '?')} EU-listings)\n{where}\n\n"
            f"Samenstelling: {compo}\n"
            + (f"Box openen: hits €{s['ev_eu_excl_saa']:.0f} + loterij (Signature/Ultimate/★★) gemiddeld €{s['ev_lottery_eu']:.0f} per box"

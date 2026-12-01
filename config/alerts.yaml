@@ -3,10 +3,19 @@
 buy:
   threshold: 0.80          # buy signal when EV€ of hits (excl. ★★) ÷ best EU buy price ≥ this
   threshold_by_game:       # games whose pull rates are still assumptions get a wider margin (review 2026-11-01)
-    dbs: 0.90
-    riftbound: 0.90
+    dbs: 0.85              # December review: Masters boxes +23% vs control 0% (BT29, BT30 winners) → 0.90 → 0.85
+    riftbound: 0.90        # December review: boxes −3%, control −5% → too little evidence, stays 0.90
+  real:                    # rules for a REAL purchase (plan 2026-11, review 2026-12); each KOOP message checks them
+    min_ratio: 0.85
+    min_age_days: 28
+    valuation: cardmarket
+    min_offers: 3
+    max_per_set_per_month: 1
+    games: [dbfw, dbs]     # games cleared for real buys; Riftbound stays paper until a month with boxes ≥ control
   rearm_improvement: 0.10  # alert again within an episode when the best price drops ≥10%
   near: 0.70               # retail restock/pre-order messages only for sets with ratio ≥ this (or unreleased sets)
+paper:
+  raw_max_eur: 500         # December review: 9 raw positions > €500 made up 77% of raw cost and −€1,300 of its loss (thin asks)
 eu_landed:                 # what a CardTrader box really costs you (listing price excludes shipping/fees)
   zero_fee_eur: 6          # CardTrader Zero: one fixed fee per order (hub shipping + service)
   seller_shipping_eur: 15  # non-Zero seller ships himself: typical sealed-box shipping within the EU (seen €10–36)

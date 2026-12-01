@@ -36,8 +36,24 @@ def real_positions():
         kind = r.get("kind", "box")
         out.append({"kind": "real", "real_kind": kind, "game": r.get("game", "dbfw"), "key": f"real:{i}:{r.get('code')}",
                     "code": r.get("code"), "name": r.get("note") or r.get("code"), "price": float(r.get("price") or 0),
-                    "source": r.get("source") or "", "opened": str(r.get("date") or ""), "status": "open", "valuation": "cardmarket"})
+                    "source": r.get("source") or "", "opened": str(r.get("date") or ""), "status": "open", "valuation": "cardmarket",
+                    "grade": r.get("grade")})
     return out
+
+
+def cheapest_raw(g, key):
+    """Cheapest EU raw buy for a card, all-in (same options as the slab alert: CardTrader (Zero) / eBay / Cardmarket)."""
+    c = next((c for c in g.get("cards", []) if c["key"] == key), None) or {}
+    opts = []
+    eu = c.get("eu") or {}
+    if eu.get("low"):
+        z = eu.get("zero_low")
+        opts.append((z + 6) if z and z + 6 <= eu["low"] + 5 else eu["low"] + 5)
+    if (c.get("raw_ebay") or {}).get("low"):
+        opts.append(c["raw_ebay"]["low"])
+    if (c.get("cm") or {}).get("low"):
+        opts.append(c["cm"]["low"] + 5)
+    return min(opts) if opts else None
 
 
 def _save(doc):
@@ -90,6 +106,8 @@ def open_positions(day, latest, msgs, active_buy=()):
             price, src = round(c["price"] * latest["fx"]["usd_eur"], 2), "TCGplayer market (raw)"
         else:
             continue
+        if price > (cfg.get("paper") or {}).get("raw_max_eur", 500):
+            continue                                 # thin markets above this: asking prices swing, the position measures noise
         add({"kind": "raw", "game": gid, "key": sg["key"], "code": sg["set"], "name": f"{sg['name']} {sg['number']} {sg['class']}",
              "price": price, "source": src, "tcg_then": sg["raw_eur"], "psa10_then": sg["top_median"], "net_then": sg["net"]})
       for x in g.get("slab_signals", [])[:5]:
@@ -103,8 +121,14 @@ def open_positions(day, latest, msgs, active_buy=()):
             # the control group must be the same universe the KOOP rule picks from: sets it could have chosen but did not
             if code in buy_codes or not s.get("best_buy") or (set(s["flags"]) & excl) or "presale" in s["flags"] or s["best_buy"].get("thin"):
                 continue
-            add({"kind": "control", "game": gid, "key": f"control:{gid}:{code}:{month}", "code": code, "name": s["name"], "price": s["best_buy"]["price"],
-                 "source": s["best_buy"]["source"], "ev_then": s["ev_eu_excl_saa"], "ratio_then": s["best_buy"]["ratio"],
+            # control at a MARKETPLACE price: a shop's fixed price never moves (FB07 €400 collgamers, FB06 €450 breakthecase),
+            # so it measured nothing and pulled the control average to 0
+            mk = [o for o in s["best_buy"].get("options") or [s["best_buy"]] if o.get("source", "").startswith(("CardTrader", "Cardmarket")) and not o.get("indicative")]
+            if not mk:
+                continue
+            o = min(mk, key=lambda x: x["price"])
+            add({"kind": "control", "game": gid, "key": f"control:{gid}:{code}:{month}", "code": code, "name": s["name"], "price": o["price"],
+                 "source": o["source"], "ev_then": s["ev_eu_excl_saa"], "ratio_then": round(s["ev_eu_excl_saa"] / o["price"], 3) if o["price"] else None,
                  "valuation": s.get("valuation", "tcgplayer")})
     if added:
         _save(doc)
@@ -134,6 +158,10 @@ def value_now(pos, latest, ebay_doc):
         pos = dict(pos, kind={"box": "box", "raw": "raw", "slab": "slab"}.get(pos.get("real_kind"), "box"))
         if pos["kind"] == "raw":
             pos["key"] = pos["code"]                   # a raw purchase names the card key
+        if pos["kind"] == "slab":
+            if not pos.get("grade"):
+                return None, None                      # a real slab needs `grade:` in real_positions.yaml to be valued
+            pos["card_key"], pos["key"] = pos["code"], f"{pos['code']}:{pos['grade']}"
     if pos["kind"] in ("box", "control"):
         s = next((s for s in g.get("sets", []) if s["code"] == pos["code"]), None)
         if not s:
@@ -169,9 +197,14 @@ def report(day, latest=None, send=True):
     if not pos:
         log.info("paper: no open positions")
         return None
+    from .config import load_alerts
+    acfg = load_alerts()
+    cap = (acfg.get("paper") or {}).get("raw_max_eur", 500)
     rows, tot = [], {}
     for p in pos:
-        v, ev_now = value_now(p, latest, eb)
+        if p["kind"] == "raw" and p["price"] > cap:
+            p = dict(p, kind="raw_big")                  # opened before the December cap: reported apart, no longer opened
+        v, ev_now = value_now(dict(p, kind="raw") if p["kind"] == "raw_big" else p, latest, eb)
         pnl = (v - p["price"]) if v is not None else None
         t = tot.setdefault(p["kind"], {"cost": 0.0, "value": 0.0, "n": 0, "wins": 0, "unknown": 0})
         t["n"] += 1
@@ -187,8 +220,9 @@ def report(day, latest=None, send=True):
              "Posities zonder prijs bij hun bron vandaag tellen niet mee in kosten én waarde.", "",
              "| soort | posities | kostprijs | waarde nu | P&L | winnaars |", "|---|---|---|---|---|---|"]
     tg = [f"📒 <b>Paper-portfolio · {day}</b>"]
-    label = {"box": "🎯 boxen (koop)", "control": "⚪ controlegroep", "raw": "📈 raw kaarten", "slab": "🏆 slabs", "real": "💰 echt ingekocht"}
-    for k in ("real", "box", "control", "raw", "slab"):
+    label = {"box": "🎯 boxen (koop)", "control": "⚪ controlegroep", "raw": f"📈 raw kaarten ≤ €{cap}", "raw_big": f"📈 raw > €{cap} (oud, niet meer geopend)",
+             "slab": "🏆 slabs", "real": "💰 echt ingekocht"}
+    for k in ("real", "box", "control", "raw", "raw_big", "slab"):
         t = tot.get(k)
         if not t:
             continue
@@ -215,13 +249,14 @@ def report(day, latest=None, send=True):
         t["cost"] += p["price"]; t["value"] += v; t["n"] += 1; t["wins"] += pnl > 0
     lines += ["", "## Per game", "", "| game | soort | posities | kostprijs | waarde nu | P&L | winnaars |", "|---|---|---|---|---|---|---|"]
     for gid in sorted(pg):
-        for k in ("real", "box", "control", "raw", "slab"):
+        for k in ("real", "box", "control", "raw", "raw_big", "slab"):
             t = pg[gid].get(k)
             if t:
                 pct = (t["value"] - t["cost"]) / t["cost"] * 100 if t["cost"] else 0
                 lines.append(f"| {gname.get(gid, gid)} | {label[k]} | {t['n']} | €{t['cost']:.0f} | €{t['value']:.0f} | {t['value'] - t['cost']:+.0f} ({pct:+.1f}%) | {t['wins']}/{t['n']} |")
     # sealed vs opened: what would the same boxes be worth opened today (hits + lottery on Cardmarket, × realisation)
     REAL = 0.8                                           # selling singles: fees, shipping, unsold commons
+    SEALED = 0.9                                         # selling a sealed box: marketplace fee + shipping (the price is a buy-side ask)
     so, tg_open = [], {}
     for p, v, pnl, ev_now in rows:
         if p["kind"] not in ("box", "real") or (p["kind"] == "real" and p.get("real_kind", "box") != "box"):
@@ -229,16 +264,19 @@ def report(day, latest=None, send=True):
         st = next((x for x in latest["games"].get(p.get("game", "dbfw"), {}).get("sets", []) if x["code"] == p["code"]), None)
         if not st or not st.get("ev_eu_excl_saa"):
             continue
+        if v is None:
+            continue                                  # no price at its source today: no comparison
         opened = (st["ev_eu_excl_saa"] + (st.get("ev_lottery_eu") or 0)) * REAL
-        so.append(f"| {gname.get(p.get('game', 'dbfw'))} | {p['code']} | €{p['price']:.0f} | {'—' if v is None else f'€{v:.0f}'} | €{st['ev_eu_excl_saa']:.0f} + €{st.get('ev_lottery_eu') or 0:.0f} → €{opened:.0f} | "
-                  + ("sealed" if (v or 0) >= opened else "openen") + " |")
+        sealed = v * SEALED
+        so.append(f"| {gname.get(p.get('game', 'dbfw'))} | {p['code']} | €{p['price']:.0f} | €{v:.0f} → €{sealed:.0f} | €{st['ev_eu_excl_saa']:.0f} + €{st.get('ev_lottery_eu') or 0:.0f} → €{opened:.0f} | "
+                  + ("sealed" if sealed >= opened else "openen") + " |")
         t = tg_open.setdefault(p.get("game", "dbfw"), {"cost": 0.0, "sealed": 0.0, "open": 0.0})
-        t["cost"] += p["price"]; t["sealed"] += v or 0; t["open"] += opened
+        t["cost"] += p["price"]; t["sealed"] += sealed; t["open"] += opened
     if so:
         lines += ["", "## Box sealed houden of openen?", "",
                   f"Openen = hits + loterij (Signature/Ultimate/★★, gemiddeld per box) op Cardmarket-verkopen × {REAL} (fees, verzending, onverkochte kaarten). "
                   "Loterij middelt pas uit over meerdere boxen.", "",
-                  "| game | set | koop | sealed nu | open: hits + loterij → netto | beter |", "|---|---|---|---|---|---|"] + so
+                  "| game | set | koop | sealed nu → netto (×0,9) | open: hits + loterij → netto (×0,8) | beter |", "|---|---|---|---|---|---|"] + so
         for gid, t in tg_open.items():
             best = "sealed houden" if t["sealed"] >= t["open"] else "openen"
             lines.append(f"\n**{gname.get(gid, gid)}:** kost €{t['cost']:.0f} · sealed €{t['sealed']:.0f} ({(t['sealed'] - t['cost']) / t['cost'] * 100:+.1f}%) · "
@@ -255,7 +293,10 @@ def report(day, latest=None, send=True):
             t = per.setdefault(gid, {"n": 0, "still": 0, "net0": 0.0, "net1": 0.0})
             t["n"] += 1; t["net0"] += v0.get("net") or 0
             if now:
-                t["still"] += 1; t["net1"] += now["net"]
+                raw_now = cheapest_raw(latest["games"].get(gid, {}), now["key"])
+                net_now = now["net"] - ((raw_now - now["raw_eur"]) if raw_now else 0)     # same adjustment the slab alert used
+                if net_now >= 50:
+                    t["still"] += 1; t["net1"] += net_now
         lines += ["", "## Slab-kansen (verstuurd op Telegram)", "",
                   "Netto = verwachte opbrengst na grading en fees min rawprijs (vraagprijzen, aanname 40% PSA 10). 'Nog rendabel' = vandaag nog ≥ €50 netto.", "",
                   "| game | gemeld | nog rendabel | gem. netto toen | gem. netto nu (rendabele) |", "|---|---|---|---|---|"]
@@ -263,13 +304,41 @@ def report(day, latest=None, send=True):
             lines.append(f"| {gname.get(gid, gid)} | {t['n']} | {t['still']} ({t['still'] / t['n']:.0%}) | €{t['net0'] / t['n']:.0f} | "
                          + (f"€{t['net1'] / t['still']:.0f}" if t["still"] else "—") + " |")
             tg.append(f"Slabs {gname.get(gid, gid)}: {t['still']}/{t['n']} nog rendabel")
+    # the monthly checks of the plan (docs/plan-2026-11.md §5, docs/plan-2026-12.md), computed instead of hand-written
+    today = dt.date.fromisoformat(day[:10])
+    age = lambda p: (today - dt.date.fromisoformat(p["opened"][:10])).days
+    chk = []
+    def pct_of(kind, gid=None):
+        t = pg.get(gid, {}).get(kind) if gid else tot.get(kind)
+        return (t["value"] - t["cost"]) / t["cost"] * 100 if t and t["cost"] else None
+    b, c = pct_of("box"), pct_of("control")
+    if b is not None and c is not None:
+        chk.append(("✅" if b > c + 2 else "❌") + f" **Boxen vs controle:** {b:+.1f}% vs {c:+.1f}% — "
+                   + ("selectie voegt iets toe" if b > c + 2 else "geen voordeel: drempel of EV-model herzien"))
+    drops = [(p["code"], (ev - p["ev_then"]) / p["ev_then"] * 100, age(p)) for p, v, pnl, ev in rows
+             if p["kind"] in ("box", "control") and p.get("ev_then") and ev and age(p) >= 28]
+    big = sorted({(code, round(d)) for code, d, a in drops if d < -15})
+    chk.append(("✅" if not big else "⚠️") + " **EV-stabiliteit (posities ≥ 4 weken):** "
+               + ("geen set > 15% gezakt" if not big else "gezakt: " + ", ".join(f"{c} {d:+d}%" for c, d in big) + " — jong gekocht? dan klopt de young-regel"))
+    old_boxes = [(p, pnl) for p, v, pnl, ev in rows if p["kind"] == "box" and pnl is not None and age(p) >= 30]
+    if old_boxes:
+        ok = sum(1 for _, x in old_boxes if x >= 0)
+        chk.append(("✅" if ok / len(old_boxes) >= 0.5 else "❌") + f" **Signaalkwaliteit:** {ok}/{len(old_boxes)} KOOP-signalen ≥ 30 dagen staan ≥ 0%"
+                   + ("" if ok / len(old_boxes) >= 0.5 else " — overweeg min_offers ≥ 5"))
+    reals = [p for p, *_ in rows if p["kind"] == "real"]
+    chk.append(("✅" if reals else "⏳") + f" **Echte posities:** {len(reals)}" + ("" if reals else " — nog geen echte aankoop; zonder test geen bewijs"))
+    for gid in sorted(pg):
+        gb, gc = pct_of("box", gid), pct_of("control", gid)
+        if gb is not None:
+            chk.append(f"• **{gname.get(gid, gid)}:** boxen {gb:+.1f}%" + (f" vs controle {gc:+.1f}%" if gc is not None else "")
+                       + f" · drempel {(acfg['buy'].get('threshold_by_game') or {}).get(gid, acfg['buy']['threshold'])}"
+                       + (" · echte inkoop toegestaan" if gid in (acfg["buy"].get("real") or {}).get("games", []) else " · alleen papier"))
+    lines += ["", "## Maandchecks", ""] + [f"- {x}" for x in chk]
+    tg += [x.replace("**", "") for x in chk[:3]]
     lines += ["", "## Posities", "", "| soort | set/kaart | geopend | koop € | bron | nu € | P&L | EV toen → nu |", "|---|---|---|---|---|---|---|---|"]
     for p, v, pnl, ev_now in sorted(rows, key=lambda r: (r[0]["kind"], r[0]["opened"])):
         ev = f"€{p['ev_then']:.0f} → €{ev_now:.0f}" if p.get("ev_then") is not None and ev_now is not None else "—"
         lines.append(f"| {p['kind']} · {gname.get(p.get('game', 'dbfw'), '')} | {p['code']} {p['name'][:40]} | {p['opened']} | {p['price']:.0f} | {p['source']} | {v if v is None else f'{v:.0f}'} | {'—' if pnl is None else f'{pnl:+.0f}'} | {ev} |")
-    lines += ["", "## Wat bijstellen", "", "- Boxen die onder aankoop staan: was de EU-prijs te hoog ingeschat (verzending) of daalde de markt (aanbod na release)?",
-              "- EV toen → nu: zakt de EV structureel na de eerste weken, dan is de koopdrempel bij jonge sets te laag.",
-              "- Raw kaarten: stijgers zijn kandidaten voor een echte test-inzending (gem-rate meten)."]
     md = "\n".join(lines)
     path = ROOT / "docs" / f"paper-{day[:7]}.md"
     path.write_text(md, encoding="utf-8")

@@ -65,13 +65,6 @@ sources:
     url: https://playriftbound.com/en-us/preorder/registration/
     base: https://playriftbound.com
     parser: watch
-  - id: watch_riot_merch
-    game: riftbound
-    name: "Riot Games Merch store (Riftbound drops)"
-    url: https://merch.riotgames.com/en-us/
-    base: https://merch.riotgames.com
-    parser: watch
-    keywords: '(riftbound|drawing|bundle|pre-?order|register|restock|sold out|available)'
   - id: watch_naruto_home
     game: naruto
     name: "NARUTO CARD GAME official site (home)"

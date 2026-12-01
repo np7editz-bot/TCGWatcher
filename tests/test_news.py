@@ -241,3 +241,18 @@ def test_tournament_news_reads_page_and_flags_netherlands(tmp_path, monkeypatch)
     assert "• Utrecht · Netherlands · Mar 20-21, 2027 · Jaarbeurs Utrecht · tickets" in m[0]["text"]
     assert m[0]["text"].startswith("🏆 🇳🇱") and "Prijzen (waardevol)" in m[0]["text"] and "Serial Number Card" in m[0]["text"]
     assert m[0]["buttons"][0] == [("📝 Inschrijven Utrecht", "https://cardcon.eu/tournaments/dbfw/")] and len(m[0]["buttons"]) == 2
+
+
+def test_rewrite_seen_in_two_sources_is_one_message(tmp_path, monkeypatch):
+    import tcgwatcher.news as news, tcgwatcher.store as store
+    monkeypatch.setattr(store, "DATA", tmp_path)
+    mk = lambda i, u: {"id": i, "game": "riftbound", "name": i, "base": "https://playriftbound.com", "parser": "anchors", "path_prefix": "/en-us/news/", "kind": "all", "url": u}
+    srcs = [mk("a", "https://playriftbound.com/en-us/news/announcements"), mk("b", "https://playriftbound.com/en-us/news/")]
+    monkeypatch.setattr(news, "load_config", lambda: {"sources": srcs, "product": "x", "ignore": "zzz", "max_age_days": 14, "stale_days": 45})
+    page = {"v": '<a href="/en-us/news/announcements/faq/"><time>2026-11-06T00:00:00Z</time><h3>T1 bundle drawing FAQ</h3></a>'}
+    class H:
+        def get(self, u): return page["v"], None
+    news.run(day="2026-11-07", http=H(), send=False)
+    page["v"] = '<a href="/en-us/news/announcements/faq/"><time>2026-12-02T00:00:00Z</time><h3>Gift of the Rift restock drawing FAQ</h3></a>'
+    m = news.run(day="2026-12-02", http=H(), send=False)["messages"]
+    assert len(m) == 1 and "🔄 bijgewerkt" in m[0]["text"]

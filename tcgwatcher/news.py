@@ -268,6 +268,10 @@ def run(http=None, day=None, send=True):
             updated = bool(prev) and (it.get("date") or "") > (prev.get("date") or "") and it["title"] != prev.get("title")
             if prev and not updated:
                 continue                         # same article, nothing new
+            if updated and any(k != key and k.endswith("|" + it["url"]) and v.get("seen") == day and v.get("title") == it["title"]
+                               for k, v in state["seen"].items()):
+                state["seen"][key] = {"title": it["title"], "date": it["date"], "seen": day}
+                continue                         # the same rewrite was already reported via the other source this run
             if not prev and any(k.endswith("|" + it["url"]) for k in state["seen"]):
                 state["seen"][key] = {"title": it["title"], "date": it["date"], "seen": day}
                 continue                         # already known via another source (Riot: announcements ⊂ all news)
