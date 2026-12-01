@@ -5,14 +5,14 @@
    "findings": [
     {
      "code": "low_market_coverage",
-     "level": "warn",
+     "level": "info",
      "message": "FB11: only 2% of 57 hit cards have a market price"
     }
    ],
    "market_priced": 2026,
    "priced": 2111,
    "products": 4571,
-   "status": "warn"
+   "status": "ok"
   },
   "dbs": {
    "findings": [
@@ -42,5 +42,5 @@
    "status": "pending"
   }
  },
- "status": "warn"
+ "status": "ok"
 }

@@ -1159,7 +1159,7 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "NEW!! EVENT",
@@ -1238,7 +1238,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "NEW!! EVENT",
@@ -1320,7 +1320,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1362,7 +1362,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": [
     "Arriving in June 2027",
     "GLOBAL RELEASE CONFIRMED",
@@ -1381,7 +1381,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
@@ -1401,7 +1401,7 @@
    ]
   },
   "watch_riot_merch": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "lines": []
   }
  }

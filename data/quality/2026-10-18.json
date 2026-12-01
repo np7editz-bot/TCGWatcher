@@ -9,7 +9,13 @@
    "status": "ok"
   },
   "dbs": {
-   "findings": [],
+   "findings": [
+    {
+     "code": "low_market_coverage",
+     "level": "info",
+     "message": "BT32: only 0% of 59 hit cards have a market price"
+    }
+   ],
    "market_priced": 10078,
    "priced": 11484,
    "products": 12203,

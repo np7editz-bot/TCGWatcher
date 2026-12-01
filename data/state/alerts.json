@@ -23,23 +23,23 @@
  },
  "muted": [],
  "prev_ranking": {
-  "FB01": 0.379,
+  "FB01": 0.438,
   "FB02": 0.403,
-  "FB03": 0.483,
-  "FB04": 0.37,
-  "FB05": 0.506,
+  "FB03": 0.481,
+  "FB04": 0.369,
+  "FB05": 0.505,
   "FB06": 0.222,
-  "FB07": 0.453,
-  "FB08": 0.569,
-  "FB09": 0.599,
-  "FB10": 0.708,
-  "FB11": 0.78,
+  "FB07": 0.452,
+  "FB08": 0.57,
+  "FB09": 0.596,
+  "FB10": 0.707,
+  "FB11": 0.772,
   "FB12": 0.0,
   "SB01": 0.431,
-  "SB02": 0.573,
-  "ST01": 0.402
+  "SB02": 2.248,
+  "ST01": 0.397
  },
- "quality_fp": "dbs:low_market_coverage:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
+ "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
   "BE21": {
    "name": "Expansion Set: 5th Anniversary",
@@ -2118,6 +2118,12 @@
    "rank": 5,
    "raw": 205.64
   },
+  "dbfw:dbfw:SB02:SB02-033:GOLD": {
+   "day": "2026-11-30",
+   "net": 173.37,
+   "rank": 2,
+   "raw": 185.65
+  },
   "dbfw:dbfw:SB02:SB02-043:AA": {
    "day": "2026-10-18",
    "net": 78.03,
@@ -2219,6 +2225,12 @@
    "net": 3352.34,
    "rank": 1,
    "raw": 1195
+  },
+  "riftbound:riftbound:OGN:304*/298:SIG": {
+   "day": "2026-11-30",
+   "net": 305.78,
+   "rank": 1,
+   "raw": 554
   },
   "riftbound:riftbound:OGN:307*/298:SIG": {
    "day": "2026-11-27",
