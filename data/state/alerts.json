@@ -1,5 +1,10 @@
 {
  "active": {
+  "buy:dbfw:FB11": {
+   "price": 136.64,
+   "ratio": 0.806,
+   "since": "2026-12-01"
+  },
   "buy:dbs:BT31": {
    "price": 151.64,
    "ratio": 1.379,
@@ -23,20 +28,20 @@
  },
  "muted": [],
  "prev_ranking": {
-  "FB01": 0.438,
-  "FB02": 0.403,
+  "FB01": 0.345,
+  "FB02": 0.37,
   "FB03": 0.481,
-  "FB04": 0.369,
+  "FB04": 0.311,
   "FB05": 0.505,
   "FB06": 0.222,
   "FB07": 0.452,
   "FB08": 0.57,
   "FB09": 0.596,
   "FB10": 0.707,
-  "FB11": 0.772,
+  "FB11": 0.806,
   "FB12": 0.0,
   "SB01": 0.431,
-  "SB02": 2.248,
+  "SB02": 2.257,
   "ST01": 0.397
  },
  "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
@@ -1333,6 +1338,12 @@
     "name": "Starter Deck 14: The Prince of Saiyan",
     "published": "2027-01-22",
     "seen": "2026-10-15"
+   },
+   "24963": {
+    "abbr": "ST02",
+    "name": "Story Booster 02",
+    "published": "2027-01-15",
+    "seen": "2026-12-01"
    }
   },
   "89": {
@@ -1617,6 +1628,18 @@
    "707523": {
     "name": "Reach the God Booster Pack",
     "seen": "2026-10-15"
+   },
+   "735951": {
+    "name": "Story Booster 02 Booster Box",
+    "seen": "2026-12-01"
+   },
+   "735952": {
+    "name": "Story Booster 02 Booster Box Case",
+    "seen": "2026-12-01"
+   },
+   "735953": {
+    "name": "Story Booster 02 Booster Pack",
+    "seen": "2026-12-01"
    }
   },
   "dbs": {

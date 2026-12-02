@@ -1,0 +1,105 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-02T17:08:22Z",
+   "buttons": [
+    [
+     [
+      "🛒 Koop €137 · CardTrader Zero · voorraad",
+      "https://www.cardtrader.com/cards/403299"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy:dbfw:FB11",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/695727_in_1000x1000.jpg",
+   "text": "🎯 <b>KOOP · FB11 Brightness of Hope</b>\nHits per box <b>€110</b> / box vanaf <b>€137</b> → ratio <b>0.81</b> (drempel 0.8)\n#2 van 15 · US-ratio 0.65\n📝 <b>Papiersignaal</b> — niet alle inkoopregels gehaald:\n❌ ratio ≥ 0.85  ✅ ≥ 4 wk uit (47 d)  ✅ Cardmarket-waardering  ✅ ≥ 3 aanbieders  ✅ nog geen box deze maand  ✅ Fusion World vrijgegeven\n\n🛒 <b>Waar kopen</b> (17 EU-listings)\n• €136,64 CardTrader Zero (op voorraad) <i>Zero €130.64 + €6 kosten</i>\n\nSamenstelling: 15 SR-AA · 3 SCR · 3 ★ · 3 ★★ · 18 AA\nBox openen: hits €110 + loterij (Signature/Ultimate/★★) gemiddeld €80 per box — de loterij middelt pas uit over meerdere boxen\nTop hit: Son Goku FB11-121 SAA €1.464\n<i>Waardering Cardmarket-verkopen 30d · 54/54 hits · US-referentie €108</i>"
+  },
+  {
+   "at": "2026-12-02T17:08:22Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/735951/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:735951",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Story Booster 02 Booster Box</b>\n€276 (mid)\n🟡 presale"
+  },
+  {
+   "at": "2026-12-02T17:08:22Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/735952/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box-case"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:735952",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/735952_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Story Booster 02 Booster Box Case</b>\n🟡 presale"
+  },
+  {
+   "at": "2026-12-02T17:08:22Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/735953/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-pack"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:735953",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/735953_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Story Booster 02 Booster Pack</b>\n🟡 presale"
+  },
+  {
+   "at": "2026-12-02T17:08:22Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/dragon-ball-super-fusion-world/product?q=Story%20Booster%2002"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:80:24963",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Fusion World · nieuwe productlijn</b>\n<b>Story Booster 02</b> (ST02)\nRelease 2027-01-15 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  }
+ ],
+ "day": "2026-12-01"
+}
