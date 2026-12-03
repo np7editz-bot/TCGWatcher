@@ -1,0 +1,33 @@
+{
+ "alerts": [
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/653108_in_1000x1000.jpg",
+     "<b>#1 · Leona 306*/298 SIG</b> · Riftbound OGN\nraw €305 → netto €416"
+    ]
+   ],
+   "at": "2026-12-03T21:16:01Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €305 · Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Singles/Origins/Leona-Radiant-Dawn-V3-Signed-Showcase?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-03",
+   "kind": "slab",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/653108_in_1000x1000.jpg",
+   "text": "🏆 <b>1 nieuwe slab-kansen · Riftbound</b>\n\n<b>#1 · Leona 306*/298 SIG</b> · Riftbound OGN\nraw <b>€305</b> (Cardmarket) → PSA 10 €1128 (2 listings · ⚠️ dunne markt) · netto <b>€416</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (67) staan op de radar met 📨.</i>"
+  }
+ ],
+ "day": "2026-12-03"
+}

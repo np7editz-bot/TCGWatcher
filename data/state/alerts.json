@@ -29,7 +29,7 @@
  "muted": [],
  "prev_ranking": {
   "FB01": 0.345,
-  "FB02": 0.37,
+  "FB02": 0.373,
   "FB03": 0.481,
   "FB04": 0.311,
   "FB05": 0.505,
@@ -41,8 +41,8 @@
   "FB11": 0.806,
   "FB12": 0.0,
   "SB01": 0.431,
-  "SB02": 2.257,
-  "ST01": 0.397
+  "SB02": 2.261,
+  "ST01": 0.419
  },
  "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
@@ -2254,6 +2254,12 @@
    "net": 305.78,
    "rank": 1,
    "raw": 554
+  },
+  "riftbound:riftbound:OGN:306*/298:SIG": {
+   "day": "2026-12-03",
+   "net": 416.01,
+   "rank": 1,
+   "raw": 305
   },
   "riftbound:riftbound:OGN:307*/298:SIG": {
    "day": "2026-11-27",
