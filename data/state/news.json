@@ -82,9 +82,9 @@
    "title": "[DIGITAL ver.] Event Match 'Leader Limited Battle -RED-' Now Live!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_349.html": {
-   "date": "2026-11-30",
-   "seen": "2026-11-30",
-   "title": "[DIGITAL ver.] [Advance Notice] Event Match 'Leader Limited Battle -YELLOW-' is Coming!"
+   "date": "2026-12-03",
+   "seen": "2026-12-03",
+   "title": "[DIGITAL ver.] Event Match 'Leader Limited Battle -YELLOW-' Now Live!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/products/01_477.html": {
    "date": "2026-11-30",
@@ -1071,6 +1071,11 @@
    "seen": "2026-11-19",
    "title": "We’re announcing the format and prizing for the Riftbound World Showcase."
   },
+  "riftbound_all|https://teamfighttactics.leagueoflegends.com/en-us/news/esports/convergence-fest-everything-you-need-to-know": {
+   "date": "2026-12-03",
+   "seen": "2026-12-03",
+   "title": "Event Programming, How to Watch, Artist Alley, Drops, and More!"
+  },
   "riftbound_all|https://youtu.be/egXq3n8UHfE": {
    "date": "2026-10-27",
    "seen": "2026-11-19",
@@ -1159,7 +1164,7 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "NEW!! EVENT",
@@ -1238,7 +1243,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "NEW!! EVENT",
@@ -1320,7 +1325,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1362,7 +1367,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "lines": [
     "Arriving in June 2027",
     "GLOBAL RELEASE CONFIRMED",
@@ -1381,7 +1386,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
