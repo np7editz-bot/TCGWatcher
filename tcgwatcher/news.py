@@ -208,6 +208,18 @@ def parse_youtube(source, text, http=None):
 
 
 def parse(source, text, http=None):
+    """Apply the source's item regex; when it finds nothing (the site's markup changed — Naruto, 2026-12-04) fall back to the
+    layout-agnostic anchors reader, so a redesign degrades to slightly rougher titles instead of silence."""
+    items = _parse(source, text, http)
+    if not items and source.get("item") and source.get("parser") is None:
+        prefix = source.get("path_prefix") or "/" + "/".join(source["url"].split("/")[3:-1]) + "/"
+        items = parse_anchors(dict(source, path_prefix=prefix), text)
+        if items:
+            log.warning("%s: item pattern found nothing, anchors fallback read %d items — update the pattern", source["id"], len(items))
+    return items
+
+
+def _parse(source, text, http=None):
     """Apply the source's item regex; groups are (url, date, title) unless `order` says otherwise; named `title` wins."""
     if source.get("parser") == "nextjs":
         return parse_nextjs(source, text) or parse_anchors(source, text)

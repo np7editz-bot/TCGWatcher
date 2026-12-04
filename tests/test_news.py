@@ -256,3 +256,12 @@ def test_rewrite_seen_in_two_sources_is_one_message(tmp_path, monkeypatch):
     page["v"] = '<a href="/en-us/news/announcements/faq/"><time>2026-12-02T00:00:00Z</time><h3>Gift of the Rift restock drawing FAQ</h3></a>'
     m = news.run(day="2026-12-02", http=H(), send=False)["messages"]
     assert len(m) == 1 and "🔄 bijgewerkt" in m[0]["text"]
+
+
+def test_regex_source_falls_back_to_anchors_after_redesign():
+    from tcgwatcher.news import parse
+    cfg = news.load_config(); src = next(s for s in cfg["sources"] if s["id"] == "naruto_news")
+    redesigned = ('<div class="news-grid"><a class="item" href="/en/news/article/1234/"><span>2026.12.04</span><p>NARUTO CARD GAME Booster Pack Vol.1 pre-order info</p></a>'
+                  '<a href="/en/products/">Products</a></div>')
+    it = parse(src, redesigned)
+    assert it and it[0]["url"].endswith("/en/news/article/1234/") and it[0]["date"] == "2026-12-04" and "Booster Pack Vol.1" in it[0]["title"]
