@@ -97,6 +97,13 @@ sources:
 # login (403 from Actions, 2026-11-20). The tool reports when Bandai announces such a period; the shop list is in the app.
 # Socials: YouTube is the one channel with a stable feed (no API key). `url` is the channel page; the channel id is read
 # from it. X/Instagram/TikTok have no open feed — not watched. Fill in the handles and set enabled: true.
+  - id: yt_naruto
+    game: naruto
+    name: "NARUTO CARD GAME YouTube (EN)"
+    url: https://www.youtube.com/@NARUTO_TCG_EN       # linked from naruto-cardgame.com header (2026-12-04)
+    base: https://www.youtube.com
+    parser: youtube
+    kind: all
   - id: yt_riftbound
     game: riftbound
     name: "Riftbound YouTube"

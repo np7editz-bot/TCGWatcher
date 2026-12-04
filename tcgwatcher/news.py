@@ -98,10 +98,15 @@ NEAR_PLACES = re.compile(r"\b(D[üu]sseldorf|K[öo]ln|Cologne|Essen|Oberhausen|D
 EVENT = re.compile(r"(release\s*(event|tournament)|pre-?release|pre-?rift|ultra-?bout.*release|launch\s*event)", re.I)
 CARDLIST = re.compile(r"card\s*list.*\[(DBS-)?(B|BT|FB|SB)\d{2}\]", re.I)
 DRAWING = re.compile(r"(drawing|raffle|lottery|registration|register|loting|\bdraw\b)", re.I)
-DATE_RX = re.compile(r"(\d{4}[-/.]\d{2}[-/.]\d{2})")
+DATE_RX = re.compile(r"(\d{4}[-/.]\d{2}[-/.]\d{2}|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},\s*\d{4})", re.I)
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
 def _iso(d):
+    """'2026/12/04', '2026.12.04' or 'Nov. 06, 2026' (Naruto site since 2026-12-04) → '2026-12-04'."""
+    m = re.match(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})", d.strip())
+    if m:
+        return f"{m.group(3)}-{MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
     return d.replace("/", "-").replace(".", "-")[:10]
 
 
@@ -208,6 +213,18 @@ def parse_youtube(source, text, http=None):
 
 
 def parse(source, text, http=None):
+    """Apply the source's item regex; when it finds nothing (the site's markup changed — Naruto, 2026-12-04) fall back to the
+    layout-agnostic anchors reader, so a redesign degrades to slightly rougher titles instead of silence."""
+    items = _parse(source, text, http)
+    if not items and source.get("item") and source.get("parser") is None:
+        prefix = source.get("path_prefix") or "/" + "/".join(source["url"].split("/")[3:-1]) + "/"
+        items = parse_anchors(dict(source, path_prefix=prefix), text)
+        if items:
+            log.warning("%s: item pattern found nothing, anchors fallback read %d items — update the pattern", source["id"], len(items))
+    return items
+
+
+def _parse(source, text, http=None):
     """Apply the source's item regex; groups are (url, date, title) unless `order` says otherwise; named `title` wins."""
     if source.get("parser") == "nextjs":
         return parse_nextjs(source, text) or parse_anchors(source, text)
