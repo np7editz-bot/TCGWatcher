@@ -1,5 +1,11 @@
 {
- "health": {},
+ "health": {
+  "naruto_news": {
+   "error": "no items parsed (page layout changed?)",
+   "fails": 1,
+   "since": "2026-12-04T09:40:04Z"
+  }
+ },
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -1164,10 +1170,9 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
-    "NEW!! EVENT",
     "CHAMPIONSHIP",
     "Dragon Ball Super Card Game Masters CHAMPIONSHIP 26-27",
     "Dragon Ball Super Card Game Masters CHAMPIONSHIP 2025-2026",
@@ -1243,10 +1248,9 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
-    "NEW!! EVENT",
     "CHAMPIONSHIP",
     "Dragon Ball Super Card Game Masters CHAMPIONSHIP 26-27",
     "Dragon Ball Super Card Game Masters CHAMPIONSHIP 2025-2026",
@@ -1325,7 +1329,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1367,13 +1371,13 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "lines": [
+    "EVENTS",
     "Arriving in June 2027",
     "GLOBAL RELEASE CONFIRMED",
     "global release!",
     "Manga Barcelona 2026 Event Information",
-    "EVENTS",
     "November 06, 2026",
     "CCXP 2026 Event Information",
     "NARUTO CARD GAME New Info Revealed! Oct. 2026 Event Information",
@@ -1386,7 +1390,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
