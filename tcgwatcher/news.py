@@ -98,10 +98,15 @@ NEAR_PLACES = re.compile(r"\b(D[üu]sseldorf|K[öo]ln|Cologne|Essen|Oberhausen|D
 EVENT = re.compile(r"(release\s*(event|tournament)|pre-?release|pre-?rift|ultra-?bout.*release|launch\s*event)", re.I)
 CARDLIST = re.compile(r"card\s*list.*\[(DBS-)?(B|BT|FB|SB)\d{2}\]", re.I)
 DRAWING = re.compile(r"(drawing|raffle|lottery|registration|register|loting|\bdraw\b)", re.I)
-DATE_RX = re.compile(r"(\d{4}[-/.]\d{2}[-/.]\d{2})")
+DATE_RX = re.compile(r"(\d{4}[-/.]\d{2}[-/.]\d{2}|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},\s*\d{4})", re.I)
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
 def _iso(d):
+    """'2026/12/04', '2026.12.04' or 'Nov. 06, 2026' (Naruto site since 2026-12-04) → '2026-12-04'."""
+    m = re.match(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})", d.strip())
+    if m:
+        return f"{m.group(3)}-{MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
     return d.replace("/", "-").replace(".", "-")[:10]
 
 
