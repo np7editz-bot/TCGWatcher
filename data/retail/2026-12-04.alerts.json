@@ -1,5 +1,34 @@
 {
  "day": "2026-12-04",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-12-02T13:52:47Z",
+   "kind": "price_rise",
+   "old_price": 10.0,
+   "price": 12.0,
+   "price_obs": 1,
+   "product_kind": "pack",
+   "retailer": "breakthecase",
+   "seen": "2026-12-04T19:03:30Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game Masters - B32 Ultra-Bout Series 05 Chromatic Ascension - Booster - Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-englisch"
+  },
+  {
+   "first_seen": "2026-11-12T07:28:52Z",
+   "kind": "price_rise",
+   "old_price": 5.0,
+   "price": 9.0,
+   "price_obs": 1,
+   "product_kind": "pack",
+   "retailer": "breakthecase",
+   "seen": "2026-12-04T19:03:30Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game - Critical Blow - B22 - Booster Pack - Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-card-game-critical-blow-b22-booster-pack-englisch"
+  }
+ ]
 }
