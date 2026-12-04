@@ -1,0 +1,117 @@
+{
+ "cardmarket_candidates": {},
+ "cardtrader_games": [],
+ "category": 93,
+ "groups": [
+  {
+   "abbreviation": "",
+   "groupId": 24885,
+   "name": "Promotion Cards",
+   "publishedOn": "2026-09-16"
+  }
+ ],
+ "name_suffixes": [
+  [
+   "Gen Con",
+   1
+  ],
+  [
+   "New York Yankees",
+   1
+  ],
+  [
+   "NYCC 2026",
+   1
+  ]
+ ],
+ "news": {
+  "https://www.naruto-cardgame.com/en/": {
+   "head": "\r\n<!DOCTYPE html>\r\n<html lang=\"en\" dir=\"ltr\">\r\n\r\n<head prefix=\"og: http://ogp.me/ns#\">\r\n     <!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の始点 -->\r\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/019dcd34-7890-7528-9069-cff4dfa3ac79/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"019dcd34-7890-7528-9069-cff4dfa3ac79\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の終点 -->\r\n      <!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-TBD2VSB3');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/;\r\n  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\r\n  img-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://storage.googleapis.com/ https://www.googletagmanager.com/ data:;\">\r\n  \r\n  <title>NARUTO CARD GAME OFFICIAL WEBSITE</title>\r\n  <meta name=\"description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta name=\"theme-color\" content=\"#FFFFFF\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n\r\n    <meta name=\"twitter:site\" content=\"@narutotcg_en\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  \r\n  <meta property=\"og:url\" content=\"https://www.naruto-cardgame.com/en/\">\r\n  <meta property=\"og:type\" content=\"article\">\r\n  <meta property=\"og:title\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:site_name\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta property=\"og:image\" content=\"https://www.naruto-cardgame.com/ogp.jpg\">\r\n  <meta property=\"og:locale\" content=\"en_US\">\r\n\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.naruto-cardgame.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"en-SG\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-MY\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-ID\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-TH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-PH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.naruto-cardgame.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-Hant\" href=\"https://www.naruto-cardgame.com/asia-tc/\">\r\n  <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.naruto-cardgame.com/\">\r\n\r\n  <link rel=\"canonical\" href=\"https://www.naruto-cardgame.com/en/\" >\r\n\r\n  <link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\" sizes=\"any\">\r\n  <link rel=\"icon\" href=\"/favicon.png\" type=\"image/png\">\r\n  \r\n  <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n  \r\n  <link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400&family=Noto+Sans+TC:wght@400&family=Poppins:wght@300;500;700;900&display=swap\" rel=\"stylesheet\">\r\n  \r\n  <link rel=\"stylesheet\" href=\"/css/library.css?17964111601\">\r\n  <link rel=\"stylesheet\" href=\"/css/common.css?17964111601\">\r\n\r\n  <script src=\"/js/library.js?17964111601\"></script>\r\n  <script src=\"/js/functions.js?17964111601\"></script>\r\n  <script src=\"/js/common.js?17964111601\"></script>  <script src=\"/js/top.js\"></script>\r\n  <link rel=\"stylesheet\" href=\"/css/top.css?17964111601\">\r\n</head>\r\n\r\n<body class=\"lang-en\">\r\n  <!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-TBD2VSB3\" \r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n  <div class=\"wrapper\">\r\n    <header class=\"header\">\r\n  <div class=\"headerOuter js-headerscroll\">\r\n    <div class=\"headerBg\" aria-hidden=\"true\"></div>\r\n    <div class=\"headerInner\">\r\n      <div class=\"headerLeft\">\r\n        <div class=\"headerLogo\"><a href=\"/en/\"><img src=\"/images/common/logo.webp\" alt=\"NARUTO CARD GAME\"></a></div>\r\n        <nav class=\"headerMenu\">\r\n          <ul class=\"headerMenuList\">\r\n            <li class=\"headerMenuItem\"><a href=\"/en/welcome/\">ABOUT</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php\">NEWS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php?tags=events\">EVENTS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/retailers/\">FOR RETAILERS</a></li>\r\n          </ul>\r\n        </nav>\r\n      </div>\r\n      \r\n\r\n      <div class=\"headerRight\">\r\n        <div class=\"headerRightWrap\">\r\n          <ul class=\"snslist\">\r\n    <li><a href=\"https://x.com/narutotcg_eng\" target=\"_blank\"><img src=\"/images/common/sns_x.webp\" alt=\"X\"></a></li>\r\n    <li><a href=\"https://www.youtube.com/@NARUTO_TCG_EN\" target=\"_blank\"><img src=\"/images/common/sns_youtube.webp\" alt=\"YouTube\"></a></li>\r\n    <li><a href=\"https://www.facebook.com/narutotcgeng/\" target=\"_blank\"><img src=\"/images/common/sns_facebook.webp\" alt=\"Facebook\"></a></li>\r\n    <li><a href=\"https://www.instagram",
+   "status": 200
+  },
+  "https://www.naruto-cardgame.com/en/news/article-list.php": {
+   "head": "\r\n\r\n<!DOCTYPE html>\r\n<html lang=\"en\" dir=\"ltr\">\r\n\r\n<head prefix=\"og: http://ogp.me/ns#\">\r\n     <!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の始点 -->\r\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/019dcd34-7890-7528-9069-cff4dfa3ac79/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"019dcd34-7890-7528-9069-cff4dfa3ac79\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の終点 -->\r\n      <!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-TBD2VSB3');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/;\r\n  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\r\n  img-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://storage.googleapis.com/ https://www.googletagmanager.com/ data:;\">\r\n  \r\n  <title>NEWS - NARUTO CARD GAME OFFICIAL WEBSITE</title>\r\n  <meta name=\"description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta name=\"theme-color\" content=\"#FFFFFF\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n\r\n    <meta name=\"twitter:site\" content=\"@narutotcg_en\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  \r\n  <meta property=\"og:url\" content=\"https://www.naruto-cardgame.com/en/news/article-list.php\">\r\n  <meta property=\"og:type\" content=\"article\">\r\n  <meta property=\"og:title\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:site_name\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta property=\"og:image\" content=\"https://www.naruto-cardgame.com/ogp.jpg\">\r\n  <meta property=\"og:locale\" content=\"en_US\">\r\n\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.naruto-cardgame.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"en-SG\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-MY\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-ID\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-TH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-PH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.naruto-cardgame.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-Hant\" href=\"https://www.naruto-cardgame.com/asia-tc/\">\r\n  <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.naruto-cardgame.com/\">\r\n\r\n  <link rel=\"canonical\" href=\"https://www.naruto-cardgame.com/en/news/article-list.php\" >\r\n\r\n  <link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\" sizes=\"any\">\r\n  <link rel=\"icon\" href=\"/favicon.png\" type=\"image/png\">\r\n  \r\n  <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n  \r\n  <link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400&family=Noto+Sans+TC:wght@400&family=Poppins:wght@300;500;700;900&display=swap\" rel=\"stylesheet\">\r\n  \r\n  <link rel=\"stylesheet\" href=\"/css/library.css?17964111601\">\r\n  <link rel=\"stylesheet\" href=\"/css/common.css?17964111601\">\r\n\r\n  <script src=\"/js/library.js?17964111601\"></script>\r\n  <script src=\"/js/functions.js?17964111601\"></script>\r\n  <script src=\"/js/common.js?17964111601\"></script>\r\n  <script src=\"/js/news-list.js?17964111601\"></script>\r\n  <link rel=\"stylesheet\" href=\"/css/news.css?17964111601\">\r\n</head>\r\n\r\n<body class=\"lang-en\">\r\n  <!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-TBD2VSB3\" \r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n  <div class=\"wrapper page article-list\">\r\n    <header class=\"header\">\r\n  <div class=\"headerOuter js-headerscroll\">\r\n    <div class=\"headerBg\" aria-hidden=\"true\"></div>\r\n    <div class=\"headerInner\">\r\n      <div class=\"headerLeft\">\r\n        <div class=\"headerLogo\"><a href=\"/en/\"><img src=\"/images/common/logo.webp\" alt=\"NARUTO CARD GAME\"></a></div>\r\n        <nav class=\"headerMenu\">\r\n          <ul class=\"headerMenuList\">\r\n            <li class=\"headerMenuItem\"><a href=\"/en/welcome/\">ABOUT</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php\">NEWS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php?tags=events\">EVENTS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/retailers/\">FOR RETAILERS</a></li>\r\n          </ul>\r\n        </nav>\r\n      </div>\r\n      \r\n\r\n      <div class=\"headerRight\">\r\n        <div class=\"headerRightWrap\">\r\n          <ul class=\"snslist\">\r\n    <li><a href=\"https://x.com/narutotcg_eng\" target=\"_blank\"><img src=\"/images/common/sns_x.webp\" alt=\"X\"></a></li>\r\n    <li><a href=\"https://www.youtube.com/@NARUTO_TCG_EN\" target=\"_blank\"><img src=\"/images/common/sns_youtube.webp\" alt=\"YouTube\"></a></li>\r\n    <li><a href=\"https://www.facebook.com/narutotcgeng/\" target=\"_blank\"><img src=\"/images/",
+   "status": 200
+  }
+ },
+ "rarities": [
+  {
+   "group": "Promotion Cards",
+   "n": 3,
+   "rarity": "Promo",
+   "samples": [
+    {
+     "name": "Chakra Card (Gen Con)",
+     "number": "CP-001"
+    },
+    {
+     "name": "Chakra Card (New York Yankees)",
+     "number": "CP-001"
+    },
+    {
+     "name": "Chakra Card (NYCC 2026)",
+     "number": "CP-001"
+    }
+   ]
+  }
+ ],
+ "sealed": [],
+ "shops": {
+  "breakthecase": {
+   "collections": [],
+   "platform": "shopify",
+   "total_collections": 525
+  },
+  "cardcollector": {
+   "collections": [],
+   "platform": "shopify",
+   "total_collections": 98
+  },
+  "cardforge": {
+   "home_mentions": 0,
+   "platform": "generic"
+  },
+  "cardgameshop": {
+   "home_mentions": 0,
+   "platform": "generic"
+  },
+  "chaoscards": {
+   "home_mentions": 0,
+   "platform": "generic"
+  },
+  "collgamers": {
+   "collections": [],
+   "platform": "shopify",
+   "total_collections": 52
+  },
+  "dracoon": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "fantasiacards": {
+   "collections": [],
+   "platform": "shopify",
+   "total_collections": 120
+  },
+  "onytcg": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "oppacards": {
+   "n": 0,
+   "platform": "woo",
+   "sample": []
+  },
+  "pocketgames": {
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "supercollectors": {
+   "n": 0,
+   "platform": "woo",
+   "sample": []
+  },
+  "totalcards": {
+   "collections": [],
+   "platform": "shopify",
+   "total_collections": 750
+  }
+ }
+}
