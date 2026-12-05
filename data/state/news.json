@@ -1,12 +1,5 @@
 {
- "health": {
-  "naruto_news": {
-   "error": "no items parsed (page layout changed?)",
-   "fails": 3,
-   "since": "2026-12-04T09:40:04Z",
-   "warned": "2026-12-04"
-  }
- },
+ "health": {},
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -1167,11 +1160,46 @@
    "date": "2026-10-27",
    "seen": "2026-11-03",
    "title": "Here’s how Fortiche designed Evelynn for the Riftbound x K/DA Couture Collection. Drawing live now!"
+  },
+  "yt_naruto|https://www.youtube.com/shorts/THLgsP-_FBI": {
+   "date": "2026-11-19",
+   "seen": "2026-12-05",
+   "title": "NARUTO CARD GAME Overview -4: Master the art of Jutsu!!"
+  },
+  "yt_naruto|https://www.youtube.com/shorts/iV8_Bon32FA": {
+   "date": "2026-11-18",
+   "seen": "2026-12-05",
+   "title": "NARUTO CARD GAME Overview -1: Card Design"
+  },
+  "yt_naruto|https://www.youtube.com/shorts/qLcQhNK2kek": {
+   "date": "2026-11-18",
+   "seen": "2026-12-05",
+   "title": "NARUTO CARD GAME Overview -3: How to Play"
+  },
+  "yt_naruto|https://www.youtube.com/shorts/vLg-ghyxOas": {
+   "date": "2026-11-18",
+   "seen": "2026-12-05",
+   "title": "NARUTO CARD GAME Overview -2: Card Types"
+  },
+  "yt_naruto|https://www.youtube.com/watch?v=2AByN4yTij4": {
+   "date": "2026-07-29",
+   "seen": "2026-12-05",
+   "title": "【Official】 NARUTO CARD GAME First Look Trailer"
+  },
+  "yt_naruto|https://www.youtube.com/watch?v=3o_wqkZJfr0": {
+   "date": "2026-07-29",
+   "seen": "2026-12-05",
+   "title": "【Official】 NARUTO CARD GAME Overview Trailer"
+  },
+  "yt_naruto|https://www.youtube.com/watch?v=bl_reRk9kD0": {
+   "date": "2026-10-10",
+   "seen": "2026-12-05",
+   "title": "【Official】NARUTO CARD GAME Special Animated Trailer"
   }
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1249,7 +1277,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1330,7 +1358,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1372,7 +1400,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "lines": [
     "EVENTS",
     "Arriving in June 2027",
@@ -1391,7 +1419,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-04",
+   "day": "2026-12-05",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
