@@ -1,5 +1,20 @@
 {
  "day": "2026-12-06",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-10-28T16:37:50Z",
+   "kind": "preorder->sold_out",
+   "old_price": 6.21,
+   "price": 6.21,
+   "price_obs": 220,
+   "product_kind": "other",
+   "retailer": "totalcards",
+   "seen": "2026-12-06T21:52:46Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super - Official Card Sleeves - Manga Collection - The Monkey King",
+   "trusted": true,
+   "url": "https://totalcards.net/products/dragon-ball-super-official-card-sleeves-manga-collection-the-monkey-king"
+  }
+ ]
 }
