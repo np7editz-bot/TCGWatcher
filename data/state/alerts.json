@@ -23,21 +23,21 @@
  },
  "muted": [],
  "prev_ranking": {
-  "FB01": 0.344,
+  "FB01": 0.345,
   "FB02": 0.372,
   "FB03": 0.479,
-  "FB04": 0.311,
+  "FB04": 0.31,
   "FB05": 0.504,
   "FB06": 0.222,
   "FB07": 0.455,
-  "FB08": 0.567,
+  "FB08": 0.566,
   "FB09": 0.594,
   "FB10": 0.655,
-  "FB11": 0.798,
+  "FB11": 0.795,
   "FB12": 0.0,
   "SB01": 0.433,
-  "SB02": 2.261,
-  "ST01": 0.411
+  "SB02": 2.297,
+  "ST01": 0.409
  },
  "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
