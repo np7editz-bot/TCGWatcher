@@ -1,5 +1,33 @@
 {
  "day": "2026-12-08",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-12-08T18:22:49Z",
+   "kind": "new_listing",
+   "price": 219.99,
+   "price_obs": 1,
+   "product_kind": "box",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-08T18:22:49Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-display-eng"
+  },
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 34.99,
+   "price": 34.99,
+   "price_obs": 184,
+   "product_kind": "box",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-08T18:22:49Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Masters - Special Anniversary Box 2021 Version 3 [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-special-anniversary-box-2021-version-4-eng"
+  }
+ ]
 }
