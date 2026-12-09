@@ -1,20 +1,5 @@
 {
  "day": "2026-12-09",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-11-20T21:48:46Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 220.0,
-   "price": 220.0,
-   "price_obs": 111,
-   "product_kind": "box",
-   "retailer": "breakthecase",
-   "seen": "2026-12-09T04:47:21Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game Masters - B32 Ultra-Bout Series 05 Chromatic Ascension - Booster Display (20 Packs) - Englisch",
-   "trusted": true,
-   "url": "https://www.breakthecase.de/products/dragon-ball-super-card-game-masters-b32-ultra-bout-05-booster-display-englisch"
-  }
- ]
+ "transitions": []
 }

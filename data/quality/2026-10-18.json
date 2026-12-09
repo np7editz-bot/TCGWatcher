@@ -11,15 +11,23 @@
   "dbs": {
    "findings": [
     {
+     "code": "duplicate_keys",
+     "ids": [
+      "dbs:BT32:BT32-156:"
+     ],
+     "level": "warn",
+     "message": "1 canonical keys occur more than once"
+    },
+    {
      "code": "low_market_coverage",
      "level": "info",
-     "message": "BT32: only 0% of 59 hit cards have a market price"
+     "message": "BT32: only 0% of 60 hit cards have a market price"
     }
    ],
    "market_priced": 10078,
    "priced": 11484,
-   "products": 12237,
-   "status": "ok"
+   "products": 12238,
+   "status": "warn"
   },
   "naruto": {
    "findings": [],
@@ -39,5 +47,5 @@
    "status": "pending"
   }
  },
- "status": "ok"
+ "status": "warn"
 }

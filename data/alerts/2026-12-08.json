@@ -1,0 +1,43 @@
+{
+ "alerts": [
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/649142_in_1000x1000.jpg",
+     "<b>#1 · Vegito BT28-079 SLR</b> · Masters BT28\nraw €37 → netto €73"
+    ],
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/608759_in_1000x1000.jpg",
+     "<b>#2 · Son Goku FB05-119 SCR</b> · Fusion World FB05\nraw €18 → netto €64"
+    ]
+   ],
+   "at": "2026-12-09T06:09:56Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €37 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Search?searchString=Vegito%20//%20SS%20Vegito%2C%20Transcendent%20Rage&language=1"
+     ]
+    ],
+    [
+     [
+      "🛒 #2 €18 · eBay",
+      "https://www.ebay.de/itm/137801683239?_skw=Son+Goku+FB05-119&hash=item20159ed127:g:wmAAAeSwe9dqtRSl"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-08",
+   "kind": "slab",
+   "photo": null,
+   "text": "🏆 <b>2 nieuwe slab-kansen · Masters · Fusion World</b>\n\n<b>#1 · Vegito BT28-079 SLR</b> · Masters BT28\nraw <b>€37</b> (Cardmarket) → PSA 10 €204 (3 listings) · netto <b>€73</b>\n\n<b>#2 · Son Goku FB05-119 SCR</b> · Fusion World FB05\nraw <b>€18</b> (eBay) → PSA 10 €162 (6 listings) · netto <b>€64</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (68) staan op de radar met 📨.</i>"
+  }
+ ],
+ "day": "2026-12-08"
+}

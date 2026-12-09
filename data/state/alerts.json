@@ -23,21 +23,21 @@
  },
  "muted": [],
  "prev_ranking": {
-  "FB01": 0.345,
+  "FB01": 0.41,
   "FB02": 0.372,
   "FB03": 0.478,
-  "FB04": 0.309,
-  "FB05": 0.504,
+  "FB04": 0.308,
+  "FB05": 0.503,
   "FB06": 0.222,
   "FB07": 0.455,
   "FB08": 0.566,
-  "FB09": 0.595,
+  "FB09": 0.593,
   "FB10": 0.653,
-  "FB11": 0.793,
+  "FB11": 0.791,
   "FB12": 0.0,
   "SB01": 0.434,
-  "SB02": 2.285,
-  "ST01": 0.465
+  "SB02": 2.252,
+  "ST01": 0.461
  },
  "quality_fp": "dbs:duplicate_keys:dbs:BT32:BT32-156:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
@@ -1926,6 +1926,12 @@
    "rank": 3,
    "raw": 23
   },
+  "dbfw:dbfw:FB05:FB05-119:": {
+   "day": "2026-12-08",
+   "net": 64.12,
+   "rank": 2,
+   "raw": 17.9
+  },
   "dbfw:dbfw:FB05:FB05-119:AA": {
    "day": "2026-10-18",
    "net": 114.92,
@@ -2171,6 +2177,12 @@
    "net": 136.0,
    "rank": 1,
    "raw": 86.28
+  },
+  "dbs:dbs:BT28:BT28-079:SLR": {
+   "day": "2026-12-08",
+   "net": 73.12,
+   "rank": 1,
+   "raw": 37
   },
   "dbs:dbs:BT28:BT28-105:SLR": {
    "day": "2026-11-02",
