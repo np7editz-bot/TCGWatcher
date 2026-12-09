@@ -1,5 +1,64 @@
 {
  "day": "2026-12-09",
- "messages": [],
- "transitions": []
+ "messages": [
+  {
+   "buttons": [
+    [
+     [
+      "🛒 breakthecase",
+      "https://www.breakthecase.de/products/dragon-ball-super-card-game-masters-b32-ultra-bout-05-booster-display-englisch"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "text": "✅ OP VOORRAAD · <b>BT32</b>\nDragon Ball Super Card Game Masters - B32 Ultra-Bout Series 05 Chromatic Ascension - Boost\n<b>€220,00</b> bij breakthecase\nNog geen kaartenlijst. <b>Indicatie</b> op basis van eerste verkopen (set < 4 weken): EV ~€153 per box (spreiding €153–€153) → ratio ~<b>0.70</b>.\n<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>"
+  }
+ ],
+ "transitions": [
+  {
+   "first_seen": "2026-10-29T19:38:00Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 40.0,
+   "price": 40.0,
+   "price_obs": 162,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-09T20:55:55Z",
+   "status": "sold_out",
+   "title": "Hercule FB10-021 SR★ - DBS CG FW - Cross Force - EN",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/hercule-fb10-021-sr-dbs-cg-fw-cross-force-en"
+  },
+  {
+   "first_seen": "2026-11-20T21:48:46Z",
+   "kind": "sold_out->in_stock",
+   "old_price": 220.0,
+   "price": 220.0,
+   "price_obs": 115,
+   "product_kind": "box",
+   "retailer": "breakthecase",
+   "seen": "2026-12-09T20:55:55Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game Masters - B32 Ultra-Bout Series 05 Chromatic Ascension - Booster Display (20 Packs) - Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-card-game-masters-b32-ultra-bout-05-booster-display-englisch"
+  },
+  {
+   "first_seen": "2026-12-02T13:52:47Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 12.0,
+   "price": 12.0,
+   "price_obs": 19,
+   "product_kind": "pack",
+   "retailer": "breakthecase",
+   "seen": "2026-12-09T20:55:55Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game Masters - B32 Ultra-Bout Series 05 Chromatic Ascension - Booster - Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-englisch"
+  }
+ ]
 }
