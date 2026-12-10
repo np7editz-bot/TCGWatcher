@@ -31,13 +31,13 @@
   "FB06": 0.222,
   "FB07": 0.455,
   "FB08": 0.566,
-  "FB09": 0.593,
+  "FB09": 0.6,
   "FB10": 0.653,
   "FB11": 0.791,
   "FB12": 0.0,
   "SB01": 0.434,
-  "SB02": 2.252,
-  "ST01": 0.461
+  "SB02": 2.245,
+  "ST01": 0.468
  },
  "quality_fp": "dbs:duplicate_keys:dbs:BT32:BT32-156:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
