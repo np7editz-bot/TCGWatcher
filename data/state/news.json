@@ -61,6 +61,16 @@
    "seen": "2026-11-29",
    "title": "【DIGITAL ver.】DIGITAL CHAMPIONSHIP 26-27 Semifinals"
   },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_561.html": {
+   "date": "2026-12-10",
+   "seen": "2026-12-11",
+   "title": "Message from the Producer vol.6"
+  },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_31.html": {
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "title": "Judge Program"
+  },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_337.html": {
    "date": "2026-10-20",
    "seen": "2026-11-08",
@@ -1204,7 +1214,7 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1282,7 +1292,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1363,7 +1373,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1402,7 +1412,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "lines": [
     "EVENTS",
     "Arriving in June 2027",
@@ -1421,7 +1431,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
