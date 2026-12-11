@@ -41,6 +41,11 @@
    "seen": "2026-11-29",
    "title": "Store Tournament 2027 Vol.1"
   },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_31.html": {
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "title": "OFFICIAL RULES"
+  },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_524.html": {
    "date": "2026-10-07",
    "seen": "2026-10-19",
@@ -900,6 +905,11 @@
    "date": "2026-09-25",
    "seen": "2026-11-03",
    "title": "EVENT (Store Tournament) info has been updated."
+  },
+  "dbs_updates|https://www.dbs-cardgame.com/us-en/organized-play/judge-program/": {
+   "date": "2026-12-11",
+   "seen": "2026-12-11",
+   "title": "Judge Program has been updated."
   },
   "dbs_updates|https://www.dbs-cardgame.com/us-en/product/dbs-b32.php": {
    "date": "2026-10-16",
