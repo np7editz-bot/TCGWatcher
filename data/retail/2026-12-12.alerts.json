@@ -1,0 +1,77 @@
+{
+ "day": "2026-12-12",
+ "messages": [
+  {
+   "buttons": [
+    [
+     [
+      "🛒 fantasiacards",
+      "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-display-eng"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "text": "✅ OP VOORRAAD · <b>BT32</b>\nDragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display [ENG]\n<b>€199,99</b> bij fantasiacards\nNog geen kaartenlijst. <b>Indicatie</b> op basis van eerste verkopen (set < 4 weken): EV ~€151 per box (spreiding €151–€151) → ratio ~<b>0.76</b>.\n<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>"
+  }
+ ],
+ "transitions": [
+  {
+   "first_seen": "2026-12-08T18:22:49Z",
+   "kind": "sold_out->in_stock",
+   "old_price": 199.99,
+   "price": 199.99,
+   "price_obs": 4,
+   "product_kind": "box",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-12T11:30:28Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-display-eng"
+  },
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "sold_out->in_stock",
+   "old_price": 33.99,
+   "price": 35.99,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-12T11:30:28Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game - Fusion World - Mega Booster Bundle [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-doner-teller-scharf-bundle-fb01-fb02-fb03-fb04-fb05-eng-live-boxbreak"
+  },
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "price_rise",
+   "old_price": 7.99,
+   "price": 8.99,
+   "price_obs": 1,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-12T11:30:28Z",
+   "status": "preorder",
+   "title": "Dragon Ball Super Card Game - Fusion World FB03 - Display - [ENG] (Pre-order - Release: August 16, 2024)",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-fb05-new-adventure-booster-eng"
+  },
+  {
+   "first_seen": "2026-12-12T11:30:28Z",
+   "kind": "new_listing",
+   "price": 229.99,
+   "price_obs": 1,
+   "product_kind": "box",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-12T11:30:28Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game - Masters - B30 - Three Glorious Fighters - Display - [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b30-three-glorious-fighters-display-eng"
+  }
+ ]
+}

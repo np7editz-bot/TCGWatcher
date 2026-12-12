@@ -1,0 +1,62 @@
+{
+ "day": "2026-12-11",
+ "games": {
+  "dbfw": {
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "dbfw:FB12:FB12-112:"
+     ],
+     "level": "warn",
+     "message": "1 canonical keys occur more than once"
+    }
+   ],
+   "market_priced": 4344,
+   "priced": 4497,
+   "products": 4736,
+   "status": "warn"
+  },
+  "dbs": {
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "dbs:BT32:BT32-156:"
+     ],
+     "level": "warn",
+     "message": "1 canonical keys occur more than once"
+    }
+   ],
+   "market_priced": 9993,
+   "priced": 11706,
+   "products": 12238,
+   "status": "warn"
+  },
+  "naruto": {
+   "findings": [],
+   "market_priced": 3,
+   "priced": 3,
+   "products": 3,
+   "status": "ok"
+  },
+  "riftbound": {
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "riftbound:RAD:179*/167:SIG",
+      "riftbound:VEN:T05 // T06:"
+     ],
+     "level": "warn",
+     "message": "2 canonical keys occur more than once"
+    }
+   ],
+   "market_priced": 1822,
+   "priced": 1845,
+   "products": 1899,
+   "status": "warn"
+  }
+ },
+ "status": "warn"
+}

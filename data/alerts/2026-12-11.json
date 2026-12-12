@@ -1,0 +1,53 @@
+{
+ "alerts": [
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/668213_in_1000x1000.jpg",
+     "<b>#1 · Teemo 230*/221 SIG</b> · Riftbound SFD\nraw €255 → netto €1078"
+    ]
+   ],
+   "at": "2026-12-12T11:30:02Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €255 · Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Singles/Spiritforged/Teemo-Strategist-V2-Signed-Showcase?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-11",
+   "kind": "slab",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/668213_in_1000x1000.jpg",
+   "text": "🏆 <b>1 nieuwe slab-kansen · Riftbound</b>\n\n<b>#1 · Teemo 230*/221 SIG</b> · Riftbound SFD\nraw <b>€255</b> (Cardmarket) → PSA 10 €2054 (2 listings · ⚠️ dunne markt) · netto <b>€1078</b>\n⚠️ 57% onder marktwaarde — check verkoper\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (70) staan op de radar met 📨.</i>"
+  },
+  {
+   "at": "2026-12-12T11:30:02Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/riftbound-league-of-legends-trading-card-game/product?q=Riftbound%20Bundles"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:89:24977",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Riftbound · nieuwe productlijn</b>\n<b>Riftbound Bundles</b> (RFTB)\nRelease 2026-12-01 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  }
+ ],
+ "day": "2026-12-11"
+}

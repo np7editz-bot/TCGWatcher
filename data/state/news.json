@@ -1224,7 +1224,7 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1302,7 +1302,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1383,7 +1383,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1397,12 +1397,12 @@
     "ALL Official Events",
     "ALL Events",
     "Filter ALL Events",
-    "Period January 1 - March 31, 2027",
-    "Store Tournament 2027 Vol.1",
-    "Store Tournament",
     "Period March 12 / 14, 2027",
     "CHAMPIONSHIP 26-27 GRAND FINALS",
     "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
+    "Period January 1 - March 31, 2027",
+    "Store Tournament 2027 Vol.1",
+    "Store Tournament",
     "Period January 9 - 17, 2027",
     "CHAMPIONSHIP 26-27 FINALS",
     "Period December 11 - 17, 2026",
@@ -1422,7 +1422,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "lines": [
     "EVENTS",
     "Arriving in June 2027",
@@ -1441,7 +1441,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-11",
+   "day": "2026-12-12",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",

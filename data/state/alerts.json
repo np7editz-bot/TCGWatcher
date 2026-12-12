@@ -23,23 +23,23 @@
  },
  "muted": [],
  "prev_ranking": {
-  "FB01": 0.345,
+  "FB01": 0.437,
   "FB02": 0.372,
-  "FB03": 0.474,
-  "FB04": 0.307,
-  "FB05": 0.503,
+  "FB03": 0.473,
+  "FB04": 0.333,
+  "FB05": 0.502,
   "FB06": 0.222,
   "FB07": 0.454,
   "FB08": 0.566,
-  "FB09": 0.598,
+  "FB09": 0.597,
   "FB10": 0.651,
-  "FB11": 0.786,
+  "FB11": 0.783,
   "FB12": 0.0,
-  "SB01": 0.433,
-  "SB02": 2.248,
-  "ST01": 0.46
+  "SB01": 0.434,
+  "SB02": 2.253,
+  "ST01": 0.465
  },
- "quality_fp": "dbs:duplicate_keys:dbs:BT32:BT32-156:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
+ "quality_fp": "dbfw:duplicate_keys:dbfw:FB12:FB12-112:|dbs:duplicate_keys:dbs:BT32:BT32-156:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
  "seen_expansions": {
   "BE21": {
    "name": "Expansion Set: 5th Anniversary",
@@ -1431,6 +1431,12 @@
     "name": "Riftbound x K/DA: Couture Collection",
     "published": "2026-11-11",
     "seen": "2026-11-11"
+   },
+   "24977": {
+    "abbr": "RFTB",
+    "name": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "seen": "2026-12-11"
    }
   },
   "93": {
@@ -2285,6 +2291,12 @@
    "net": 974.49,
    "rank": 3,
    "raw": 270
+  },
+  "riftbound:riftbound:SFD:230*/221:SIG": {
+   "day": "2026-12-11",
+   "net": 1077.85,
+   "rank": 1,
+   "raw": 255
   },
   "riftbound:riftbound:SFD:233*/221:SIG": {
    "day": "2026-11-27",
