@@ -4,6 +4,14 @@
   "dbfw": {
    "findings": [
     {
+     "code": "duplicate_keys",
+     "ids": [
+      "dbfw:FB12:FB12-112:"
+     ],
+     "level": "warn",
+     "message": "1 canonical keys occur more than once"
+    },
+    {
      "code": "low_market_coverage",
      "level": "info",
      "message": "FB11: only 2% of 57 hit cards have a market price"
@@ -11,8 +19,8 @@
    ],
    "market_priced": 2026,
    "priced": 2111,
-   "products": 4574,
-   "status": "ok"
+   "products": 4736,
+   "status": "warn"
   },
   "dbs": {
    "findings": [
@@ -42,5 +50,5 @@
    "status": "pending"
   }
  },
- "status": "ok"
+ "status": "warn"
 }

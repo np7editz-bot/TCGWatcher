@@ -2,11 +2,20 @@
  "day": "2026-10-18",
  "games": {
   "dbfw": {
-   "findings": [],
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "dbfw:FB12:FB12-112:"
+     ],
+     "level": "warn",
+     "message": "1 canonical keys occur more than once"
+    }
+   ],
    "market_priced": 4194,
    "priced": 4410,
-   "products": 4574,
-   "status": "ok"
+   "products": 4736,
+   "status": "warn"
   },
   "dbs": {
    "findings": [

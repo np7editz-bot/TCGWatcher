@@ -1198,6 +1198,20 @@
    "source": "CardTrader Zero",
    "status": "open",
    "valuation": "cardmarket"
+  },
+  {
+   "code": "SB01",
+   "game": "dbfw",
+   "key": "dbfw:SB01:SB01-018:AA",
+   "kind": "raw",
+   "name": "Son Goku : Childhood SB01-018 SR_AA",
+   "net_then": 125.98,
+   "opened": "2026-12-12",
+   "price": 205.64,
+   "psa10_then": 396.29,
+   "source": "CardTrader EU laagste ask + €5 verzending",
+   "status": "open",
+   "tcg_then": 111.05
   }
  ]
 }
