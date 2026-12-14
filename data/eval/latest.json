@@ -1,0 +1,49 @@
+{
+ "day": "2026-12-13",
+ "findings": [
+  {
+   "area": "signalen",
+   "level": "little",
+   "text": "Fusion World: 0/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -6.0%, EV -10%) — te weinig data (n=1)"
+  },
+  {
+   "area": "signalen",
+   "level": "little",
+   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +0.0%, EV -2%) — te weinig data (n=1)"
+  },
+  {
+   "area": "signalen",
+   "level": "little",
+   "text": "Riftbound: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +4.7%, EV -1%) — te weinig data (n=1)"
+  },
+  {
+   "area": "young",
+   "level": "little",
+   "text": "nog geen set met zowel release-week 1 als week 5 in het logboek — de eerste meting volgt automatisch"
+  },
+  {
+   "area": "slabs",
+   "level": "ok",
+   "text": "34/61 slab-kansen zijn 30 d na melding nog rendabel"
+  },
+  {
+   "area": "data",
+   "level": "info",
+   "text": "2 sets met > 25% verschil CardTrader ↔ Cardmarket: dbfw:FB07, dbfw:FB01"
+  },
+  {
+   "area": "data",
+   "level": "info",
+   "text": "nachtruns met data: 27/30 dagen (laatste week 7/7)"
+  },
+  {
+   "area": "berichten",
+   "level": "info",
+   "text": "berichten 30 d: buy 3, new_group 3, new_sealed 3, slab 6"
+  }
+ ],
+ "samples": {
+  "sets": 33,
+  "signals": 75
+ }
+}

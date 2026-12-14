@@ -335,6 +335,13 @@ def report(day, latest=None, send=True):
                        + (" · echte inkoop toegestaan" if gid in (acfg["buy"].get("real") or {}).get("games", []) else " · alleen papier"))
     lines += ["", "## Maandchecks", ""] + [f"- {x}" for x in chk]
     tg += [x.replace("**", "") for x in chk[:3]]
+    try:                                                     # what the self-evaluation concludes from the signal log
+        from . import evaluate
+        ev_lines, ev_tg = evaluate.report_section(evaluate.evaluate(day[:10], latest, acfg))
+        lines += ev_lines
+        tg += ev_tg
+    except Exception as e:  # noqa: BLE001
+        log.error("evaluation section failed: %s", e)
     lines += ["", "## Posities", "", "| soort | set/kaart | geopend | koop € | bron | nu € | P&L | EV toen → nu |", "|---|---|---|---|---|---|---|---|"]
     for p, v, pnl, ev_now in sorted(rows, key=lambda r: (r[0]["kind"], r[0]["opened"])):
         ev = f"€{p['ev_then']:.0f} → €{ev_now:.0f}" if p.get("ev_then") is not None and ev_now is not None else "—"
