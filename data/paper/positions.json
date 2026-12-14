@@ -1212,6 +1212,20 @@
    "source": "CardTrader EU laagste ask + €5 verzending",
    "status": "open",
    "tcg_then": 111.05
+  },
+  {
+   "code": "SB02",
+   "game": "dbfw",
+   "key": "dbfw:SB02:SB02-033:GOLD",
+   "kind": "raw",
+   "name": "Son Goku SB02-033 SCR_AA",
+   "net_then": 230.12,
+   "opened": "2026-12-13",
+   "price": 228.21,
+   "psa10_then": 730.99,
+   "source": "TCGplayer market (raw)",
+   "status": "open",
+   "tcg_then": 228.21
   }
  ]
 }
