@@ -91,6 +91,13 @@ def main(argv=None):
             active = st.get("active", {})
             latest["sent_slabs"] = st.get("sent_slabs", {})      # page: mark slab candidates already sent to Telegram
             store.write_json(LATEST, latest)
+            try:                                   # silent self-evaluation: log today's market + delivered signals, recompute findings
+                from . import evaluate
+                from .config import load_alerts
+                evaluate.record_day(day, latest, alerts)
+                evaluate.evaluate(day, latest, load_alerts())
+            except Exception as e:  # noqa: BLE001 — never let the evaluation stop the nightly run
+                log.error("evaluate failed: %s", e)
             if open_positions(day, latest, alerts, active_buy={k.split(":")[-1] for k in active if k.startswith("buy:")}):
                 from .build import paper_summary       # new positions → refresh the page's portfolio block right away
                 latest["paper"] = paper_summary(latest)

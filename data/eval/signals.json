@@ -1,0 +1,610 @@
+[
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 62.21,
+  "raw": 14,
+  "ref": "dbfw:FB01:FB01-096:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 114.08,
+  "raw": 22,
+  "ref": "dbfw:FB01:FB01-139:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 118.02,
+  "raw": 44.95,
+  "ref": "dbfw:FB02:FB02-139:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 86.61,
+  "raw": 14.8,
+  "ref": "dbfw:FB02:FB02-140:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 210.51,
+  "raw": 123,
+  "ref": "dbfw:FB03:FB03-139:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 171.08,
+  "raw": 604.99,
+  "ref": "dbfw:FB03:FB03-140:SAA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 87.31,
+  "raw": 23,
+  "ref": "dbfw:FB05:FB05-030:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 114.92,
+  "raw": 55,
+  "ref": "dbfw:FB05:FB05-119:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 75.07,
+  "raw": 27,
+  "ref": "dbfw:FB05:FB05-120:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 75.57,
+  "raw": 22.99,
+  "ref": "dbfw:FB07:FB07-058:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 111.8,
+  "raw": 34.99,
+  "ref": "dbfw:FB07:FB07-114:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 57.06,
+  "raw": 44.99,
+  "ref": "dbfw:FB08:FB08-007:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 71.64,
+  "raw": 26.5,
+  "ref": "dbfw:FB08:FB08-087:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 97.79,
+  "raw": 64,
+  "ref": "dbfw:FB08:FB08-106:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 72.53,
+  "raw": 25,
+  "ref": "dbfw:FB08:FB08-121:"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 64.82,
+  "raw": 35,
+  "ref": "dbfw:FB08:FB08-121:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 79.0,
+  "raw": 55,
+  "ref": "dbfw:FB08:FB08-122:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 62.86,
+  "raw": 49,
+  "ref": "dbfw:FB10:FB10-070:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 116.12,
+  "raw": 64.99,
+  "ref": "dbfw:FB10:FB10-121:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 616.67,
+  "raw": 105,
+  "ref": "dbfw:SB01:SB01-001:GOLD"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 194.53,
+  "raw": 29.95,
+  "ref": "dbfw:SB01:SB01-026:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 185.78,
+  "raw": 165,
+  "ref": "dbfw:SB01:SB01-057:AA"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 83.48,
+  "raw": 205.64,
+  "ref": "dbfw:SB02:SB02-017:GOLD"
+ },
+ {
+  "day": "2026-10-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 78.03,
+  "raw": 156.64,
+  "ref": "dbfw:SB02:SB02-043:AA"
+ },
+ {
+  "day": "2026-10-19",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 714.71,
+  "raw": 605,
+  "ref": "dbfw:FB04:FB04-129:SAA"
+ },
+ {
+  "day": "2026-10-19",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 63.94,
+  "raw": 88,
+  "ref": "dbfw:FB09:FB09-123:AA"
+ },
+ {
+  "day": "2026-10-19",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 57.68,
+  "raw": 195,
+  "ref": "dbfw:SB01:SB01-018:AA"
+ },
+ {
+  "day": "2026-10-28",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 72.59,
+  "raw": 20,
+  "ref": "dbfw:FB06:FB06-120:"
+ },
+ {
+  "day": "2026-10-29",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 56.42,
+  "raw": 52.99,
+  "ref": "dbfw:FB09:FB09-100:AA"
+ },
+ {
+  "day": "2026-10-30",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 77.71,
+  "raw": 180.0,
+  "ref": "dbfw:SB02:FB06-119:AA"
+ },
+ {
+  "day": "2026-11-01",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 264.02,
+  "raw": 125.64,
+  "ref": "dbfw:SB01:SB01-025:AA"
+ },
+ {
+  "day": "2026-11-01",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 211.86,
+  "raw": 220,
+  "ref": "dbs:BT27:BT27-001:SLR"
+ },
+ {
+  "day": "2026-11-01",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 154.02,
+  "raw": 40,
+  "ref": "dbs:BT29:BT29-002:SLR"
+ },
+ {
+  "day": "2026-11-01",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 149.55,
+  "raw": 144,
+  "ref": "dbs:BT30:BT30-015:SPR"
+ },
+ {
+  "day": "2026-11-01",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 176.09,
+  "raw": 245,
+  "ref": "dbs:BT30:BT30-151:SCR"
+ },
+ {
+  "day": "2026-11-02",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 124.08,
+  "raw": 19.9,
+  "ref": "dbfw:FB07:FB07-104:AA"
+ },
+ {
+  "day": "2026-11-02",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 136.0,
+  "raw": 86.28,
+  "ref": "dbs:BT28:BT28-074:SPR"
+ },
+ {
+  "day": "2026-11-02",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 71.1,
+  "raw": 26,
+  "ref": "dbs:BT28:BT28-105:SLR"
+ },
+ {
+  "day": "2026-11-02",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 119.04,
+  "raw": 65,
+  "ref": "dbs:BT30:BT30-016:SLR"
+ },
+ {
+  "day": "2026-11-02",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 121.5,
+  "raw": 79,
+  "ref": "dbs:BT30:BT30-149:SCR"
+ },
+ {
+  "day": "2026-11-03",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 64.88,
+  "raw": 50.0,
+  "ref": "dbs:BT26:BT26-049:SPR"
+ },
+ {
+  "day": "2026-11-05",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 106.43,
+  "raw": 17,
+  "ref": "dbfw:FB06:FB06-103:AA"
+ },
+ {
+  "day": "2026-11-05",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 125.61,
+  "raw": 105,
+  "ref": "dbfw:FB07:FB07-105:AA"
+ },
+ {
+  "day": "2026-11-05",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 76.85,
+  "raw": 25,
+  "ref": "dbfw:FB09:FB09-060:AA"
+ },
+ {
+  "day": "2026-11-05",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 74.93,
+  "raw": 25,
+  "ref": "dbs:BT28:BT28-106:SLR"
+ },
+ {
+  "day": "2026-11-06",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 86.44,
+  "raw": 24,
+  "ref": "dbfw:FB07:FB07-122:"
+ },
+ {
+  "day": "2026-11-07",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 105.05,
+  "raw": 9.99,
+  "ref": "dbfw:FB04:FB04-129:"
+ },
+ {
+  "day": "2026-11-07",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 136.25,
+  "raw": 90,
+  "ref": "dbfw:FB06:FB06-120:AA"
+ },
+ {
+  "day": "2026-11-07",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 66.04,
+  "raw": 15,
+  "ref": "dbfw:FB07:FB07-121:"
+ },
+ {
+  "day": "2026-11-07",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 178.38,
+  "raw": 55,
+  "ref": "dbfw:FB07:FB07-121:AA"
+ },
+ {
+  "day": "2026-11-08",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 974.49,
+  "raw": 270,
+  "ref": "riftbound:SFD:227/221:ON"
+ },
+ {
+  "day": "2026-11-09",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 735.46,
+  "raw": 595,
+  "ref": "dbfw:FB07:FB07-122:AA"
+ },
+ {
+  "day": "2026-11-10",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 350.45,
+  "raw": 285,
+  "ref": "dbfw:SB01:SB01-045:GOLD"
+ },
+ {
+  "day": "2026-11-11",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 1039.53,
+  "raw": 605,
+  "ref": "dbfw:FB05:FB05-120:SAA"
+ },
+ {
+  "day": "2026-11-11",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 401.04,
+  "raw": 255,
+  "ref": "dbfw:SB01:FB04-051:GOLD"
+ },
+ {
+  "day": "2026-11-11",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 222.88,
+  "raw": 255,
+  "ref": "dbs:BT31:BT31-150:SCR"
+ },
+ {
+  "day": "2026-11-11",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 3352.34,
+  "raw": 1195,
+  "ref": "riftbound:OGN:303*/298:SIG"
+ },
+ {
+  "day": "2026-11-11",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 864.55,
+  "raw": 305,
+  "ref": "riftbound:SFD:224*/221:SIG"
+ },
+ {
+  "day": "2026-11-12",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 63.6,
+  "raw": 32,
+  "ref": "dbs:BT27:BT27-022:SPR"
+ },
+ {
+  "day": "2026-11-12",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 116.0,
+  "raw": 24.49,
+  "ref": "dbs:BT29:BT29-088:SPR"
+ },
+ {
+  "day": "2026-11-13",
+  "ev": 118.28,
+  "gid": "dbfw",
+  "kind": "buy",
+  "price": 144.64,
+  "ratio": 0.818,
+  "ref": "FB11",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-11-13",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 98.01,
+  "raw": 105,
+  "ref": "dbs:BT29:BT29-086:SLR"
+ },
+ {
+  "day": "2026-11-15",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 109.88,
+  "raw": 122.99,
+  "ref": "dbs:BT30:BT30-150:SCR"
+ },
+ {
+  "day": "2026-11-16",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 101.19,
+  "raw": 40,
+  "ref": "dbfw:FB09:FB09-037:AA"
+ },
+ {
+  "day": "2026-11-19",
+  "ev": 112.0,
+  "gid": "riftbound",
+  "kind": "buy",
+  "price": 106.64,
+  "ratio": 1.05,
+  "ref": "VEN",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-11-26",
+  "ev": 209.17,
+  "gid": "dbs",
+  "kind": "buy",
+  "price": 151.64,
+  "ratio": 1.379,
+  "ref": "BT31",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-11-27",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 725.97,
+  "raw": 402,
+  "ref": "riftbound:OGN:307*/298:SIG"
+ },
+ {
+  "day": "2026-11-27",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 442.0,
+  "raw": 255,
+  "ref": "riftbound:SFD:233*/221:SIG"
+ },
+ {
+  "day": "2026-11-30",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 173.37,
+  "raw": 185.65,
+  "ref": "dbfw:SB02:SB02-033:GOLD"
+ },
+ {
+  "day": "2026-11-30",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 305.78,
+  "raw": 554,
+  "ref": "riftbound:OGN:304*/298:SIG"
+ },
+ {
+  "day": "2026-12-01",
+  "ev": 110.16,
+  "gid": "dbfw",
+  "kind": "buy",
+  "price": 136.64,
+  "ratio": 0.806,
+  "ref": "FB11",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-03",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 416.01,
+  "raw": 305,
+  "ref": "riftbound:OGN:306*/298:SIG"
+ },
+ {
+  "day": "2026-12-08",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 64.12,
+  "raw": 17.9,
+  "ref": "dbfw:FB05:FB05-119:"
+ },
+ {
+  "day": "2026-12-08",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 73.12,
+  "raw": 37,
+  "ref": "dbs:BT28:BT28-079:SLR"
+ },
+ {
+  "day": "2026-12-11",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 1077.85,
+  "raw": 255,
+  "ref": "riftbound:SFD:230*/221:SIG"
+ }
+]
