@@ -38,9 +38,15 @@ def validate(day):
         card_kinds = {c for c, meta in m["sets"].items() if meta["kind"] in ("booster", "starter")}
         keys = Counter(p.key for p in prods if p.number and p.set_code in card_kinds)
         dups = {k: n for k, n in keys.items() if n > 1}
-        if dups:
-            findings.append(_f("warn", "duplicate_keys", f"{len(dups)} canonical keys occur more than once",
-                               ids=sorted(dups)[:30]))
+        # only a duplicate among HIT cards changes an EV; two commons sharing a number (FB12-112 Frieza / Contingency Plan,
+        # TCGplayer 2026-12) is a source typo without effect — reported as info
+        hit_keys = {p.key for p in prods if p.hit_class}
+        hard = sorted(k for k in dups if k in hit_keys)
+        soft = sorted(k for k in dups if k not in hit_keys)
+        if hard:
+            findings.append(_f("warn", "duplicate_keys", f"{len(hard)} hit-card keys occur more than once", ids=hard[:30]))
+        if soft:
+            findings.append(_f("info", "duplicate_keys_minor", f"{len(soft)} non-hit keys occur more than once", ids=soft[:30]))
         # 3. number/name mismatch: '... - FB10-067' in name but Number says FB10-068
         mism = []
         for p in prods:
