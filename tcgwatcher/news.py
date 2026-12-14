@@ -359,6 +359,27 @@ def run(http=None, day=None, send=True):
     for sid in list(health):
         if sid not in errors:
             health.pop(sid, None)                           # recovered: the count starts over
+    # ⏰ agenda (config/calendar.yaml): one message the day before and one on the day itself, from 08:00 UTC
+    if dt.datetime.utcnow().hour >= 8:
+        try:
+            import yaml
+            from . import ROOT
+            cal = yaml.safe_load(open(ROOT / "config" / "calendar.yaml", encoding="utf-8")) or {}
+        except (FileNotFoundError, AttributeError):
+            cal = {}
+        sent_cal = state.setdefault("calendar", {})
+        for e in cal.get("events", []):
+            d = (dt.date.fromisoformat(str(e["date"])) - dt.date.fromisoformat(day)).days
+            if d not in (0, 1):
+                continue
+            ck = f"{e['date']}|{e['title']}|{d}"
+            if ck in sent_cal:
+                continue
+            sent_cal[ck] = day
+            game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters"}.get(e.get("game"), "Fusion World")
+            msgs.append({"key": f"cal|{ck}", "kind": "news",
+                         "text": f"⏰ <b>{game} · {'VANDAAG' if d == 0 else 'MORGEN'}{' ' + e['time'] if e.get('time') else ''}</b>\n{html.escape(e['title'])}",
+                         "buttons": [[("Bekijk", e["url"])]] if e.get("url") else None})
     path = store.DATA / "news" / f"{day}.json"
     prev = store.read_json(path, {"results": []})
     store.write_json(path, {"day": day, "fetched_at": now, "errors": errors, "results": prev.get("results", []) + found})

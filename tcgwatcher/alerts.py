@@ -11,6 +11,7 @@ Muting: send `/mute FB10` (or `/mute all`, `/unmute FB10`, `/status`) to the bot
 State (data/state/alerts.json): active episodes, seen groups/sealed, muted sets, previous ranking, quality fingerprint.
 """
 import datetime as dt
+import json
 import logging
 from .config import load_alerts, load_games
 from . import store, telegram
@@ -117,9 +118,29 @@ def run(day, quality=None, send=True):
                     state["active"].pop(key, None)
                     continue
                 ratio = bb["ratio"] or 0
+                # price history per set (last 10 days) for the 📉 drop signal and the weekly overview
+                hist = state.setdefault("box_hist", {}).setdefault(f"{gid}:{s['code']}", [])
+                if not hist or hist[-1][0] != day:
+                    hist.append([day, bb["price"]]); del hist[:-10]
+                week = [p for d, p in hist if (dt.date.fromisoformat(day) - dt.date.fromisoformat(d)).days <= 7]
+                if ratio >= 0.6 and len(week) >= 3 and bb["price"] <= 0.9 * max(week):
+                    dkey = f"drop:{gid}:{s['code']}:{dt.date.fromisoformat(day).isocalendar()[1]}"
+                    if dkey not in state.setdefault("drops", {}):
+                        m = drop_card(gid, gdata, s, max(week), buy["threshold"])
+                        m["on_sent"] = {"drops": (dkey, day)}
+                        msgs.append(m)
                 if ratio < buy["threshold"]:
                     state["active"].pop(key, None)
+                    nkey = f"near:{gid}:{s['code']}"
+                    if ratio >= buy["threshold"] - buy.get("near_margin", 0.07):
+                        if nkey not in state.setdefault("near", {}):
+                            m = near_card(gid, gdata, s, buy["threshold"])
+                            m["on_sent"] = {"near": (nkey, {"since": day, "price": bb["price"]})}
+                            msgs.append(m)
+                    else:
+                        state.setdefault("near", {}).pop(nkey, None)    # left the zone: a later approach alerts again
                     continue
+                state.setdefault("near", {}).pop(f"near:{gid}:{s['code']}", None)
                 ep = state["active"].get(key)
                 if ep and not (isinstance(ep, dict) and bb["price"] <= ep["price"] * (1 - buy.get("rearm_improvement", 0.1))):
                     continue        # already alerted this episode and the price did not improve enough
@@ -194,7 +215,16 @@ def run(day, quality=None, send=True):
         # next day brings new ones). Every game with an unsent candidate gets a slot, then by net with at most 2 per game.
         # A sent card never comes back; the page keeps all of them, marked 📨.
         sent = state.setdefault("sent_slabs", {})
-        fresh = [i for i in all_items if f"{i['gid']}:{i['key']}" not in sent]
+        # a card already sent comes back only when it got ≥ 20% cheaper than when it was sent: that is a new chance
+        def _fresh(i):
+            prev = sent.get(f"{i['gid']}:{i['key']}")
+            if not prev:
+                return True
+            if prev.get("raw") and i["raw"] <= 0.8 * prev["raw"]:
+                i["cheaper_than"] = prev["raw"]
+                return True
+            return False
+        fresh = [i for i in all_items if _fresh(i)]
         top = pick_top5(fresh)
         if top:
             keys = [f"{i['gid']}:{i['key']}" for i in top]
@@ -203,7 +233,8 @@ def run(day, quality=None, send=True):
                 g, o = i["g"], i["opts"][0]
                 cls = "Gold (Manga)" if i["key"].endswith(":GOLD") else g["class"].replace("_AA", " AA")
                 thin = " · ⚠️ dunne markt" if g["top_n"] < cfg.get("grading", {}).get("min_top_n", 3) else ""
-                lines.append(f"<b>#{rank} · {_card(g['name'], g['number'])} {cls}</b> · {i['short']} {g['set']}\n"
+                lines.append(f"<b>#{rank} · {_card(g['name'], g['number'])} {cls}</b> · {i['short']} {g['set']}"
+                             + (f" · 🔻 was €{i['cheaper_than']:.0f} bij melding" if i.get("cheaper_than") else "") + "\n"
                              f"raw <b>€{i['raw']:.0f}</b> ({o['src'].split(' (')[0]}) → {g['service']} {g['top_grade']} €{g['top_median']:.0f} "
                              f"({g['top_n']} listings{thin}) · netto <b>€{i['net']:.0f}</b>"
                              + (f"\n⚠️ {1 - i['raw'] / g['raw_eur']:.0%} onder marktwaarde — check verkoper" if i["raw"] < 0.5 * g["raw_eur"] else ""))
@@ -225,7 +256,7 @@ def run(day, quality=None, send=True):
         # 5. briefing: daily | weekly (Sunday) | off
         mode = cfg.get("briefing", "weekly")
         if mode == "daily" or (mode == "weekly" and dt.date.fromisoformat(day).weekday() == 6):
-            msgs.append(briefing(day, latest, state, quality))
+            msgs.append(weekly_overview(day, latest, state, cfg))
         else:
             _remember_ranking(latest, state)
 
@@ -235,7 +266,7 @@ def run(day, quality=None, send=True):
     if len(msgs) > MAX_PER_RUN:
         log.warning("%d messages, capping at %d (rest only in data/alerts)", len(msgs), MAX_PER_RUN)
     # cap by importance, not by construction order: a flood of news must never push a KOOP/SLAB past the cap
-    prio = {"buy": 0, "slab": 1, "retail": 2, "quality": 3, "news": 4, "new_sealed": 5, "new_group": 6, "briefing": 7, "status": 8}
+    prio = {"buy": 0, "drop": 1, "slab": 2, "near": 3, "retail": 4, "briefing": 5, "quality": 6, "news": 7, "new_sealed": 8, "new_group": 9, "status": 10}
     msgs.sort(key=lambda m: prio.get(m["kind"], 9))
     for m in msgs:
         m["delivered"] = False
@@ -352,6 +383,87 @@ def pick_slabs(items, sent, gid=None, n=5):
 def _remember_ranking(latest, state):
     g = latest["games"].get("dbfw") or next(iter(latest["games"].values()))
     state["prev_ranking"] = {s["code"]: (s.get("best_buy") or {}).get("ratio") for s in g["sets"] if s.get("best_buy")}
+
+
+def _cheapest_button(bb):
+    return [(f"🛒 €{bb['price']:.0f} · {bb['source'].split(' (')[0]}", bb.get("url") or SITE_URL)]
+
+
+def near_card(gid, gdata, s, thr):
+    """👀 a set close under the buy threshold: what price makes it a KOOP."""
+    bb = s["best_buy"]
+    target = s["ev_eu_excl_saa"] / thr
+    return _m(f"near:{gid}:{s['code']}", "near",
+              f"👀 <b>BIJNA KOOP · {gdata.get('short', gid)} · {s['code']} {s['name']}</b>\n"
+              f"Ratio <b>{bb['ratio']:.2f}</b> (drempel {thr}) · nu €{bb['price']:.0f} bij {bb['source']}\n"
+              f"→ <b>KOOP vanaf €{target:.0f}</b> (hits €{s['ev_eu_excl_saa']:.0f} per box)\n"
+              f"<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>",
+              photo=s.get("image"), buttons=[_cheapest_button(bb), [("📊 Radar", SITE_URL)]])
+
+
+def drop_card(gid, gdata, s, was, thr):
+    """📉 a box got ≥ 10% cheaper within a week."""
+    bb = s["best_buy"]
+    return _m(f"drop:{gid}:{s['code']}", "drop",
+              f"📉 <b>GOEDKOPER · {gdata.get('short', gid)} · {s['code']} {s['name']}</b>\n"
+              f"€{was:.0f} → <b>€{bb['price']:.0f}</b> ({bb['price'] / was - 1:+.0%} in 7 dagen) bij {bb['source']}\n"
+              f"Ratio nu <b>{bb['ratio']:.2f}</b> (drempel {thr}) · KOOP vanaf €{s['ev_eu_excl_saa'] / thr:.0f}",
+              photo=s.get("image"), buttons=[_cheapest_button(bb), [("📊 Radar", SITE_URL)]])
+
+
+def weekly_overview(day, latest, state, cfg):
+    """📋 Sunday overview across games: live KOOPs, near-buys with their target price, the week's price moves, unsent slab
+    chances, the coming dates (config/calendar.yaml) and the week's official news — so a quiet week still says where things stand."""
+    import yaml
+    from . import ROOT
+    buy0 = cfg.get("buy", {})
+    lines, btns = [f"📋 <b>Weekoverzicht · {_nl_date(day)}</b>"], []
+    koop, near, moves = [], [], []
+    for gid, g in latest["games"].items():
+        if not g.get("alerts", True):
+            continue
+        thr = (buy0.get("threshold_by_game") or {}).get(gid, buy0.get("threshold", 0.8))
+        for s in g.get("sets", []):
+            bb = s.get("best_buy") or {}
+            r = bb.get("ratio") or 0
+            if not bb or set(s["flags"]) & set(cfg.get("exclude_flags", [])) or "presale" in s["flags"]:
+                continue
+            tag = f"{g.get('short', gid)} {s['code']}"
+            if r >= thr:
+                koop.append((r, f"🎯 {tag} · ratio {r:.2f} · €{bb['price']:.0f} {bb['source']}", bb))
+            elif r >= thr - 0.12:
+                near.append((r, f"👀 {tag} · {r:.2f} · nu €{bb['price']:.0f} → koop vanaf €{s['ev_eu_excl_saa'] / thr:.0f}"))
+            hist = (state.get("box_hist") or {}).get(f"{gid}:{s['code']}", [])
+            old = [p for d, p in hist if 6 <= (dt.date.fromisoformat(day) - dt.date.fromisoformat(d)).days <= 8]
+            if old and bb.get("price") and abs(bb["price"] / old[0] - 1) >= 0.05:
+                moves.append((bb["price"] / old[0] - 1, f"{'📉' if bb['price'] < old[0] else '📈'} {tag} €{old[0]:.0f} → €{bb['price']:.0f} ({bb['price'] / old[0] - 1:+.0%})"))
+    lines.append("\n<b>Koop-signalen</b>\n" + ("\n".join(t for _, t, _ in sorted(koop, key=lambda x: -x[0])) or "geen"))
+    for _, _, bb in sorted(koop, key=lambda x: -x[0])[:3]:
+        btns.append(_cheapest_button(bb))
+    lines.append("\n<b>Bijna (binnen 0,12 van de drempel)</b>\n" + ("\n".join(t for _, t in sorted(near, key=lambda x: -x[0])[:6]) or "geen"))
+    if moves:
+        lines.append("\n<b>Prijzen deze week (≥ 5%)</b>\n" + "\n".join(t for _, t in sorted(moves)[:6]))
+    sent = state.get("sent_slabs", {})
+    pool = [(gid, x) for gid, g in latest["games"].items() for x in g.get("grade_signals", [])]
+    fresh = [x for gid, x in pool if f"{gid}:{x['key']}" not in sent]
+    lines.append(f"\n<b>Slabs</b>\n{len(pool)} rendabele kandidaten · {len(fresh)} nog niet gemeld"
+                 + (f" · beste nieuwe: {_card(max(fresh, key=lambda x: x['net'])['name'], '')} netto €{max(x['net'] for x in fresh):.0f}" if fresh else ""))
+    try:
+        cal = yaml.safe_load(open(ROOT / "config" / "calendar.yaml", encoding="utf-8")) or {}
+    except FileNotFoundError:
+        cal = {}
+    today = dt.date.fromisoformat(day)
+    soon = sorted((e for e in cal.get("events", []) if 0 <= (dt.date.fromisoformat(str(e["date"])) - today).days <= 21), key=lambda e: str(e["date"]))
+    if soon:
+        lines.append("\n<b>Agenda (3 weken)</b>\n" + "\n".join(f"📅 {_nl_date(str(e['date']))}{' ' + e['time'] if e.get('time') else ''} · {e['title']}" for e in soon))
+    try:
+        ns = json.load(open(store.state_path("news"), encoding="utf-8")).get("seen", {})
+    except (FileNotFoundError, ValueError):
+        ns = {}
+    wk = [v for v in ns.values() if v.get("seen") and 0 <= (today - dt.date.fromisoformat(v["seen"])).days < 7 and v.get("title")]
+    if wk:
+        lines.append(f"\n<b>Officieel nieuws deze week ({len(wk)})</b>\n" + "\n".join("• " + v["title"][:80] for v in wk[:6]))
+    return _m(f"briefing:{day}", "briefing", "\n".join(lines), buttons=btns + [[("📊 Open radar", SITE_URL)]])
 
 
 def briefing(day, latest, state, quality):

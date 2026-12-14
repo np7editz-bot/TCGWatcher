@@ -100,7 +100,7 @@ games:
     alerts: true                     # on since the 2026-11-01 review, with the wider buy threshold (alerts.yaml threshold_by_game)
     # Variants that do not come out of a regular booster box (Collector Booster parallels, serial-numbered): tracked as cards,
     # never a hit in the box EV. BT24 showed EV €545 because one serial-numbered 'SR' (Cardmarket sales ~€1,550) counted as a box pull.
-    box_excluded_variants: [CB, CBG, CBS, SN, GOLDSTAMP, SILVER]   # + Collector's Selection gold-stamped / silver parallels
+    box_excluded_variants: [CB, CBG, CBS, SN, GOLDSTAMP, SILVER, AGR]   # + Collector's Selection gold-stamped / silver parallels; AGR: 1 in thousands of boxes
     cardmarket_box_buy: false        # Masters box pages mix EN/FR/JP listings and the public price guide has no language split:
                                      # Cardmarket is a comparison line here, never the buy price (CardTrader/eBay/retail are EN-filtered)
     ebay_sets: 8
@@ -162,6 +162,7 @@ games:
       - { suffix: "(Gold-Stamped", code: "GOLDSTAMP" }
       - { suffix: "(Gold Stamped", code: "GOLDSTAMP" }
       - { suffix: "(God Rare)", code: "GDR" }
+      - { suffix: "(Anniversary God Rare)", code: "AGR" }   # BT32: 200 copies worldwide, listed as "Secret Rare" with the SCR's number
       - { suffix: "(Collector Booster Silver", code: "CBS" }
       - { suffix: "(Collector Booster Gold", code: "CBG" }
       - { suffix: "(Collector Booster", code: "CB" }

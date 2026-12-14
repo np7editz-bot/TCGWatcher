@@ -5,6 +5,7 @@ buy:
   threshold_by_game:       # games whose pull rates are still assumptions get a wider margin (review 2026-11-01)
     dbs: 0.85              # December review: Masters boxes +23% vs control 0% (BT29, BT30 winners) → 0.90 → 0.85
     riftbound: 0.90        # December review: boxes −3%, control −5% → too little evidence, stays 0.90
+  near_margin: 0.07         # 👀 BIJNA KOOP when the ratio is this close under the threshold (once per approach)
   real:                    # rules for a REAL purchase (plan 2026-11, review 2026-12); each KOOP message checks them
     min_ratio: 0.85
     min_age_days: 28
@@ -36,7 +37,7 @@ grading:                   # 📈 GRADE-KANS: buy raw, grade, sell graded (asks 
     PSA: { cost_eur: 25, mix: { "10": 0.40, "9": 0.60 } }
     BGS: { cost_eur: 30, mix: { "10": 0.10, "9.5": 0.45, "9": 0.45 } }   # BGS 10 (Pristine) is rare; 9.5 is the usual 'gem'
     CGC: { cost_eur: 22, mix: { "10": 0.35, "9.5": 0.35, "9": 0.30 } }
-briefing: off              # daily | weekly (Sunday) | off — only actionable messages with shop buttons
+briefing: weekly           # daily | weekly (Sunday) | off — 📋 weekoverzicht: KOOPs, bijna-kopen, prijsbewegingen, slabs, agenda, nieuws
 ratio:
   threshold: 0.60          # legacy US ratio (page only; no longer alerts)
   include_saa: false

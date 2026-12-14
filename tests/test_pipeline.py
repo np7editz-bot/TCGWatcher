@@ -77,8 +77,9 @@ def test_canonical_keys_and_composition(dbfw):
     # ST01 has 20 packs: estimates are scaled
     assert scored["ST01"]["composition"]["SR"]["est"] == pytest.approx(5.5 * 20 / 24, abs=0.001)
     assert "story" in scored["ST01"]["flags"]
-    assert "presale" in scored["FB12"]["flags"]      # catalog is current state: FB11 lost presale on release day
-    assert "no_cards" in scored["FB12"]["flags"]
+    # FB12 (EN release 18 Dec 2026): the catalogue is the CURRENT state, so FB12 moves presale → young as the cards and
+    # release date arrive; it must never count as a settled set while its EV is still forming
+    assert {"presale", "young", "no_cards"} & set(scored["FB12"]["flags"])
 
 
 def test_validation_clean_after_number_fixes():
@@ -395,3 +396,24 @@ def test_real_slab_position_without_grade_does_not_crash(tmp_path, monkeypatch):
                    open(tmp_path / "config" / "real_positions.yaml", "w"))
     r = paper.real_positions()[0]
     assert paper.value_now(r, {"games": {"dbfw": {}}}, None) == (None, None)
+
+
+def test_near_buy_and_price_drop_cards():
+    from tcgwatcher.alerts import near_card, drop_card
+    s = {"code": "FB11", "name": "Unknown Battle", "ev_eu_excl_saa": 106.5, "image": None,
+         "best_buy": {"ratio": 0.78, "price": 136.0, "source": "CardTrader Zero", "url": "https://ct/fb11"}}
+    n = near_card("dbfw", {"short": "FW"}, s, 0.8)
+    assert n["kind"] == "near" and "KOOP vanaf €133" in n["text"] and n["buttons"][0][0][1] == "https://ct/fb11"
+    d = drop_card("dbfw", {"short": "FW"}, s, 155.0, 0.8)
+    assert d["kind"] == "drop" and "€155 → <b>€136</b>" in d["text"] and "-12%" in d["text"]
+
+
+def test_weekly_overview_lists_koop_near_and_calendar():
+    from tcgwatcher.alerts import weekly_overview
+    latest = {"games": {"dbs": {"short": "Masters", "alerts": True, "grade_signals": [], "sets": [
+        {"code": "BT31", "flags": [], "ev_eu_excl_saa": 206.0, "best_buy": {"ratio": 1.36, "price": 151.64, "source": "CardTrader Zero", "url": "u"}},
+        {"code": "BT30", "flags": [], "ev_eu_excl_saa": 157.7, "best_buy": {"ratio": 0.80, "price": 196.63, "source": "CardTrader Zero", "url": "u"}}]}}}
+    cfg = {"buy": {"threshold": 0.8, "threshold_by_game": {"dbs": 0.85}}, "exclude_flags": ["young"]}
+    m = weekly_overview("2027-01-03", latest, {}, cfg)
+    assert "🎯 Masters BT31" in m["text"] and "👀 Masters BT30" in m["text"] and "koop vanaf €186" in m["text"]
+    assert "Riftbound Legacy-loting: inschrijving open" in m["text"]           # from config/calendar.yaml, within 3 weeks
