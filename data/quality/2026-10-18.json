@@ -4,39 +4,31 @@
   "dbfw": {
    "findings": [
     {
-     "code": "duplicate_keys",
+     "code": "duplicate_keys_minor",
      "ids": [
       "dbfw:FB12:FB12-112:"
      ],
-     "level": "warn",
-     "message": "1 canonical keys occur more than once"
+     "level": "info",
+     "message": "1 non-hit keys occur more than once"
     }
    ],
    "market_priced": 4194,
    "priced": 4410,
    "products": 4736,
-   "status": "warn"
+   "status": "ok"
   },
   "dbs": {
    "findings": [
     {
-     "code": "duplicate_keys",
-     "ids": [
-      "dbs:BT32:BT32-156:"
-     ],
-     "level": "warn",
-     "message": "1 canonical keys occur more than once"
-    },
-    {
      "code": "low_market_coverage",
      "level": "info",
-     "message": "BT32: only 0% of 60 hit cards have a market price"
+     "message": "BT32: only 0% of 59 hit cards have a market price"
     }
    ],
    "market_priced": 10078,
    "priced": 11484,
    "products": 12238,
-   "status": "warn"
+   "status": "ok"
   },
   "naruto": {
    "findings": [],
@@ -56,5 +48,5 @@
    "status": "pending"
   }
  },
- "status": "warn"
+ "status": "ok"
 }

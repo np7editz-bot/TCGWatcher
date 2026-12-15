@@ -4,12 +4,12 @@
   "dbfw": {
    "findings": [
     {
-     "code": "duplicate_keys",
+     "code": "duplicate_keys_minor",
      "ids": [
       "dbfw:FB12:FB12-112:"
      ],
-     "level": "warn",
-     "message": "1 canonical keys occur more than once"
+     "level": "info",
+     "message": "1 non-hit keys occur more than once"
     },
     {
      "code": "low_market_coverage",
@@ -20,7 +20,7 @@
    "market_priced": 2026,
    "priced": 2111,
    "products": 4736,
-   "status": "warn"
+   "status": "ok"
   },
   "dbs": {
    "findings": [
@@ -50,5 +50,5 @@
    "status": "pending"
   }
  },
- "status": "warn"
+ "status": "ok"
 }

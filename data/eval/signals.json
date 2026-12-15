@@ -606,5 +606,71 @@
   "net": 1077.85,
   "raw": 255,
   "ref": "riftbound:SFD:230*/221:SIG"
+ },
+ {
+  "day": "2026-12-14",
+  "ev": null,
+  "gid": "riftbound",
+  "kind": "buy",
+  "price": null,
+  "ratio": null,
+  "ref": "GRFT",
+  "source": null
+ },
+ {
+  "day": "2026-12-14",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 239.04,
+  "raw": 155,
+  "ref": "dbfw:SB01:SB01-045:GOLD"
+ },
+ {
+  "day": "2026-12-14",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 113.57,
+  "raw": 30,
+  "ref": "dbfw:FB09:FB09-037:AA"
+ },
+ {
+  "day": "2026-12-14",
+  "ev": 106.03,
+  "gid": "dbfw",
+  "kind": "near",
+  "price": 136.0,
+  "ratio": 0.78,
+  "ref": "FB11",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-14",
+  "ev": 157.7,
+  "gid": "dbs",
+  "kind": "near",
+  "price": 196.63,
+  "ratio": 0.802,
+  "ref": "BT30",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-14",
+  "ev": 118.26,
+  "gid": "dbs",
+  "kind": "near",
+  "price": 151.63,
+  "ratio": 0.78,
+  "ref": "BT29",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-14",
+  "ev": 104.5,
+  "gid": "riftbound",
+  "kind": "near",
+  "price": 122.64,
+  "ratio": 0.852,
+  "ref": "UNL",
+  "source": "CardTrader Zero"
  }
 ]

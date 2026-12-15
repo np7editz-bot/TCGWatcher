@@ -1,48 +1,5 @@
 {
  "day": "2026-12-15",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-11-27T22:42:44Z",
-   "kind": "preorder->sold_out",
-   "old_price": 9.99,
-   "price": 9.99,
-   "price_obs": 12,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-15T11:26:46Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display - [ENG] (Pre-order - Release: 27.11.26)",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-eng"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "sold_out->in_stock",
-   "old_price": 8.99,
-   "price": 9.99,
-   "price_obs": 1,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-15T11:26:46Z",
-   "status": "in_stock",
-   "title": "Dragon Ball Super Card Game - Masters - B30 - Three Glorious Fighters - Booster [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b30-three-glorious-fighters-booster-eng-1"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "price_rise",
-   "old_price": 219.99,
-   "price": 249.99,
-   "price_obs": 1,
-   "product_kind": "box",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-15T11:26:46Z",
-   "status": "in_stock",
-   "title": "Dragon Ball Super Card Game - Masters - Wild Resurgence - Display - [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-wild-resurgence-display-eng"
-  }
- ]
+ "transitions": []
 }

@@ -1,5 +1,5 @@
 {
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "findings": [
   {
    "area": "signalen",
@@ -24,7 +24,7 @@
   {
    "area": "slabs",
    "level": "ok",
-   "text": "34/61 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "33/61 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
    "area": "data",
@@ -39,11 +39,11 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: buy 3, new_group 3, new_sealed 3, slab 6"
+   "text": "berichten 30 d: buy 4, near 4, new_group 3, new_sealed 3, slab 7"
   }
  ],
  "samples": {
   "sets": 33,
-  "signals": 75
+  "signals": 82
  }
 }

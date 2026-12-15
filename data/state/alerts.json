@@ -10,6 +10,11 @@
    "ratio": 1.05,
    "since": "2026-11-12"
   },
+  "buy_bundle:riftbound:GRFT": {
+   "price": 37.9,
+   "ratio": 1.858,
+   "since": "2026-12-14"
+  },
   "slab_digest:dbfw": {
    "day": "2026-10-18",
    "ids": [
@@ -21,25 +26,165 @@
    ]
   }
  },
+ "box_hist": {
+  "dbfw:FB01": [
+   [
+    "2026-12-14",
+    167
+   ]
+  ],
+  "dbfw:FB02": [
+   [
+    "2026-12-14",
+    113
+   ]
+  ],
+  "dbfw:FB03": [
+   [
+    "2026-12-14",
+    97
+   ]
+  ],
+  "dbfw:FB04": [
+   [
+    "2026-12-14",
+    80
+   ]
+  ],
+  "dbfw:FB05": [
+   [
+    "2026-12-14",
+    147.99
+   ]
+  ],
+  "dbfw:FB06": [
+   [
+    "2026-12-14",
+    405.64
+   ]
+  ],
+  "dbfw:FB07": [
+   [
+    "2026-12-14",
+    363
+   ]
+  ],
+  "dbfw:FB08": [
+   [
+    "2026-12-14",
+    177.95
+   ]
+  ],
+  "dbfw:FB09": [
+   [
+    "2026-12-14",
+    250.99
+   ]
+  ],
+  "dbfw:FB10": [
+   [
+    "2026-12-14",
+    188
+   ]
+  ],
+  "dbfw:FB11": [
+   [
+    "2026-12-14",
+    136.0
+   ]
+  ],
+  "dbs:BT27": [
+   [
+    "2026-12-14",
+    696.64
+   ]
+  ],
+  "dbs:BT28": [
+   [
+    "2026-12-14",
+    126.54
+   ]
+  ],
+  "dbs:BT29": [
+   [
+    "2026-12-14",
+    151.63
+   ]
+  ],
+  "dbs:BT30": [
+   [
+    "2026-12-14",
+    196.63
+   ]
+  ],
+  "dbs:BT31": [
+   [
+    "2026-12-14",
+    151.64
+   ]
+  ],
+  "riftbound:OGN": [
+   [
+    "2026-12-14",
+    195.64
+   ]
+  ],
+  "riftbound:SFD": [
+   [
+    "2026-12-14",
+    126.14
+   ]
+  ],
+  "riftbound:UNL": [
+   [
+    "2026-12-14",
+    122.64
+   ]
+  ],
+  "riftbound:VEN": [
+   [
+    "2026-12-14",
+    111.63
+   ]
+  ]
+ },
  "muted": [],
+ "near": {
+  "near:dbfw:FB11": {
+   "price": 136.0,
+   "since": "2026-12-14"
+  },
+  "near:dbs:BT29": {
+   "price": 151.63,
+   "since": "2026-12-14"
+  },
+  "near:dbs:BT30": {
+   "price": 196.63,
+   "since": "2026-12-14"
+  },
+  "near:riftbound:UNL": {
+   "price": 122.64,
+   "since": "2026-12-14"
+  }
+ },
  "prev_ranking": {
   "FB01": 0.437,
-  "FB02": 0.372,
-  "FB03": 0.473,
+  "FB02": 0.377,
+  "FB03": 0.478,
   "FB04": 0.333,
-  "FB05": 0.502,
+  "FB05": 0.501,
   "FB06": 0.222,
   "FB07": 0.454,
   "FB08": 0.566,
-  "FB09": 0.597,
-  "FB10": 0.651,
-  "FB11": 0.783,
-  "FB12": 0.0,
+  "FB09": 0.596,
+  "FB10": 0.65,
+  "FB11": 0.78,
+  "FB12": 1.153,
   "SB01": 0.434,
-  "SB02": 2.253,
-  "ST01": 0.485
+  "SB02": 2.268,
+  "ST01": 0.484
  },
- "quality_fp": "dbfw:duplicate_keys:dbfw:FB12:FB12-112:|dbs:duplicate_keys:dbs:BT32:BT32-156:|dbs:price_outlier_listing:736747:Son Goku, Fierce Battle (Anniversary God Rare):8995.99:mid|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG,riftbound:VEN:T05 // T06:",
+ "quality_fp": "dbfw:duplicate_keys_minor:dbfw:FB12:FB12-112:|riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG|riftbound:duplicate_keys_minor:riftbound:VEN:T05 // T06:",
  "seen_expansions": {
   "BE21": {
    "name": "Expansion Set: 5th Anniversary",
@@ -2059,10 +2204,10 @@
    "raw": 55
   },
   "dbfw:dbfw:FB09:FB09-037:AA": {
-   "day": "2026-11-16",
-   "net": 101.19,
-   "rank": 1,
-   "raw": 40
+   "day": "2026-12-14",
+   "net": 113.57,
+   "rank": 2,
+   "raw": 30
   },
   "dbfw:dbfw:FB09:FB09-060:AA": {
    "day": "2026-11-05",
@@ -2125,10 +2270,10 @@
    "raw": 29.95
   },
   "dbfw:dbfw:SB01:SB01-045:GOLD": {
-   "day": "2026-11-10",
-   "net": 350.45,
-   "rank": 3,
-   "raw": 285
+   "day": "2026-12-14",
+   "net": 239.04,
+   "rank": 1,
+   "raw": 155
   },
   "dbfw:dbfw:SB01:SB01-057:AA": {
    "day": "2026-10-18",

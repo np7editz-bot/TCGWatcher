@@ -1,0 +1,151 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Search?searchString=Gift%20of%20the%20Rift%20Rune%20Pack%20%2836%20Runes%29&language=1"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy_bundle:riftbound:GRFT",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/714486_200w.jpg",
+   "text": "🎯 <b>KOOP · Riftbound · Gift of the Rift Bundle</b>\nInhoud-EV <b>€70</b> vs prijs <b>€38</b> (Cardmarket) → ratio <b>1.86</b>\n<i>3× Origins booster €19, 3× Vendetta booster €14, 3× Unleashed booster €13, 3× Spiritforged booster €12, 4× Radiance booster €12</i>\nEV = packs × (set-EV excl. loterij ÷ 24) + geprijsde promo's; sleeves/runes/doos niet meegeteld"
+  },
+  {
+   "album": [
+    [
+     "https://cardtrader.com/uploads/blueprints/image/338488/preview_bulma-gold-fusion-world-manga-booster-01.jpg",
+     "<b>#1 · Bulma SB01-045 SCR AA</b> · Fusion World SB01\nraw €155 → netto €239"
+    ],
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/682032_in_1000x1000.jpg",
+     "<b>#2 · Son Goku FB09-037 SR AA</b> · Fusion World FB09\nraw €30 → netto €114"
+    ]
+   ],
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €155 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Manga-Booster-01-Fusion-World/Bulma-Bulma-SB01-045-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "🛒 #2 €30 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Dual-Evolution-Fusion-World/Son-Goku-FB09-037-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-14",
+   "kind": "slab",
+   "photo": null,
+   "text": "🏆 <b>2 nieuwe slab-kansen · Fusion World</b>\n\n<b>#1 · Bulma SB01-045 Gold (Manga)</b> · Fusion World SB01 · 🔻 was €285 bij melding\nraw <b>€155</b> (Cardmarket) → PSA 10 €634 (5 listings) · netto <b>€239</b>\n\n<b>#2 · Son Goku FB09-037 SR AA</b> · Fusion World FB09 · 🔻 was €40 bij melding\nraw <b>€30</b> (Cardmarket) → PSA 10 €255 (3 listings) · netto <b>€114</b>\n⚠️ 53% onder marktwaarde — check verkoper\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (71) staan op de radar met 📨; nog 3 nieuwe voor de komende dagen.</i>"
+  },
+  {
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 €136 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/403299"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:dbfw:FB11",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Fusion World · FB11 Brightness of Hope</b>\nRatio <b>0.78</b> (drempel 0.8) · nu €136 bij CardTrader Zero\n→ <b>KOOP vanaf €133</b> (hits €106 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  },
+  {
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 €197 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/379259"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:dbs:BT30",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Masters · BT30 Three Glorious Fighters</b>\nRatio <b>0.80</b> (drempel 0.85) · nu €197 bij CardTrader Zero\n→ <b>KOOP vanaf €186</b> (hits €158 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  },
+  {
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 €152 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/365511"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:dbs:BT29",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Masters · BT29 Fearsome Rivals</b>\nRatio <b>0.78</b> (drempel 0.85) · nu €152 bij CardTrader Zero\n→ <b>KOOP vanaf €139</b> (hits €118 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  },
+  {
+   "at": "2026-12-15T15:45:15Z",
+   "buttons": [
+    [
+     [
+      "🛒 €123 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/363127"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:riftbound:UNL",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Riftbound · UNL Unleashed</b>\nRatio <b>0.85</b> (drempel 0.9) · nu €123 bij CardTrader Zero\n→ <b>KOOP vanaf €116</b> (hits €104 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  }
+ ],
+ "day": "2026-12-14"
+}
