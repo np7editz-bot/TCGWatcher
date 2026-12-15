@@ -1,4 +1,5 @@
 {
+ "calendar": {},
  "health": {},
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
@@ -105,6 +106,16 @@
    "date": "2026-12-03",
    "seen": "2026-12-03",
    "title": "[DIGITAL ver.] Event Match 'Leader Limited Battle -YELLOW-' Now Live!"
+  },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_353.html": {
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "title": "[DIGITAL ver.] [Advance Notice] \"Rank Up Sets\" Coming Soon!"
+  },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_354.html": {
+   "date": "2026-12-15",
+   "seen": "2026-12-15",
+   "title": "[DIGITAL ver.] [Advance Notice] \"REACH THE GOD Supply & Alt-Art Card Collection Set\" Coming Soon!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/products/01_477.html": {
    "date": "2026-11-30",
@@ -1234,7 +1245,7 @@
  },
  "watch": {
   "watch_dbs_events": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1312,7 +1323,7 @@
    ]
   },
   "watch_dbs_events_eu": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "lines": [
     "EVENT | DRAGON BALL SUPER CARD GAME",
     "CHAMPIONSHIP",
@@ -1393,7 +1404,7 @@
    ]
   },
   "watch_fw_events": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "lines": [
     "EVENTS | Dragon Ball Super Card Game Fusion World - Official Web Site",
     "EVENTS",
@@ -1407,12 +1418,12 @@
     "ALL Official Events",
     "ALL Events",
     "Filter ALL Events",
-    "Period March 12 / 14, 2027",
-    "CHAMPIONSHIP 26-27 GRAND FINALS",
-    "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
     "Period January 1 - March 31, 2027",
     "Store Tournament 2027 Vol.1",
     "Store Tournament",
+    "Period March 12 / 14, 2027",
+    "CHAMPIONSHIP 26-27 GRAND FINALS",
+    "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
     "Period January 9 - 17, 2027",
     "CHAMPIONSHIP 26-27 FINALS",
     "Period December 11 - 17, 2026",
@@ -1432,7 +1443,7 @@
    ]
   },
   "watch_naruto_home": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "lines": [
     "EVENTS",
     "Arriving in June 2027",
@@ -1451,7 +1462,7 @@
    ]
   },
   "watch_rb_registration": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "lines": [
     "Riftbound | League of Legends Trading Card Game",
     "Registration Closed",
