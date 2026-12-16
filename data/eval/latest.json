@@ -1,10 +1,10 @@
 {
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "findings": [
   {
    "area": "signalen",
    "level": "little",
-   "text": "Fusion World: 0/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -6.0%, EV -10%) — te weinig data (n=1)"
+   "text": "Fusion World: 0/2 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -3.2%, EV -7%) — te weinig data (n=2)"
   },
   {
    "area": "signalen",
@@ -24,26 +24,23 @@
   {
    "area": "slabs",
    "level": "ok",
-   "text": "33/61 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "30/62 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
+   "advice": "nachtrun mist recent dagen of een bron ligt stil — Actions-log nalopen",
    "area": "data",
-   "level": "info",
-   "text": "2 sets met > 25% verschil CardTrader ↔ Cardmarket: dbfw:FB07, dbfw:FB01"
-  },
-  {
-   "area": "data",
-   "level": "info",
-   "text": "nachtruns met data: 27/30 dagen (laatste week 7/7)"
+   "level": "action",
+   "setting": "—",
+   "text": "nachtruns met data: 27/30 dagen (laatste week 7/7) · bron stuk: yt_naruto"
   },
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: buy 4, near 4, new_group 3, new_sealed 3, slab 7"
+   "text": "berichten 30 d: buy 5, near 4, new_group 3, new_sealed 3, slab 7"
   }
  ],
  "samples": {
   "sets": 33,
-  "signals": 82
+  "signals": 85
  }
 }

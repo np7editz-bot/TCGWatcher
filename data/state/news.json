@@ -1,12 +1,6 @@
 {
  "calendar": {},
- "health": {
-  "yt_naruto": {
-   "error": "no items parsed (page layout changed?)",
-   "fails": 1,
-   "since": "2026-12-16T05:56:14Z"
-  }
- },
+ "health": {},
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",

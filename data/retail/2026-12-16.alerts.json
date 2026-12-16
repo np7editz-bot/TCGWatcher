@@ -1,34 +1,5 @@
 {
  "day": "2026-12-16",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 9.99,
-   "price": 9.99,
-   "price_obs": 3,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-16T05:56:35Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - B30 - Three Glorious Fighters - Booster [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b30-three-glorious-fighters-booster-eng-1"
-  },
-  {
-   "first_seen": "2026-10-19T07:45:08Z",
-   "kind": "preorder->sold_out",
-   "old_price": 7.0,
-   "price": 7.0,
-   "price_obs": 203,
-   "product_kind": "pack",
-   "retailer": "breakthecase",
-   "seen": "2026-12-16T05:56:35Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Fusion World - FB11 - BRIGHTNESS OF HOPE - Booster – Englisch",
-   "trusted": true,
-   "url": "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb11-brightness-of-hope-booster-englisch"
-  }
- ]
+ "transitions": []
 }

@@ -672,5 +672,31 @@
   "ratio": 0.852,
   "ref": "UNL",
   "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-15",
+  "ev": null,
+  "gid": "riftbound",
+  "kind": "buy",
+  "price": null,
+  "ratio": null,
+  "ref": "GRFT",
+  "source": null
+ },
+ {
+  "day": "2026-12-15",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 100.41,
+  "raw": 43,
+  "ref": "dbfw:ST01:ST01-068:AA"
+ },
+ {
+  "day": "2026-12-15",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 73.46,
+  "raw": 39,
+  "ref": "dbfw:FB09:FB09-100:AA"
  }
 ]

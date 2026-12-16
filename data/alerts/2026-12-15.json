@@ -1,0 +1,63 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-16T09:45:09Z",
+   "buttons": [
+    [
+     [
+      "🛒 Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Search?searchString=Gift%20of%20the%20Rift%20Rune%20Pack%20%2836%20Runes%29&language=1"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy_bundle:riftbound:GRFT",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/714486_200w.jpg",
+   "text": "🎯 <b>KOOP · Riftbound · Gift of the Rift Bundle</b>\nInhoud-EV <b>€70</b> vs prijs <b>€28</b> (Cardmarket) → ratio <b>2.51</b>\n<i>3× Origins booster €19, 3× Vendetta booster €14, 3× Unleashed booster €13, 3× Spiritforged booster €12, 4× Radiance booster €12</i>\nEV = packs × (set-EV excl. loterij ÷ 24) + geprijsde promo's; sleeves/runes/doos niet meegeteld"
+  },
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/707141_in_1000x1000.jpg",
+     "<b>#1 · Prince of Destruction ST01-068 SR AA</b> · Fusion World ST01\nraw €43 → netto €100"
+    ],
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/677548_in_1000x1000.jpg",
+     "<b>#2 · Son Goku : GT FB09-100 SR AA</b> · Fusion World FB09\nraw €39 → netto €73"
+    ]
+   ],
+   "at": "2026-12-16T09:45:09Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €43 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Story-Booster-01-Fusion-World/Prince-of-Destruction-ST01-068-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "🛒 #2 €39 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Dual-Evolution-Fusion-World/Son-Goku-GT-FB09-100-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-15",
+   "kind": "slab",
+   "photo": null,
+   "text": "🏆 <b>2 nieuwe slab-kansen · Fusion World</b>\n\n<b>#1 · Prince of Destruction ST01-068 SR AA</b> · Fusion World ST01\nraw <b>€43</b> (Cardmarket) → PSA 10 €255 (3 listings) · netto <b>€100</b>\n\n<b>#2 · Son Goku : GT FB09-100 SR AA</b> · Fusion World FB09 · 🔻 was €53 bij melding\nraw <b>€39</b> (Cardmarket) → PSA 10 €208 (8 listings) · netto <b>€73</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (71) staan op de radar met 📨; nog 1 nieuwe voor de komende dagen.</i>"
+  }
+ ],
+ "day": "2026-12-15"
+}
