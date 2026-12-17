@@ -1,0 +1,60 @@
+{
+ "day": "2026-12-16",
+ "games": {
+  "dbfw": {
+   "findings": [
+    {
+     "code": "duplicate_keys_minor",
+     "ids": [
+      "dbfw:FB12:FB12-112:"
+     ],
+     "level": "info",
+     "message": "1 non-hit keys occur more than once"
+    }
+   ],
+   "market_priced": 4337,
+   "priced": 4501,
+   "products": 4737,
+   "status": "ok"
+  },
+  "dbs": {
+   "findings": [],
+   "market_priced": 9974,
+   "priced": 11706,
+   "products": 12238,
+   "status": "ok"
+  },
+  "naruto": {
+   "findings": [],
+   "market_priced": 3,
+   "priced": 3,
+   "products": 3,
+   "status": "ok"
+  },
+  "riftbound": {
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "riftbound:RAD:179*/167:SIG"
+     ],
+     "level": "warn",
+     "message": "1 hit-card keys occur more than once"
+    },
+    {
+     "code": "duplicate_keys_minor",
+     "ids": [
+      "riftbound:VEN:T05 // T06:"
+     ],
+     "level": "info",
+     "message": "1 non-hit keys occur more than once"
+    }
+   ],
+   "market_priced": 1857,
+   "priced": 1884,
+   "products": 1936,
+   "status": "warn"
+  }
+ },
+ "status": "warn"
+}

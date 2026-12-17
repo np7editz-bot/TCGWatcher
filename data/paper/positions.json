@@ -1226,6 +1226,20 @@
    "source": "TCGplayer market (raw)",
    "status": "open",
    "tcg_then": 228.21
+  },
+  {
+   "code": "VEN",
+   "game": "riftbound",
+   "key": "riftbound:VEN:193*/166:SIG",
+   "kind": "raw",
+   "name": "Shen 193*/166 SIG",
+   "net_then": 857.17,
+   "opened": "2026-12-16",
+   "price": 255.63,
+   "psa10_then": 1913.79,
+   "source": "CardTrader EU laagste ask + €5 verzending",
+   "status": "open",
+   "tcg_then": 383.23
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "findings": [
   {
    "area": "signalen",
@@ -24,14 +24,12 @@
   {
    "area": "slabs",
    "level": "ok",
-   "text": "30/62 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "31/63 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
-   "advice": "nachtrun mist recent dagen of een bron ligt stil — Actions-log nalopen",
    "area": "data",
-   "level": "action",
-   "setting": "—",
-   "text": "nachtruns met data: 27/30 dagen (laatste week 7/7) · bron stuk: yt_naruto"
+   "level": "info",
+   "text": "nachtruns met data: 27/30 dagen (laatste week 7/7)"
   },
   {
    "area": "berichten",
@@ -41,6 +39,6 @@
  ],
  "samples": {
   "sets": 33,
-  "signals": 85
+  "signals": 87
  }
 }

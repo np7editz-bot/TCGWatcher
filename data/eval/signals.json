@@ -698,5 +698,21 @@
   "net": 73.46,
   "raw": 39,
   "ref": "dbfw:FB09:FB09-100:AA"
+ },
+ {
+  "day": "2026-12-16",
+  "gid": "riftbound",
+  "kind": "slab",
+  "net": 1110.5,
+  "raw": 129.9,
+  "ref": "riftbound:VEN:193*/166:SIG"
+ },
+ {
+  "day": "2026-12-16",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 70.76,
+  "raw": 21,
+  "ref": "dbfw:FB08:FB08-087:AA"
  }
 ]

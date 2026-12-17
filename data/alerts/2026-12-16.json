@@ -1,0 +1,43 @@
+{
+ "alerts": [
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/709102_in_1000x1000.jpg",
+     "<b>#1 · Shen 193*/166 SIG</b> · Riftbound VEN\nraw €130 → netto €1110"
+    ],
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/666745_in_1000x1000.jpg",
+     "<b>#2 · Broly FB08-087 SR AA</b> · Fusion World FB08\nraw €21 → netto €71"
+    ]
+   ],
+   "at": "2026-12-17T02:04:38Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €130 · Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Singles/Vendetta/Shen-Eye-of-Twilight-V3-Signed-Showcase?language=1"
+     ]
+    ],
+    [
+     [
+      "🛒 #2 €21 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Saiyans-Pride-Fusion-World/Broly-FB08-087-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-16",
+   "kind": "slab",
+   "photo": null,
+   "text": "🏆 <b>2 nieuwe slab-kansen · Riftbound · Fusion World</b>\n\n<b>#1 · Shen 193*/166 SIG</b> · Riftbound VEN\nraw <b>€130</b> (Cardmarket) → PSA 10 €1914 (2 listings · ⚠️ dunne markt) · netto <b>€1110</b>\n⚠️ 66% onder marktwaarde — check verkoper\n\n<b>#2 · Broly FB08-087 SR AA</b> · Fusion World FB08 · 🔻 was €26 bij melding\nraw <b>€21</b> (Cardmarket) → PSA 10 €177 (5 listings) · netto <b>€71</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (72) staan op de radar met 📨.</i>"
+  }
+ ],
+ "day": "2026-12-16"
+}
