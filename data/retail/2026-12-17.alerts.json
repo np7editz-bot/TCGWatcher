@@ -1,20 +1,65 @@
 {
  "day": "2026-12-17",
- "messages": [],
+ "messages": [
+  {
+   "buttons": [
+    [
+     [
+      "🛒 collgamers",
+      "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box-copy"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "text": "✅ OP VOORRAAD · <b>FB13</b>\nDragon Ball Super Card Game Fusion World [FB13] - Booster Box\n<b>€149,95</b> bij collgamers\nNog geen waardering (set niet uit) — pre-order = eerste kans"
+  },
+  {
+   "buttons": [
+    [
+     [
+      "🛒 breakthecase",
+      "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb12-reach-the-god-booster-box-display-englisch"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "text": "🟡 PRE-ORDER OPEN · <b>FB12</b>\nDragon Ball Fusion World - FB12 - REACH THE GOD - Booster Box Display – Englisch\n<b>€180,00</b> bij breakthecase\nNog geen kaartenlijst. <b>Indicatie</b> op basis van eerste verkopen (set < 4 weken): EV ~€208 per box (spreiding €208–€208) → ratio ~<b>1.16</b>.\n<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>"
+  }
+ ],
  "transitions": [
   {
-   "first_seen": "2026-11-27T22:42:44Z",
-   "kind": "preorder->sold_out",
-   "old_price": 9.99,
-   "price": 9.99,
-   "price_obs": 19,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-17T05:50:40Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display - [ENG] (Pre-order - Release: 27.11.26)",
+   "first_seen": "2026-11-24T04:49:27Z",
+   "kind": "sold_out->in_stock",
+   "old_price": 169.95,
+   "price": 149.95,
+   "price_obs": 1,
+   "product_kind": "box",
+   "retailer": "collgamers",
+   "seen": "2026-12-17T13:01:05Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Card Game Fusion World [FB13] - Booster Box",
    "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-eng"
+   "url": "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box-copy"
+  },
+  {
+   "first_seen": "2026-12-16T17:13:31Z",
+   "kind": "sold_out->preorder",
+   "old_price": 180.0,
+   "price": 180.0,
+   "price_obs": 4,
+   "product_kind": "box",
+   "retailer": "breakthecase",
+   "seen": "2026-12-17T13:01:05Z",
+   "status": "preorder",
+   "title": "Dragon Ball Fusion World - FB12 - REACH THE GOD - Booster Box Display – Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb12-reach-the-god-booster-box-display-englisch"
   }
  ]
 }
