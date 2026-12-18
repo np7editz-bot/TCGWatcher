@@ -276,3 +276,9 @@ def test_month_name_dates_naruto_redesign():
             '<li class="item"><a href="/en/news/ccxp-2026.php"><p class="date">Nov. 06, 2026</p><p class="title">CCXP 2026 Event Information</p></a></li>')
     it = parse(src, page)
     assert [(i["date"], i["title"]) for i in it] == [("2026-11-06", "Manga Barcelona 2026 Event Information"), ("2026-11-06", "CCXP 2026 Event Information")]
+
+
+def test_naruto_demo_and_fest_are_events():
+    from tcgwatcher.news import EVENT
+    assert EVENT.search("NARUTO CARD GAME Premier Demo Event Wave 1") and EVENT.search("BANDAI CARD GAMES Fest 26-27 in LONDON")
+    assert EVENT.search("Trial Session") and not EVENT.search("Official rules updated")

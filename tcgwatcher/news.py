@@ -95,7 +95,7 @@ NL_PLACES = re.compile(r"\b(Netherlands|Nederland|Holland|Amsterdam|Rotterdam|Ut
                        r"'s-Hertogenbosch|Den\s*Bosch|Nijmegen|Arnhem|Groningen|Zwolle|Almere|Haarlem|Leiden|Maastricht|Venlo|"
                        r"Veghel|Enschede|Apeldoorn|Ahoy|Jaarbeurs|Amersfoort|Helmond|Oss|Uden)\b", re.I)
 NEAR_PLACES = re.compile(r"\b(D[üu]sseldorf|K[öo]ln|Cologne|Essen|Oberhausen|Dortmund|Aachen|Antwerp(en)?|Brussel[s]?|Bruxelles|Gent|Ghent|Leuven|Hasselt|Belgium|Belgi[eë])\b", re.I)
-EVENT = re.compile(r"(release\s*(event|tournament)|pre-?release|pre-?rift|ultra-?bout.*release|launch\s*event)", re.I)
+EVENT = re.compile(r"(release\s*(event|tournament)|pre-?release|pre-?rift|ultra-?bout.*release|launch\s*event|demo\s*(deck\s*)?event|trial\s*(event|session)|card\s*games\s*fest|bcg\s*fest)", re.I)
 CARDLIST = re.compile(r"card\s*list.*\[(DBS-)?(B|BT|FB|SB)\d{2}\]", re.I)
 DRAWING = re.compile(r"(drawing|raffle|lottery|registration|register|loting|\bdraw\b)", re.I)
 DATE_RX = re.compile(r"(\d{4}[-/.]\d{2}[-/.]\d{2}|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},\s*\d{4})", re.I)
