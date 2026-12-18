@@ -8,4 +8,7 @@ events:
   - { date: 2027-01-06, time: "18:00", title: "Riftbound Legacy-loting: inschrijving open (t/m 8 jan)", game: riftbound, url: "https://playriftbound.com/en-us/news/announcements/january-merch-store-update" }
   - { date: 2027-01-11, time: "18:00", title: "Riftbound Legacy-loting: trekking — check je mail (24 u om te betalen)", game: riftbound }
   - { date: 2027-01-29, title: "Riftbound Legacy release", game: riftbound }
-  - { date: 2027-02-01, title: "NARUTO CARD GAME — Premier Demo Events beginnen (februari)", game: naruto, url: "https://www.naruto-cardgame.com/en/news/premier-demo-deck-event.php" }
+  - { date: 2026-12-19, title: "Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)", game: naruto }
+  - { date: 2027-01-04, title: "NARUTO CARD GAME — inschrijving demo-events opent in januari via Bandai TCG+ (Bandai Namco ID klaarzetten, winkels in NL/BE/DE kiezen)", game: naruto }
+  - { date: 2027-01-15, title: "BANDAI CARD GAMES Fest London (15–17 jan) — NT01 + starters vóór release te koop; ticket vooraf nodig", game: naruto, url: "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html" }
+  - { date: 2027-02-05, title: "NARUTO CARD GAME — Premier Demo Event Wave 1 (5–19 feb), in winkels via TCG+", game: naruto, url: "https://www.naruto-cardgame.com/en/news/premier-demo-deck-event.php" }

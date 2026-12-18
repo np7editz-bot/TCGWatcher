@@ -95,6 +95,15 @@ sources:
     keywords: '(release|event|tournament|championship|regional|B\d{2}|apply|application|202\d|Netherlands|Belgium|Germany)'
 # Store-level tournaments (Store Championships, release events per shop) live only in the Bandai TCG+ app; its API needs a
 # login (403 from Actions, 2026-11-20). The tool reports when Bandai announces such a period; the shop list is in the app.
+  # Naruto events are news articles with the tag "events" (naruto-cardgame.com/en/news/article-list.php?tags=events):
+  # naruto_news already reads them, and event/demo/fest articles get 🏁 plus the Dutch/near-border venue lines.
+  - id: watch_bcg_fest
+    game: naruto
+    name: "BANDAI CARD GAMES Fest — event list (Naruto early sales, all Bandai games)"
+    url: https://en.onepiece-cardgame.com/events/list.php
+    base: https://en.onepiece-cardgame.com
+    parser: watch
+    keywords: '(BANDAI CARD GAMES Fest|BCG Fest|Event Period|NARUTO|DRAGON BALL)'
 # Socials: YouTube is the one channel with a stable feed (no API key). `url` is the channel page; the channel id is read
 # from it. X/Instagram/TikTok have no open feed — not watched. Fill in the handles and set enabled: true.
   - id: yt_naruto
