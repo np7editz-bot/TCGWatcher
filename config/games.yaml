@@ -30,6 +30,7 @@ games:
     # Per-set overrides (keyed by abbreviation). Flags are shown on the page and exclude a set from alerts when noted.
     set_overrides:
       ST01: { packs: 20, flags: [story], note: "Story Booster: 20 packs, all-foil; estimates not calibrated" }
+      ST02: { packs: 20, flags: [story], note: "Story Booster 02 (Frieza Force / Namek): 20 packs, all-foil; EN release 15 Jan 2027; estimates not calibrated" }
       SB01: { flags: [manga], note: "Manga Booster: different pack structure; estimates not calibrated" }
       SB02: { flags: [manga], note: "Manga Booster: different pack structure; estimates not calibrated" }
     # Sealed product detection inside a group (products without a card Number).
