@@ -1,7 +1,10 @@
 {
  "calendar": {
+  "2026-12-18|FB12 Reach the God — EN release|0": "2026-12-18",
   "2026-12-18|FB12 Reach the God — EN release|1": "2026-12-17",
-  "2026-12-18|FB12 Reach the God — release-event week (t/m 25 dec), deelnamepromo FP-094 Vegeta|1": "2026-12-17"
+  "2026-12-18|FB12 Reach the God — release-event week (t/m 25 dec), deelnamepromo FP-094 Vegeta|0": "2026-12-18",
+  "2026-12-18|FB12 Reach the God — release-event week (t/m 25 dec), deelnamepromo FP-094 Vegeta|1": "2026-12-17",
+  "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|1": "2026-12-18"
  },
  "health": {},
  "seen": {
@@ -44,6 +47,11 @@
    "date": "2026-11-29",
    "seen": "2026-11-29",
    "title": "Store Tournament 2027 Vol.1"
+  },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/02_352.html": {
+   "date": "2026-12-18",
+   "seen": "2026-12-18",
+   "title": "ST02 Release Event​"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_31.html": {
    "date": "2026-12-11",
@@ -1257,6 +1265,34 @@
   }
  },
  "watch": {
+  "watch_bcg_fest": {
+   "day": "2026-12-18",
+   "lines": [
+    "Event Period: March 2026 – March 2027",
+    "Event Period: January 2027",
+    "Event Period: December-January 2026",
+    "Event Period: August 2026 onwards",
+    "BANDAI CARD GAMES Fest 26-27 in LONDON​",
+    "Event Period: January 15-17, 2027​",
+    "BANDAI CARD GAMES Fest 26-27 in ORLANDO​",
+    "Event Period: January 7-10, 2027​",
+    "Event Period: December 2026 onwards",
+    "BANDAI CARD GAMES Fest 26-27",
+    "Event Period: October 2026 –",
+    "Enjoy Bandai’s trading card game titles and connecting with fellow fans at “BANDAI CARD GAMES Fest”, a card game event featuring BANDAI CARD GAMES’ titles!",
+    "Event Period: October 2026 onwards",
+    "Event Period: September 2026 onwards",
+    "Event Period: February 1 – April 30, 2027",
+    "Event Period: January 29 – February 4, 2027",
+    "Event Period: January 1 – March 31, 2027",
+    "Event Period: January 1 – February 28, 2027",
+    "Event Period: December 18, 2026 – January 10, 2027",
+    "Event Period: December 4 – 20, 2026​",
+    "Event Period: October 1 – December 31, 2026",
+    "Event Period: November 1 – December 31, 2026",
+    "Event Period: Starting January 15, 2027"
+   ]
+  },
   "watch_dbs_events": {
    "day": "2026-12-18",
    "lines": [
@@ -1431,12 +1467,14 @@
     "ALL Official Events",
     "ALL Events",
     "Filter ALL Events",
-    "Period January 1 - March 31, 2027",
-    "Store Tournament 2027 Vol.1",
-    "Store Tournament",
+    "Period January 15 - 21, 2027",
+    "ST02 Release Event​",
     "Period March 12 / 14, 2027",
     "CHAMPIONSHIP 26-27 GRAND FINALS",
     "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
+    "Period January 1 - March 31, 2027",
+    "Store Tournament 2027 Vol.1",
+    "Store Tournament",
     "Period January 9 - 17, 2027",
     "CHAMPIONSHIP 26-27 FINALS",
     "Period December 11 - 17, 2026",
@@ -1462,12 +1500,13 @@
     "Arriving in June 2027",
     "GLOBAL RELEASE CONFIRMED",
     "global release!",
+    "Special Mission: Demo Deck Hunt has been announced.",
+    "December 18, 2026",
     "Manga Barcelona 2026 Event Information",
     "November 06, 2026",
     "CCXP 2026 Event Information",
     "NARUTO CARD GAME New Info Revealed! Oct. 2026 Event Information",
     "October 13, 2026",
-    "Premier Demo Event Event Information",
     "Stay tuned for even more event announcements to come!",
     "Oct. 2026 - Early 2027",
     "Scheduled Release",
