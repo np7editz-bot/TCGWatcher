@@ -1,0 +1,85 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-18T01:03:52Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/naruto-card-game/product?q=NT01:%20Enter:%20Naruto%20Uzumaki"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:93:24985",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Naruto · nieuwe productlijn</b>\n<b>NT01: Enter: Naruto Uzumaki</b> (NT01)\nRelease 2027-06-25 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-18T01:03:52Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/naruto-card-game/product?q=ST01:%20Starter%20Deck%20-%20Naruto%20Uzumaki"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:93:24986",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Naruto · nieuwe productlijn</b>\n<b>ST01: Starter Deck - Naruto Uzumaki</b> (ST01)\nRelease 2027-06-25 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-18T01:03:52Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/naruto-card-game/product?q=ST02:%20Starter%20Deck%20-%20Sasuke%20Uchiha"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:93:24987",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Naruto · nieuwe productlijn</b>\n<b>ST02: Starter Deck - Sasuke Uchiha</b> (ST02)\nRelease 2027-06-25 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-18T01:03:52Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/naruto-card-game/product?q=ST03:%20Starter%20Deck%20-%20Gaara"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:93:24988",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Naruto · nieuwe productlijn</b>\n<b>ST03: Starter Deck - Gaara</b> (ST03)\nRelease 2027-06-25 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  }
+ ],
+ "day": "2026-12-17"
+}
