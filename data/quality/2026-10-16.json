@@ -4,22 +4,19 @@
   "dbfw": {
    "findings": [
     {
-     "code": "duplicate_keys_minor",
-     "ids": [
-      "dbfw:FB12:FB12-112:"
-     ],
+     "code": "low_market_coverage",
      "level": "info",
-     "message": "1 non-hit keys occur more than once"
+     "message": "FB11: only 33% of 57 hit cards have a market price"
     },
     {
      "code": "low_market_coverage",
      "level": "info",
-     "message": "FB11: only 33% of 57 hit cards have a market price"
+     "message": "FB12: only 0% of 57 hit cards have a market price"
     }
    ],
    "market_priced": 4106,
    "priced": 4383,
-   "products": 4737,
+   "products": 4741,
    "status": "ok"
   },
   "dbs": {

@@ -1,5 +1,20 @@
 {
  "day": "2026-12-19",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-10-19T07:45:08Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 99.99,
+   "price": 99.99,
+   "price_obs": 354,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-19T23:57:58Z",
+   "status": "sold_out",
+   "title": "Dragonball Super Card Game - Accessoire Set 01 - Son Goku vs. Frieza",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragonball-super-card-game-accessoire-set-01-son-goku-vs-frieza"
+  }
+ ]
 }

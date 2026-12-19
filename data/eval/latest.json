@@ -1,5 +1,5 @@
 {
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "findings": [
   {
    "area": "signalen",
@@ -34,7 +34,7 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: buy 5, near 4, new_group 7, new_sealed 3, slab 8"
+   "text": "berichten 30 d: buy 4, near 4, new_group 6, new_sealed 3, slab 8"
   }
  ],
  "samples": {
