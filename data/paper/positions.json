@@ -1240,6 +1240,20 @@
    "source": "CardTrader EU laagste ask + €5 verzending",
    "status": "open",
    "tcg_then": 383.23
+  },
+  {
+   "card_key": "dbfw:ST01:ST01-071:SAA",
+   "code": "ST01",
+   "game": "dbfw",
+   "grade": 10,
+   "key": "dbfw:ST01:ST01-071:SAA:10",
+   "kind": "slab",
+   "name": "Vegeta ST01-071 PSA 10",
+   "opened": "2026-12-18",
+   "price": 1449.0,
+   "raw_then": 2089.67,
+   "source": "eBay EU",
+   "status": "open"
   }
  ]
 }

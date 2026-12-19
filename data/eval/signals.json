@@ -714,5 +714,13 @@
   "net": 70.76,
   "raw": 21,
   "ref": "dbfw:FB08:FB08-087:AA"
+ },
+ {
+  "day": "2026-12-18",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 104.59,
+  "raw": 22.5,
+  "ref": "dbfw:SB01:SB01-026:AA"
  }
 ]
