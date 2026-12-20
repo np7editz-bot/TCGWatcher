@@ -1,5 +1,20 @@
 {
  "day": "2026-12-20",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-12-16T17:13:31Z",
+   "kind": "preorder->in_stock",
+   "old_price": 7.5,
+   "price": 7.5,
+   "price_obs": 22,
+   "product_kind": "pack",
+   "retailer": "breakthecase",
+   "seen": "2026-12-20T20:04:31Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Fusion World - FB12 - REACH THE GOD - Booster – Englisch",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb12-reach-the-god-booster-englisch"
+  }
+ ]
 }
