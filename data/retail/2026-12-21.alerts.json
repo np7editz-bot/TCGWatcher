@@ -1,5 +1,86 @@
 {
  "day": "2026-12-21",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-11-27T22:42:44Z",
+   "kind": "preorder->sold_out",
+   "old_price": 9.99,
+   "price": 9.99,
+   "price_obs": 42,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display - [ENG] (Pre-order - Release: 27.11.26)",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-eng"
+  },
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 39.99,
+   "price": 39.99,
+   "price_obs": 231,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Fusion World - Energy Marker Pack 01 [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-energy-marker-pack-01-eng"
+  },
+  {
+   "first_seen": "2026-12-21T23:00:57Z",
+   "kind": "new_listing",
+   "price": 0.63,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "totalcards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super - B20 - Power Absorbed - SSG Son Goku, Rapidfire Response - BT20-003",
+   "trusted": true,
+   "url": "https://totalcards.net/products/dragon-ball-super-b20-power-absorbed-ssg-son-goku-rapidfire-response-bt20-003"
+  },
+  {
+   "first_seen": "2026-12-21T23:00:57Z",
+   "kind": "new_listing",
+   "price": 0.63,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "totalcards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super - B20 - Power Absorbed - Android 18, Powerful Quarry - BT20-080 (Foil)",
+   "trusted": true,
+   "url": "https://totalcards.net/products/dragon-ball-super-b20-power-absorbed-android-18-powerful-quarry-bt20-080-foil"
+  },
+  {
+   "first_seen": "2026-12-21T23:00:57Z",
+   "kind": "new_listing",
+   "price": 0.63,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "totalcards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super - B20 - Power Absorbed - Cell, Powerful Quarry - BT20-081 (Foil)",
+   "trusted": true,
+   "url": "https://totalcards.net/products/dragon-ball-super-b20-power-absorbed-cell-powerful-quarry-bt20-081-foil"
+  },
+  {
+   "first_seen": "2026-12-21T23:00:57Z",
+   "kind": "new_listing",
+   "price": 0.63,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "totalcards",
+   "seen": "2026-12-21T23:00:57Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super - B20 - Power Absorbed - Majin Buu, Desperate Defiance - BT20-110 (Foil)",
+   "trusted": true,
+   "url": "https://totalcards.net/products/dragon-ball-super-b20-power-absorbed-majin-buu-desperate-defiance-bt20-110-foil"
+  }
+ ]
 }
