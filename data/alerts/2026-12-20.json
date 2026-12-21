@@ -1,0 +1,33 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-21T00:46:00Z",
+   "buttons": [
+    [
+     [
+      "🛒 €152 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/391245"
+     ]
+    ],
+    [
+     [
+      "🛒 €112 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/374963"
+     ]
+    ],
+    [
+     [
+      "📊 Open radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "briefing:2026-12-20",
+   "kind": "briefing",
+   "photo": null,
+   "text": "📋 <b>Weekoverzicht · zondag 20 december</b>\n\n<b>Koop-signalen</b>\n🎯 Masters BT31 · ratio 1.34 · €152 CardTrader Zero\n🎯 Riftbound VEN · ratio 1.00 · €112 CardTrader Zero\n\n<b>Bijna (binnen 0,12 van de drempel)</b>\n👀 Riftbound UNL · 0.84 · nu €124 → koop vanaf €116\n👀 Riftbound OGN · 0.81 · nu €187 → koop vanaf €169\n👀 Masters BT30 · 0.80 · nu €197 → koop vanaf €186\n👀 Riftbound SFD · 0.80 · nu €125 → koop vanaf €111\n👀 Masters BT29 · 0.78 · nu €152 → koop vanaf €139\n👀 Fusion World FB11 · 0.78 · nu €136 → koop vanaf €132\n\n<b>Prijzen deze week (≥ 5%)</b>\n📈 Fusion World FB07 €363 → €400 (+10%)\n📈 Fusion World FB01 €167 → €198 (+19%)\n\n<b>Slabs</b>\n40 rendabele kandidaten · 1 nog niet gemeld · beste nieuwe: Chi-chi netto €83\n\n<b>Agenda (3 weken)</b>\n📅 vrijdag 25 december · BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check\n📅 maandag 4 januari · NARUTO CARD GAME — inschrijving demo-events opent in januari via Bandai TCG+ (Bandai Namco ID klaarzetten, winkels in NL/BE/DE kiezen)\n📅 woensdag 6 januari 18:00 · Riftbound Legacy-loting: inschrijving open (t/m 8 jan)\n\n<b>Officieel nieuws deze week (18)</b>\n• ST02 Release Event​\n• [DIGITAL ver.] [Advance Notice] \"Visual Alt-Art Selection Pack Vol.1\" Coming Soo\n• [DIGITAL ver.] [Advance Notice] \"Rank Up Sets\" Coming Soon!\n• [DIGITAL ver.] [Advance Notice] \"REACH THE GOD Supply & Alt-Art Card Collection \n• [DIGITAL ver.] [Advance Notice] Event Match 'Leader Limited Battle -REACH THE GO\n• [DIGITAL ver.] \"BOOSTER PACK REACH THE GOD [FB12]\" Coming Soon!"
+  }
+ ],
+ "day": "2026-12-20"
+}

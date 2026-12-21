@@ -1,15 +1,15 @@
 {
- "day": "2026-12-19",
+ "day": "2026-12-20",
  "findings": [
   {
    "area": "signalen",
    "level": "little",
-   "text": "Fusion World: 0/2 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -3.2%, EV -8%) — te weinig data (n=2)"
+   "text": "Fusion World: 0/2 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -3.2%, EV -7%) — te weinig data (n=2)"
   },
   {
    "area": "signalen",
    "level": "little",
-   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +0.0%, EV -2%) — te weinig data (n=1)"
+   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +0.0%, EV -3%) — te weinig data (n=1)"
   },
   {
    "area": "signalen",
@@ -34,7 +34,7 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: buy 4, near 4, new_group 6, new_sealed 3, slab 8"
+   "text": "berichten 30 d: briefing 1, buy 4, near 4, new_group 6, new_sealed 3, slab 8"
   }
  ],
  "samples": {
