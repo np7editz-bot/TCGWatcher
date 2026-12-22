@@ -7,13 +7,7 @@
   "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|0": "2026-12-19",
   "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|1": "2026-12-18"
  },
- "health": {
-  "yt_naruto": {
-   "error": "no items parsed (page layout changed?)",
-   "fails": 1,
-   "since": "2026-12-22T06:42:59Z"
-  }
- },
+ "health": {},
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -64,6 +58,11 @@
    "date": "2026-12-18",
    "seen": "2026-12-18",
    "title": "ST02 Release Event​"
+  },
+  "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/02_357.html": {
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "DBSCG FW FS13/FS14 Release Event​"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_31.html": {
    "date": "2026-12-11",
@@ -1538,17 +1537,20 @@
     "ALL Official Events",
     "ALL Events",
     "Filter ALL Events",
+    "Period January 22 - February 12, 2027",
+    "DBSCG FW FS13/FS14 Release Event​",
+    "DBSCG FUSION WORLD Deck Limited Battle events are held at the product’s release timing!",
     "Period February 5 - 28, 2027",
     "Ultimate Battle 2027 Vol.1",
     "Put your skills to the test at Ultimate Battle 2027 Vol.1",
     "Period January 15 - 21, 2027",
     "ST02 Release Event​",
-    "Period January 1 - March 31, 2027",
-    "Store Tournament 2027 Vol.1",
-    "Store Tournament",
     "Period March 12 / 14, 2027",
     "CHAMPIONSHIP 26-27 GRAND FINALS",
     "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
+    "Period January 1 - March 31, 2027",
+    "Store Tournament 2027 Vol.1",
+    "Store Tournament",
     "Period January 9 - 17, 2027",
     "CHAMPIONSHIP 26-27 FINALS",
     "Period December 11 - 17, 2026",
@@ -1557,7 +1559,6 @@
     "Period October 1 - December 31, 2026",
     "Store Tournament 2026 Vol. 4",
     "Period January7-10, 2027",
-    "BANDAI CARD GAMES titles are gathering in ORLANDO! There will be events, products and more!",
     "Event Information",
     "Before participating in events",
     "PAST EVENTS",
