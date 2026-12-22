@@ -722,5 +722,25 @@
   "net": 104.59,
   "raw": 22.5,
   "ref": "dbfw:SB01:SB01-026:AA"
+ },
+ {
+  "day": "2026-12-21",
+  "ev": null,
+  "gid": "riftbound",
+  "kind": "buy",
+  "price": null,
+  "ratio": null,
+  "ref": "GRFT",
+  "source": null
+ },
+ {
+  "day": "2026-12-21",
+  "ev": 151.82,
+  "gid": "riftbound",
+  "kind": "near",
+  "price": 181.63,
+  "ratio": 0.836,
+  "ref": "OGN",
+  "source": "CardTrader Zero"
  }
 ]

@@ -1,0 +1,107 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-22T02:58:43Z",
+   "buttons": [
+    [
+     [
+      "🛒 Cardmarket",
+      "https://www.cardmarket.com/en/Riftbound/Products/Search?searchString=Gift%20of%20the%20Rift%20Rune%20Pack%20%2836%20Runes%29&language=1"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy_bundle:riftbound:GRFT",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/714486_200w.jpg",
+   "text": "🎯 <b>KOOP · Riftbound · Gift of the Rift Bundle</b>\nInhoud-EV <b>€69</b> vs prijs <b>€23</b> (Cardmarket) → ratio <b>3.00</b>\n<i>3× Origins booster €19, 3× Vendetta booster €14, 3× Unleashed booster €13, 3× Spiritforged booster €12, 4× Radiance booster €10</i>\nEV = packs × (set-EV excl. loterij ÷ 24) + geprijsde promo's; sleeves/runes/doos niet meegeteld"
+  },
+  {
+   "at": "2026-12-22T02:58:43Z",
+   "buttons": [
+    [
+     [
+      "🛒 €182 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/330791"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:riftbound:OGN",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Riftbound · OGN Origins</b>\nRatio <b>0.84</b> (drempel 0.9) · nu €182 bij CardTrader Zero\n→ <b>KOOP vanaf €169</b> (hits €152 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  },
+  {
+   "at": "2026-12-22T02:58:43Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/dragon-ball-super-fusion-world/product?q=Reach%20the%20God%20Release%20Event%20Cards"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:80:24991",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Fusion World · nieuwe productlijn</b>\n<b>Reach the God Release Event Cards</b> (FB12_PR)\nRelease 2026-12-18 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-22T02:58:43Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/dragon-ball-super-ccg/product?q=Ultimate%20Saiyan%20Power"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:27:24992",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Masters · nieuwe productlijn</b>\n<b>Ultimate Saiyan Power</b> (BT33)\nRelease 2027-02-19 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-22T02:58:43Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/riftbound-league-of-legends-trading-card-game/product?q=The%20Reckoning"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:89:24993",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Riftbound · nieuwe productlijn</b>\n<b>The Reckoning</b> (REC)\nRelease 2027-04-30 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  }
+ ],
+ "day": "2026-12-21"
+}
