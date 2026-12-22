@@ -7,7 +7,13 @@
   "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|0": "2026-12-19",
   "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|1": "2026-12-18"
  },
- "health": {},
+ "health": {
+  "yt_naruto": {
+   "error": "no items parsed (page layout changed?)",
+   "fails": 1,
+   "since": "2026-12-22T06:42:59Z"
+  }
+ },
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -90,9 +96,9 @@
    "title": "Message from the Producer vol.6"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/01_566.html": {
-   "date": "2026-12-19",
-   "seen": "2026-12-19",
-   "title": "[DIGITAL ver.] [Advance Notice] \"Visual Alt-Art Selection Pack Vol.1\" Coming Soon!"
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "[DIGITAL ver.] \"Visual Alt-Art Selection Pack Vol.1\" Arrives!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_31.html": {
    "date": "2026-12-11",
@@ -130,24 +136,24 @@
    "title": "[DIGITAL ver.] Event Match 'Leader Limited Battle -YELLOW-' Now Live!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_353.html": {
-   "date": "2026-12-15",
-   "seen": "2026-12-15",
-   "title": "[DIGITAL ver.] [Advance Notice] \"Rank Up Sets\" Coming Soon!"
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "[DIGITAL ver.] \"Rank Up Sets\" Arrives!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_354.html": {
-   "date": "2026-12-15",
-   "seen": "2026-12-15",
-   "title": "[DIGITAL ver.] [Advance Notice] \"REACH THE GOD Supply & Alt-Art Card Collection Set\" Coming Soon!"
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "[DIGITAL ver.] \"REACH THE GOD Supply & Alt-Art Card Collection Set\" Arrives!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_355.html": {
-   "date": "2026-12-19",
-   "seen": "2026-12-19",
-   "title": "[DIGITAL ver.] [Advance Notice] Event Match 'Leader Limited Battle -REACH THE GOD [FB12]-' is Coming!"
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "[DIGITAL ver.] Event Match 'Leader Limited Battle -REACH THE GOD [FB12]-' Now Live!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/news/02_360.html": {
-   "date": "2026-12-19",
-   "seen": "2026-12-19",
-   "title": "[DIGITAL ver.] \"BOOSTER PACK REACH THE GOD [FB12]\" Coming Soon!"
+   "date": "2026-12-22",
+   "seen": "2026-12-22",
+   "title": "[DIGITAL ver.] \"BOOSTER PACK REACH THE GOD [FB12]\" Arrives!"
   },
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/products/01_477.html": {
    "date": "2026-11-30",

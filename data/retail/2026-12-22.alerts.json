@@ -1,34 +1,5 @@
 {
  "day": "2026-12-22",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-11-13T17:44:01Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 49.99,
-   "price": 49.99,
-   "price_obs": 137,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-22T02:59:09Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Fusion World - SB02 - Manga Booster Pack 02 - Booster [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-sb02-manga-booster-pack-02-booster-eng-1"
-  },
-  {
-   "first_seen": "2026-12-17T19:00:25Z",
-   "kind": "preorder->sold_out",
-   "old_price": 300.0,
-   "price": 300.0,
-   "price_obs": 23,
-   "product_kind": "box",
-   "retailer": "breakthecase",
-   "seen": "2026-12-22T02:59:09Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Fusion World - STORY BOOSTER 01 [ST01] - Booster Box Display – Englisch",
-   "trusted": true,
-   "url": "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb10-story-booster-booster-box-display-englisch"
-  }
- ]
+ "transitions": []
 }
