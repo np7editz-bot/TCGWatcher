@@ -6,7 +6,7 @@
     [
      [
       "🛒 collgamers",
-      "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box-copy"
+      "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box"
      ],
      [
       "📊 Radar",
@@ -14,37 +14,23 @@
      ]
     ]
    ],
-   "text": "✅ OP VOORRAAD · <b>FB13</b>\nDragon Ball Super Card Game Fusion World [FB13] - Booster Box\n<b>€149,95</b> bij collgamers\nNog geen kaartenlijst. <b>Indicatie</b> op basis van FB08, FB09, FB10, FB11: EV ~€113 per box (spreiding €100–€149) → ratio ~<b>0.76</b>.\n<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>"
+   "text": "✅ OP VOORRAAD · <b>ST02</b>\nDragon Ball Super Card Game Fusion World [ST02] - Booster Box\n<b>€249,95</b> bij collgamers\nNog geen kaartenlijst. <b>Indicatie</b> op basis van FB08, FB09, FB10, FB11: EV ~€113 per box (spreiding €100–€149) → ratio ~<b>0.45</b>.\n<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>"
   }
  ],
  "transitions": [
   {
    "first_seen": "2026-11-24T04:49:27Z",
    "kind": "sold_out->in_stock",
-   "old_price": 149.95,
-   "price": 149.95,
-   "price_obs": 30,
+   "old_price": 199.95,
+   "price": 249.95,
+   "price_obs": 1,
    "product_kind": "box",
    "retailer": "collgamers",
-   "seen": "2026-12-23T11:28:31Z",
+   "seen": "2026-12-23T18:59:19Z",
    "status": "in_stock",
-   "title": "Dragon Ball Super Card Game Fusion World [FB13] - Booster Box",
+   "title": "Dragon Ball Super Card Game Fusion World [ST02] - Booster Box",
    "trusted": true,
-   "url": "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box-copy"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 29.99,
-   "price": 29.99,
-   "price_obs": 238,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-23T11:28:31Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Fusion World - Tournament Pack -WINNER- 06 [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-tournament-pack-winner-06-eng"
+   "url": "https://collgamers.nl/products/dragon-ball-super-card-game-fusion-world-st02-booster-box"
   }
  ]
 }
