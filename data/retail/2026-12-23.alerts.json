@@ -1,20 +1,5 @@
 {
  "day": "2026-12-23",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-11-13T17:44:01Z",
-   "kind": "sold_out->in_stock",
-   "old_price": 49.99,
-   "price": 49.99,
-   "price_obs": 141,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-23T01:43:11Z",
-   "status": "in_stock",
-   "title": "Dragon Ball Super Card Game - Fusion World - SB02 - Manga Booster Pack 02 - Booster [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-sb02-manga-booster-pack-02-booster-eng-1"
-  }
- ]
+ "transitions": []
 }
