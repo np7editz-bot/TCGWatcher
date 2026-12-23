@@ -1,0 +1,105 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-23T01:42:44Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/739553/dragon-ball-super-fusion-world-super-awakening-super-awakening-booster-box"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:739553",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/739553_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Super Awakening Booster Box</b>\n🟡 presale"
+  },
+  {
+   "at": "2026-12-23T01:42:44Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/739554/dragon-ball-super-fusion-world-super-awakening-super-awakening-booster-box-case"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:739554",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/739554_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Super Awakening Booster Box Case</b>\n🟡 presale"
+  },
+  {
+   "at": "2026-12-23T01:42:44Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/product/739555/dragon-ball-super-fusion-world-super-awakening-super-awakening-booster-pack"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_sealed:dbfw:739555",
+   "kind": "new_sealed",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/739555_200w.jpg",
+   "text": "📦 <b>Fusion World · nieuw sealed product</b>\n<b>Super Awakening Booster Pack</b>\n🟡 presale"
+  },
+  {
+   "at": "2026-12-23T01:42:44Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/dragon-ball-super-fusion-world/product?q=Starter%20Deck%20EX:%20The%20Flash%20of%20Super%20Awakening"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:80:25001",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Fusion World · nieuwe productlijn</b>\n<b>Starter Deck EX: The Flash of Super Awakening</b> (FS15)\nRelease 2027-03-12 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  },
+  {
+   "at": "2026-12-23T01:42:44Z",
+   "buttons": [
+    [
+     [
+      "TCGplayer",
+      "https://www.tcgplayer.com/search/dragon-ball-super-fusion-world/product?q=Super%20Awakening"
+     ],
+     [
+      "Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "new_group:80:25000",
+   "kind": "new_group",
+   "photo": null,
+   "text": "🆕 <b>Fusion World · nieuwe productlijn</b>\n<b>Super Awakening</b> (FB13)\nRelease 2027-03-12 · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment."
+  }
+ ],
+ "day": "2026-12-22"
+}

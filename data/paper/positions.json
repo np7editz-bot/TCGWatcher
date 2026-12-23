@@ -1254,6 +1254,20 @@
    "raw_then": 2089.67,
    "source": "eBay EU",
    "status": "open"
+  },
+  {
+   "code": "SB02",
+   "game": "dbfw",
+   "key": "dbfw:SB02:SB02-017:GOLD",
+   "kind": "raw",
+   "name": "Gotenks SB02-017 SCR_AA",
+   "net_then": 109.31,
+   "opened": "2026-12-22",
+   "price": 205.64,
+   "psa10_then": 450.04,
+   "source": "CardTrader EU laagste ask + €5 verzending",
+   "status": "open",
+   "tcg_then": 163.26
   }
  ]
 }
