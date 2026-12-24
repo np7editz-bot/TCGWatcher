@@ -1,5 +1,20 @@
 {
  "day": "2026-12-24",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-11-27T22:42:44Z",
+   "kind": "sold_out->preorder",
+   "old_price": 9.99,
+   "price": 9.99,
+   "price_obs": 53,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-24T08:51:27Z",
+   "status": "preorder",
+   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display - [ENG] (Pre-order - Release: 27.11.26)",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-eng"
+  }
+ ]
 }
