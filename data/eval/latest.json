@@ -1,5 +1,5 @@
 {
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "findings": [
   {
    "area": "signalen",
@@ -9,12 +9,12 @@
   {
    "area": "signalen",
    "level": "little",
-   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +0.0%, EV -3%) — te weinig data (n=1)"
+   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +3.3%, EV -3%) — te weinig data (n=1)"
   },
   {
    "area": "signalen",
    "level": "little",
-   "text": "Riftbound: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +4.7%, EV -1%) — te weinig data (n=1)"
+   "text": "Riftbound: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +7.5%, EV -1%) — te weinig data (n=1)"
   },
   {
    "area": "young",
@@ -38,7 +38,7 @@
   }
  ],
  "samples": {
-  "sets": 33,
+  "sets": 34,
   "signals": 90
  }
 }

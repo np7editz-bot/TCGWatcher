@@ -16,7 +16,7 @@
    ],
    "market_priced": 4106,
    "priced": 4383,
-   "products": 4818,
+   "products": 4823,
    "status": "ok"
   },
   "dbs": {
@@ -33,7 +33,7 @@
    "findings": [],
    "market_priced": 2,
    "priced": 3,
-   "products": 3,
+   "products": 15,
    "status": "ok"
   },
   "riftbound": {
