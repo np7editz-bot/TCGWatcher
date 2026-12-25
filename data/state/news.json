@@ -8,7 +8,13 @@
   "2026-12-19|Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)|1": "2026-12-18",
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|1": "2026-12-24"
  },
- "health": {},
+ "health": {
+  "yt_naruto": {
+   "error": "no items parsed (page layout changed?)",
+   "fails": 1,
+   "since": "2026-12-25T05:58:06Z"
+  }
+ },
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -1546,12 +1552,12 @@
     "Put your skills to the test at Ultimate Battle 2027 Vol.1",
     "Period January 15 - 21, 2027",
     "ST02 Release Event​",
-    "Period January 1 - March 31, 2027",
-    "Store Tournament 2027 Vol.1",
-    "Store Tournament",
     "Period March 12 / 14, 2027",
     "CHAMPIONSHIP 26-27 GRAND FINALS",
     "Finalists from each region around the world will clash to determine the strongest player of the 2026–2027 season!",
+    "Period January 1 - March 31, 2027",
+    "Store Tournament 2027 Vol.1",
+    "Store Tournament",
     "Period January 9 - 17, 2027",
     "CHAMPIONSHIP 26-27 FINALS",
     "Period December 11 - 17, 2026",
