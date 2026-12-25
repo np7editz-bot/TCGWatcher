@@ -1,0 +1,47 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-25T01:41:26Z",
+   "buttons": [
+    [
+     [
+      "🛒 Koop €167 · CardTrader Zero · voorraad",
+      "https://www.cardtrader.com/cards/330791"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy:riftbound:OGN",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/635368_in_1000x1000.jpg",
+   "text": "🎯 <b>KOOP · OGN Origins</b>\nHits per box <b>€152</b> / box vanaf <b>€167</b> → ratio <b>0.91</b> (drempel 0.9)\n#2 van 5 · US-ratio 0.78\n📝 <b>Papiersignaal</b> — niet alle inkoopregels gehaald:\n✅ ratio ≥ 0.85  ✅ ≥ 4 wk uit (420 d)  ✅ Cardmarket-waardering  ✅ ≥ 3 aanbieders  ✅ nog geen box deze maand  ❌ Riftbound vrijgegeven\n\n🛒 <b>Waar kopen</b> (54 EU-listings)\n• €166,64 CardTrader Zero (op voorraad) <i>Zero €160.64 + €6 kosten</i>\n• €220,00 breakthecase (op voorraad)\n• €249,95 collgamers (op voorraad)\n<i>◦ Cardmarket €83 — indicatie (uitschieter)</i>\n\nSamenstelling: 42 Epic · 24 Alt-Art · 6 Showcase · 12 Overnum. · 12 ★ Sig\nBox openen: hits €152 + loterij (Signature/Ultimate/★★) gemiddeld €60 per box — de loterij middelt pas uit over meerdere boxen\nTop hit: Ahri, Nine-Tailed Fox (Signature) 303*/298 SIG €4.049\n<i>Waardering Cardmarket-verkopen 30d · 168/168 hits · US-referentie €101</i>"
+  },
+  {
+   "at": "2026-12-25T01:41:26Z",
+   "buttons": [
+    [
+     [
+      "🛒 €167 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/330791"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "drop:riftbound:OGN",
+   "kind": "drop",
+   "photo": null,
+   "text": "📉 <b>GOEDKOPER · Riftbound · OGN Origins</b>\n€196 → <b>€167</b> (-15% in 7 dagen) bij CardTrader Zero\nRatio nu <b>0.91</b> (drempel 0.9) · KOOP vanaf €169"
+  }
+ ],
+ "day": "2026-12-24"
+}

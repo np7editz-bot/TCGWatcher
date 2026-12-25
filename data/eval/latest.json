@@ -1,10 +1,10 @@
 {
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "findings": [
   {
    "area": "signalen",
    "level": "little",
-   "text": "Fusion World: 0/2 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -3.2%, EV -8%) — te weinig data (n=2)"
+   "text": "Fusion World: 0/2 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. -3.2%, EV -9%) — te weinig data (n=2)"
   },
   {
    "area": "signalen",
@@ -24,7 +24,7 @@
   {
    "area": "slabs",
    "level": "ok",
-   "text": "28/63 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "30/63 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
    "area": "data",
@@ -34,11 +34,11 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: briefing 1, buy 5, near 5, new_group 11, new_sealed 6, slab 8"
+   "text": "berichten 30 d: briefing 1, buy 6, drop 1, near 5, new_group 11, new_sealed 6, slab 8"
   }
  ],
  "samples": {
   "sets": 34,
-  "signals": 90
+  "signals": 92
  }
 }

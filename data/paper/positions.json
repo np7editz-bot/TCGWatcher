@@ -1268,6 +1268,20 @@
    "source": "CardTrader EU laagste ask + €5 verzending",
    "status": "open",
    "tcg_then": 163.26
+  },
+  {
+   "code": "OGN",
+   "ev_then": 151.82,
+   "game": "riftbound",
+   "key": "buy:riftbound:OGN",
+   "kind": "box",
+   "name": "Origins",
+   "opened": "2026-12-24",
+   "price": 166.64,
+   "ratio_then": 0.911,
+   "source": "CardTrader Zero",
+   "status": "open",
+   "valuation": "cardmarket"
   }
  ]
 }

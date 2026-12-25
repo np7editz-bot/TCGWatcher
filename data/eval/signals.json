@@ -742,5 +742,25 @@
   "ratio": 0.836,
   "ref": "OGN",
   "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-24",
+  "ev": 151.82,
+  "gid": "riftbound",
+  "kind": "buy",
+  "price": 166.64,
+  "ratio": 0.911,
+  "ref": "OGN",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-24",
+  "ev": 151.82,
+  "gid": "riftbound",
+  "kind": "drop",
+  "price": 166.64,
+  "ratio": 0.911,
+  "ref": "OGN",
+  "source": "CardTrader Zero"
  }
 ]
