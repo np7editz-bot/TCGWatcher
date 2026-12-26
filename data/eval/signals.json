@@ -762,5 +762,43 @@
   "ratio": 0.911,
   "ref": "OGN",
   "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-25",
+  "ev": 201.86,
+  "gid": "dbs",
+  "kind": "buy",
+  "price": 156.64,
+  "ratio": 1.289,
+  "ref": "BT31",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-25",
+  "ev": 143.01,
+  "gid": "dbs",
+  "kind": "buy",
+  "price": 156.54,
+  "ratio": 0.914,
+  "ref": "BT32",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2026-12-25",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 95.95,
+  "raw": 22.99,
+  "ref": "dbfw:FB09:FB09-037:AA"
+ },
+ {
+  "day": "2026-12-25",
+  "ev": 118.32,
+  "gid": "dbs",
+  "kind": "near",
+  "price": 151.63,
+  "ratio": 0.78,
+  "ref": "BT29",
+  "source": "CardTrader Zero"
  }
 ]

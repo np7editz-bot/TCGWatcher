@@ -1,0 +1,95 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-26T01:38:28Z",
+   "buttons": [
+    [
+     [
+      "🛒 Koop €157 · CardTrader Zero · voorraad",
+      "https://www.cardtrader.com/cards/391245"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy:dbs:BT31",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/693636_in_1000x1000.jpg",
+   "text": "🟢 <b>KOOP · BT31 Impact Beyond Dimensions</b>\nHits per box <b>€202</b> / box vanaf <b>€157</b> → ratio <b>1.29</b> (drempel 0.85)\n#1 van 11 · US-ratio 1.41\n🟢 <b>Voldoet aan alle inkoopregels</b> → echte aankoop mag (max 1 box per set per maand; zet hem in real_positions.yaml)\n✅ ratio ≥ 0.85  ✅ ≥ 4 wk uit (176 d)  ✅ Cardmarket-waardering  ✅ ≥ 3 aanbieders  ✅ nog geen box deze maand  ✅ Masters vrijgegeven\n\n🛒 <b>Waar kopen</b> (3 EU-listings)\n• €156,64 CardTrader Zero (op voorraad) <i>Zero €150.64 + €6 kosten</i>\n• €219,99 fantasiacards (op voorraad)\n<i>◦ Cardmarket €168 — indicatie (alle talen)</i>\n\nSamenstelling: 2 SCR · 7 CR · 15 SPR · 10 SLR · 2 GDR\nBox openen: hits €202 + loterij (Signature/Ultimate/★★) gemiddeld €111 per box — de loterij middelt pas uit over meerdere boxen\nTop hit: SS4 Vegito, A Light in the Dark (GDR) BT18-147 GDR €4.114\n<i>Waardering Cardmarket-verkopen 30d · 52/52 hits · US-referentie €274</i>"
+  },
+  {
+   "at": "2026-12-26T01:38:28Z",
+   "buttons": [
+    [
+     [
+      "🛒 Koop €157 · CardTrader Zero · voorraad",
+      "https://www.cardtrader.com/cards/413237"
+     ],
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "buy:dbs:BT32",
+   "kind": "buy",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/710675_in_1000x1000.jpg",
+   "text": "🟢 <b>KOOP · BT32 Chromatic Ascension</b>\nHits per box <b>€143</b> / box vanaf <b>€157</b> → ratio <b>0.91</b> (drempel 0.85)\n#2 van 11 · US-ratio 1.00\n🟢 <b>Voldoet aan alle inkoopregels</b> → echte aankoop mag (max 1 box per set per maand; zet hem in real_positions.yaml)\n✅ ratio ≥ 0.85  ✅ ≥ 4 wk uit (29 d)  ✅ Cardmarket-waardering  ✅ ≥ 3 aanbieders  ✅ nog geen box deze maand  ✅ Masters vrijgegeven\n\n🛒 <b>Waar kopen</b> (6 EU-listings)\n• €156,54 CardTrader Zero (op voorraad) <i>Zero €150.54 + €6 kosten</i>\n• €199,99 fantasiacards (op voorraad)\n• €220,00 breakthecase (op voorraad)\n<i>◦ Cardmarket €148 — indicatie (alle talen)</i>\n\nSamenstelling: 3 SCR · 11 CR · 13 SPR · 11 SLR · 3 GDR\nBox openen: hits €143 + loterij (Signature/Ultimate/★★) gemiddeld €342 per box — de loterij middelt pas uit over meerdere boxen\nTop hit: Son Goku, Fierce Battle (God Rare) BT32-156 GDR €5.797\n<i>Waardering Cardmarket-verkopen 30d · 56/56 hits · US-referentie €153</i>"
+  },
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/682032_in_1000x1000.jpg",
+     "<b>#1 · Son Goku FB09-037 SR AA</b> · Fusion World FB09\nraw €23 → netto €96"
+    ]
+   ],
+   "at": "2026-12-26T01:38:28Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €23 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Dual-Evolution-Fusion-World/Son-Goku-FB09-037-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-25",
+   "kind": "slab",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/682032_in_1000x1000.jpg",
+   "text": "🏆 <b>1 nieuwe slab-kansen · Fusion World</b>\n\n<b>#1 · Son Goku FB09-037 SR AA</b> · Fusion World FB09 · 🔻 was €30 bij melding\nraw <b>€23</b> (Cardmarket) → PSA 10 €218 (3 listings) · netto <b>€96</b>\n⚠️ 64% onder marktwaarde — check verkoper\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (73) staan op de radar met 📨.</i>"
+  },
+  {
+   "at": "2026-12-26T01:38:28Z",
+   "buttons": [
+    [
+     [
+      "🛒 €152 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/365511"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:dbs:BT29",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Masters · BT29 Fearsome Rivals</b>\nRatio <b>0.78</b> (drempel 0.85) · nu €152 bij CardTrader Zero\n→ <b>KOOP vanaf €139</b> (hits €118 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  }
+ ],
+ "day": "2026-12-25"
+}

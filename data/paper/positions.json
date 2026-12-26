@@ -1282,6 +1282,20 @@
    "source": "CardTrader Zero",
    "status": "open",
    "valuation": "cardmarket"
+  },
+  {
+   "code": "BT32",
+   "ev_then": 143.01,
+   "game": "dbs",
+   "key": "buy:dbs:BT32",
+   "kind": "box",
+   "name": "Chromatic Ascension",
+   "opened": "2026-12-25",
+   "price": 156.54,
+   "ratio_then": 0.914,
+   "source": "CardTrader Zero",
+   "status": "open",
+   "valuation": "cardmarket"
   }
  ]
 }
