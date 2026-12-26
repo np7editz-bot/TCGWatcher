@@ -1,5 +1,20 @@
 {
  "day": "2026-12-26",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-10-19T07:45:08Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 8.9,
+   "price": 8.9,
+   "price_obs": 416,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-26T18:51:58Z",
+   "status": "sold_out",
+   "title": "Dragonball Card Game Fusion World - Official Card Sleeves V1 (64 Stk.)",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragonball-card-game-fusion-world-official-card-sleeves-v1-64-stk"
+  }
+ ]
 }
