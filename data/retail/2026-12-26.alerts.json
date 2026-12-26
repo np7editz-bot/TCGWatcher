@@ -3,18 +3,17 @@
  "messages": [],
  "transitions": [
   {
-   "first_seen": "2026-10-19T07:45:08Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 8.9,
-   "price": 8.9,
-   "price_obs": 416,
-   "product_kind": "other",
-   "retailer": "breakthecase",
-   "seen": "2026-12-26T18:51:58Z",
-   "status": "sold_out",
-   "title": "Dragonball Card Game Fusion World - Official Card Sleeves V1 (64 Stk.)",
+   "first_seen": "2026-12-26T23:40:09Z",
+   "kind": "new_listing",
+   "price": 9.99,
+   "price_obs": 1,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-26T23:40:09Z",
+   "status": "preorder",
+   "title": "Dragon Ball Super Card Game - Fusion World - FB12 - Display - [ENG] (Pre-order - Release: 11.12.2026)",
    "trusted": true,
-   "url": "https://www.breakthecase.de/products/dragonball-card-game-fusion-world-official-card-sleeves-v1-64-stk"
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-fb12-reach-the-god-booster-eng"
   }
  ]
 }
