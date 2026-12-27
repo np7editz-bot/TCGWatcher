@@ -210,3 +210,42 @@ def test_retail_uses_game_threshold_case_size_and_skips_young_ratio():
     assert "Ratio <b>0.93</b>" in ven and "drempel 0.9" in ven                     # 480 / 4 boxes, Riftbound threshold
     bt = next(o["text"] for o in out if "BT32" in o["text"])
     assert "Indicatie" in bt and "Ratio <b>" not in bt                              # young: no 'koopwaardig' ratio
+
+
+BANDS = {"box": {"good": 125, "max": 150}, "deck": {"good": 22, "max": 26}, "double_pack": {"good": 15, "max": 19}}
+
+
+def _nar(title, price, kind, shop="collgamers"):
+    return {"kind": "new_listing", "status": "preorder", "retailer": shop, "title": title, "price": price, "product_kind": kind,
+            "url": "https://x/" + title.replace(" ", "-"), "trusted": True}
+
+
+def test_naruto_guide_prices_filter_and_label():
+    from tcgwatcher import retail
+    f = lambda *t: retail.format_alerts(list(t), False, naruto_bands=BANDS)
+    assert "Goede prijs" in f(_nar("Naruto Card Game NT-01 Booster Box", 119.0, "box"))[0]["text"]
+    assert "niet goedkoop" in f(_nar("Naruto Card Game NT-01 Booster Display 24 packs (ENG)", 145.95, "box"))[0]["text"]
+    assert f(_nar("Naruto Card Game NT-01 Booster Box", 300.0, "box")) == []
+    assert "€117 per box" in f(_nar("Naruto Card Game NT-01 Case 12 Booster Boxes", 1399.9, "case"))[0]["text"]
+    assert f(_nar("Naruto Card Game Double Pack Set DP-01", 34.9, "pack")) == []
+    assert len(f(_nar("Naruto Card Game Limited Starter Set Naruto & Sasuke", 60.0, "deck"))) == 1
+    assert f(_nar("Naruto Card Game NT-01 Booster Box Japanese", 100.0, "box")) == []
+
+
+def test_naruto_wave_is_one_message_cheapest_first():
+    from tcgwatcher import retail
+    out = retail.format_alerts([_nar(f"Naruto Card Game NT-01 Booster Box {i}", 140.0 - i * 6, "box") for i in range(5)], False, naruto_bands=BANDS)
+    assert len(out) == 1 and "5 pre-orders" in out[0]["text"] and "116" in out[0]["buttons"][0][0][0]
+
+
+def test_shopify_naruto_search():
+    from tcgwatcher import retail
+    class H:
+        def get(self, url, json_=False):
+            assert "suggest.json" in url            # naruto_only shops: nothing else is polled
+            return {"resources": {"results": {"products": [
+                {"title": "Naruto Card Game: NT-01 Booster Display 24 packs (ENG)", "handle": "nt01", "available": True, "price": "145.95", "tags": []},
+                {"title": "Naruto Card Game ST-01", "handle": "st01", "available": False, "price": "24.99"},
+                {"title": "One Piece OP-01", "handle": "op", "available": True, "price": "99.00"}]}}}, None
+    rows, err = retail.shopify_collection(H(), {"id": "tcghaven", "naruto_only": True, "category": "https://tcghaven.nl/collections/all"})
+    assert err is None and (rows[0]["status"], rows[0]["price"], rows[0]["kind"]) == ("preorder", 145.95, "box") and rows[1]["status"] == "sold_out" and len(rows) == 2

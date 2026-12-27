@@ -26,6 +26,11 @@ retailers:
   - { id: senpaimanga, enabled: false, platform: shopify,   name: "Senpai Manga Shop",country: IT, tier: 2, ships_nl: true,  preorders: true,  alerts: true,  category: "https://senpaimangashop.com/collections/dragon-ball-super-card-game-eng", categories: ["https://senpaimangashop.com/collections/league-of-legends-riftbound"] }
   - { id: cartemagic, enabled: false, platform: generic,    name: "Carte Magic",      country: IT, tier: 2, ships_nl: false, preorders: true,  alerts: true,  category: "https://www.cartemagic.com/categoria/dragon-ball/" }
   - { id: supercollectors, platform: woo,name: "SuperCollectors", country: ES, tier: 2, ships_nl: null,  preorders: true,  alerts: false, category: "https://www.supercollectors.es/categoria-producto/boxes-packs/dragon-ball/" }
+  # Naruto launch (2026-12-27): shops with Bandai NARUTO CARD GAME pre-orders; only their product search is polled.
+  - { id: tcghaven, platform: shopify, naruto_only: true, name: "TCG Haven", country: NL, tier: 1, ships_nl: true, preorders: true, alerts: false, category: "https://tcghaven.nl/collections/all" }
+  - { id: chococards, platform: shopify, naruto_only: true, name: "ChocoCards", country: BE, tier: 1, ships_nl: null, preorders: true, alerts: false, category: "https://chococards.be/collections/naruto-precommandes" }
+  - { id: teamsamuringer, platform: shopify, naruto_only: true, name: "Team-Samuringer", country: DE, tier: 1, ships_nl: null, preorders: true, alerts: false, category: "https://www.team-samuringer.com/collections/all" }
+  - { id: brickznmore, platform: shopify, naruto_only: true, name: "Brickznmore", country: DE, tier: 2, ships_nl: null, preorders: true, alerts: false, category: "https://brickznmore.myshopify.com/collections/all" }
 aggregators:
   - { id: bordspelprijzen, name: "Bordspelprijzen.nl", item_pattern: "https://bordspelprijzen.nl/item/show/{id}/{slug}", note: "cross-shop price/stock for ~100 EU shops; FB11 box item 186122, FB10 display item 121298" }
   - { id: cardmarket, name: "Cardmarket sealed", pattern: "https://www.cardmarket.com/en/DragonBallSuper/Products/Booster-Boxes/{Set-Name}-Booster-Box-Fusion-World", note: "bot-wall; browser-based scraping" }

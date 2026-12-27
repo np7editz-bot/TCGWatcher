@@ -9,7 +9,10 @@ events:
   - { date: 2027-01-11, time: "18:00", title: "Riftbound Legacy-loting: trekking — check je mail (24 u om te betalen)", game: riftbound }
   - { date: 2027-01-29, title: "Riftbound Legacy release", game: riftbound }
   - { date: 2026-12-19, title: "Jump Festa (19–20 dec) — volgende grote NARUTO CARD GAME-onthulling (kaarten/rarities?)", game: naruto }
-  - { date: 2027-01-04, title: "NARUTO CARD GAME — inschrijving demo-events opent in januari via Bandai TCG+ (Bandai Namco ID klaarzetten, winkels in NL/BE/DE kiezen)", game: naruto }
+  - { date: 2027-01-08, title: "NARUTO CARD GAME — inschrijving Premier Demo Event opent in Bandai TCG+ (1x per persoon; winkel in NL/BE/DE kiezen)", game: naruto, url: "https://www.naruto-cardgame.com/en/news/premier-demo-deck-event.php" }
   - { date: 2027-01-15, title: "Fusion World Story Booster 02 (ST02) — EN release; ratio pas na ~4 weken betrouwbaar (story-set, 20 packs)", game: dbfw }
-  - { date: 2027-01-15, title: "BANDAI CARD GAMES Fest London (15–17 jan) — NT01 + starters vóór release te koop; ticket vooraf nodig", game: naruto, url: "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html" }
+  - { date: 2027-01-15, title: "BANDAI CARD GAMES Fest London (15–17 jan) — Naruto-playmat te koop (NT-01-verkoop niet officieel bevestigd); toernooiticket vooraf nodig", game: naruto, url: "https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html" }
   - { date: 2027-02-05, title: "NARUTO CARD GAME — Premier Demo Event Wave 1 (5–19 feb), in winkels via TCG+", game: naruto, url: "https://www.naruto-cardgame.com/en/news/premier-demo-deck-event.php" }
+  - { date: 2027-02-19, title: "NARUTO CARD GAME — Premier Demo Event Wave 2 (19 feb – 5 mrt)", game: naruto, url: "https://www.naruto-cardgame.com/en/news/premier-demo-deck-event.php" }
+  - { date: 2027-04-09, title: "NARUTO CARD GAME — Limited Starter Set (Naruto + Sasuke) release; geeft toegang tot Super Pre-release Events", game: naruto, url: "https://www.naruto-cardgame.com/en/products/decks/starter-set.php" }
+  - { date: 2027-06-25, title: "NARUTO CARD GAME — wereldwijde release NT-01 + starters ST-01/02/03", game: naruto }

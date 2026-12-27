@@ -130,7 +130,7 @@ def main(argv=None):
         log.info("retail: %d rows, errors=%s, %d transitions", r["rows"], r["errors"], len(r["transitions"]))
         from .config import load_alerts
         from .build import LATEST
-        msgs = format_alerts(r["transitions"], first, muted, latest=store.read_json(LATEST, {}), buy=load_alerts().get("buy"))
+        msgs = format_alerts(r["transitions"], first, muted, latest=store.read_json(LATEST, {}), buy=load_alerts().get("buy"), naruto_bands=load_alerts().get("naruto_preorder"))
         store.write_json(store.DATA / "retail" / f"{r['day']}.alerts.json",
                          {"day": r["day"], "messages": msgs, "transitions": r["transitions"]}, compact=False)
         if not a.no_send:
