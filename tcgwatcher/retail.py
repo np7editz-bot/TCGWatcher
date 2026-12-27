@@ -201,7 +201,24 @@ def shopify_naruto(http, retailer):
     return rows, None
 
 
+def _dutch_prices(http, retailer):
+    """Shopify quotes in the visitor's country; our Action runs in the US (Team-Samuringer: €24.99 came back as 28, dollars
+    without a sign, 2026-12-27). Ask for the Netherlands and verify the currency. Returns an error text or None."""
+    if retailer.get("currency", "EUR") != "EUR":
+        return None
+    u = urlparse(retailer["category"])
+    if hasattr(http, "s"):
+        for k, v in (("localization", "NL"), ("cart_currency", "EUR")):
+            http.s.cookies.set(k, v, domain=u.netloc)
+    cart, _ = http.get(f"{u.scheme}://{u.netloc}/cart.js", json_=True)
+    cur = cart.get("currency") if isinstance(cart, dict) else None
+    return f"prices in {cur}, not EUR" if cur and cur != "EUR" else None
+
+
 def shopify_collection(http, retailer):
+    wrong = _dutch_prices(http, retailer)
+    if wrong:
+        return None, wrong
     rows, err = shopify_naruto(http, retailer)
     if retailer.get("naruto_only"):
         return (rows, None) if rows or not err else (None, err)
@@ -355,6 +372,10 @@ def run(day=None, http=None, retailer_ids=None):
         got, err = None, None
         if platform in ("shopify", "auto"):
             got, err = shopify_collection(http, r)
+            if err and "not EUR" in err:
+                errors[r["id"]] = err          # never store or report a price in another currency
+                log.warning("%s: %s", r["id"], err)
+                continue
         if not got and platform in ("woo", "auto"):
             got, err = woo_store(http, r)
         if not got:

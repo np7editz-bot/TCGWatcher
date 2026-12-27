@@ -66,3 +66,23 @@ def test_naruto_cards_are_followed_without_classes():
     assert not build.auto_chase(g, m, P("NT01", "Jiraiya", 10)) and not build.auto_chase(g, m, P("NT01", "Jiraiya (Stamped)", 80))
     assert not build.auto_chase(g, m, P("PR", "Chakra Card (Gen Con)", 900))
     assert re.match(g["group_kinds"]["booster"], "NT01") and not re.match(g["group_kinds"]["booster"], "ST01")
+
+
+def test_one_piece_double_pack_is_not_naruto(state):
+    state[str(store.state_path("naruto_markets"))] = {"cardmarket": "2026-12-27", "cardmarket_game_id": 18, "cm_checked": "2026-12-27", "alerted": {}}
+    http = lambda u: {"products": [{"idProduct": 1, "name": "Double Pack Set Vol.1 DP-01"}]} if u.endswith("nonsingles_18.json") else None
+    assert markets.run(ct=CT(False), http_json=http, sender=lambda *a, **k: True, day="2026-12-27")["messages"] == []
+    assert "cardmarket_game_id" not in state[str(store.state_path("naruto_markets"))]
+
+
+def test_comparison_page_reports_only_checked_shops_that_open():
+    import yaml
+    from tcgwatcher import news
+    src = next(x for x in yaml.safe_load(open("config/news.yaml"))["sources"] if x["id"] == "watch_naruto_shops")
+    page = lambda st: ("<div>Dracoon</div><p>(Netherlands, Zaltbommel): Booster Display (NT-01) · %s</p><div>TCG Haven</div>"
+                       "<p>(Netherlands): Booster Display (NT-01) · €157.95 · pre-order</p>") % st
+    s = {}
+    assert news.watch_page(src, page("listed, no price"), s, "d1") is None
+    assert news.watch_page(src, page("listed, no price"), s, "d2") is None
+    m = news.watch_page(src, page("€129.95 · pre-order"), s, "d3")
+    assert "Dracoon" in m["text"] and "129.95" in m["text"] and "TCG Haven" not in m["text"]

@@ -165,6 +165,8 @@ def watch_page(source, text, state, day):
     days, then opened). Visible text lines — filtered by `keywords` when given — are compared with the previous run;
     new lines become one message. The first run only learns."""
     lines = _visible_lines(text)
+    if source.get("with_previous"):            # a list that puts the shop's name on the line above its offer
+        lines = [f"{a} {b}" for a, b in zip([""] + lines, lines)]
     kw = re.compile(source["keywords"], re.I) if source.get("keywords") else None
     if kw:
         lines = [l for l in lines if kw.search(l)]

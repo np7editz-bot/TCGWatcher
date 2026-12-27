@@ -239,7 +239,8 @@ def fetch_day(latest=None, ct_doc=None, day=None, session=None):
             continue
         cm_id = g.get("cardmarket_game_id") or GAME_IDS.get(gid)
         if not cm_id and gid == "naruto":              # found by markets.py once Cardmarket lists the game
-            cm_id = store.read_json(store.state_path("naruto_markets"), {}).get("cardmarket_game_id")
+            nm = store.read_json(store.state_path("naruto_markets"), {})
+            cm_id = nm.get("cardmarket_game_id") if nm.get("v") == 2 else None
         if not cm_id:
             continue
         if cm_id not in by_id:

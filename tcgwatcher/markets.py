@@ -15,6 +15,7 @@ from .retail import NOT_BANDAI_NARUTO, naruto_band, LANG_JP
 
 log = logging.getLogger("tcgwatcher.markets")
 OURS = re.compile(r"(\b(NT|DP)-?\s?\d{2}\b|enter\W+(here comes\s+)?naruto uzumaki)", re.I)      # ST-01 alone is ambiguous with Dragon Ball
+CM_FIRST = re.compile(r"enter\W+(here comes\s+)?naruto uzumaki|naruto.*\bNT-?\s?01\b|\bNT-?\s?01\b.*naruto", re.I)   # One Piece also has a 'DP-01'
 NARUTO_ST = re.compile(r"\bST-?\s?0\d\b", re.I)
 SITE_URL = "https://np7editz-bot.github.io/TCGWatcher/"
 CDN = "https://downloads.s3.cardmarket.com/productCatalog"
@@ -59,8 +60,12 @@ def cardtrader_offers(ct, landed):
     return found, out
 
 
-def _ours(products):
-    return [p for p in products if OURS.search(p.get("name") or "") and not NOT_BANDAI_NARUTO.search(p.get("name") or "")]
+def _ours(products, known):
+    """Finding the game needs a product that is unmistakably Naruto; inside the known game set codes are enough."""
+    name = lambda p: p.get("name") or ""
+    if not known and not any(CM_FIRST.search(name(p)) and not NOT_BANDAI_NARUTO.search(name(p)) for p in products):
+        return []
+    return [p for p in products if (OURS.search(name(p)) or NARUTO_ST.search(name(p))) and not NOT_BANDAI_NARUTO.search(name(p))]
 
 
 def cardmarket_offers(http_json, game_id, landed):
@@ -68,7 +73,7 @@ def cardmarket_offers(http_json, game_id, landed):
     prods = []
     for i in ([game_id] if game_id else CM_IDS):
         doc = http_json(f"{CDN}/productList/products_nonsingles_{i}.json")
-        prods = _ours((doc or {}).get("products", []))
+        prods = _ours((doc or {}).get("products", []), bool(game_id))
         if prods:
             game_id = i
             break
@@ -117,6 +122,10 @@ def run(send=True, ct=None, http_json=_get_json, day=None, sender=None):
     bands, landed = cfg.get("naruto_preorder") or {}, cfg.get("eu_landed") or {}
     path = store.state_path("naruto_markets")
     state = store.read_json(path, {})
+    if state.get("v") != 2:                    # 2026-12-27: game 18 was taken for Naruto because of a 'DP-01' product
+        for k in ("cardmarket", "cardmarket_game_id", "cm_checked"):
+            state.pop(k, None)
+        state["v"] = 2
     msgs, offers = [], []
     ct = ct or CardTrader()
     if ct.token:
