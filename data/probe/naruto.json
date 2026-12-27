@@ -2,6 +2,592 @@
  "cardmarket_candidates": {},
  "cardtrader_games": [],
  "category": 93,
+ "currency": {
+  "breakthecase": {
+   "nl": {
+    "collection": [
+     [
+      "SS Vegeta, Overwhelming Strength - Chromatic Ascen",
+      "10001.00"
+     ],
+     [
+      "SSG Trunks, God's Guardian - Chromatic Ascension (",
+      "10001.00"
+     ],
+     [
+      "Frieza, Dynastic Power - Chromatic Ascension (Spec",
+      "10001.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - 30th Celebrations - Einzelbooster – Engl",
+      "15.00"
+     ],
+     [
+      "Pokemon - Chaos Rising - Mega Evolution - ME04 – B",
+      "7.00"
+     ],
+     [
+      "Pokemon - Delta Reign - Mega Evolution - ME06 – Sl",
+      "8.00"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "SS Vegeta, Overwhelming Strength - Chromatic Ascen",
+      "10001.00"
+     ],
+     [
+      "SSG Trunks, God's Guardian - Chromatic Ascension (",
+      "10001.00"
+     ],
+     [
+      "Frieza, Dynastic Power - Chromatic Ascension (Spec",
+      "10001.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - Chaos Rising - Mega Evolution - ME04 – B",
+      "7.00"
+     ],
+     [
+      "Pokemon - 30th Celebrations - Einzelbooster – Engl",
+      "15.00"
+     ],
+     [
+      "Pokemon - Delta Reign - Mega Evolution - ME06 – Sl",
+      "8.00"
+     ]
+    ]
+   }
+  },
+  "brickznmore": {
+   "nl": {
+    "collection": [
+     [
+      "Vallejo - TMM - Shade - Imperial Gold 18ml - 77.14",
+      "4.20"
+     ],
+     [
+      "Vallejo - TMM - Airbrush - Obsidian Black 18 ml - ",
+      "4.20"
+     ],
+     [
+      "Vallejo - True Metallic Metal Light - Rusty Metal ",
+      "4.20"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Riftbound: League of Legends TCG - Radiance Booste",
+      "140.00"
+     ],
+     [
+      "One Piece Card Game Booster Display OP18 (24 Packs",
+      "170.00"
+     ],
+     [
+      "Riftbound: League of Legends TCG - Set One: Origin",
+      "200.00"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Vallejo - TMM - Shade - Imperial Gold 18ml - 77.14",
+      "4.20"
+     ],
+     [
+      "Vallejo - TMM - Airbrush - Obsidian Black 18 ml - ",
+      "4.20"
+     ],
+     [
+      "Vallejo - True Metallic Metal Light - Rusty Metal ",
+      "4.20"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Riftbound: League of Legends TCG - Radiance Booste",
+      "140.00"
+     ],
+     [
+      "One Piece Card Game Booster Display OP18 (24 Packs",
+      "170.00"
+     ],
+     [
+      "Riftbound: League of Legends TCG - Set One: Origin",
+      "200.00"
+     ]
+    ]
+   }
+  },
+  "cardcollector": {
+   "nl": {
+    "collection": [
+     [
+      "One Piece Card Game - OP-17 Booster Display Englis",
+      "205.00"
+     ],
+     [
+      "Cyberpunk TCG - Night City Showdown Event / Constr",
+      "15.00"
+     ],
+     [
+      "Cyberpunk TCG - Night City Brawl Event / Construct",
+      "10.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon Mega Entwicklung Booster Deutsch",
+      "6.00"
+     ],
+     [
+      "Pokémon – Mega-Entwicklung: Delta Herrschaft Boost",
+      "5.00"
+     ],
+     [
+      "Pokémon – Mega Evolution: Pitch Black – Sleeved Bo",
+      "6.90"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "One Piece Card Game - OP-17 Booster Display Englis",
+      "205.00"
+     ],
+     [
+      "Cyberpunk TCG - Night City Showdown Event / Constr",
+      "15.00"
+     ],
+     [
+      "Cyberpunk TCG - Night City Brawl Event / Construct",
+      "10.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon Mega Entwicklung Booster Deutsch",
+      "6.00"
+     ],
+     [
+      "Pokémon – Mega-Entwicklung: Delta Herrschaft Boost",
+      "5.00"
+     ],
+     [
+      "Pokémon – Mega Evolution: Pitch Black – Sleeved Bo",
+      "6.90"
+     ]
+    ]
+   }
+  },
+  "chococards": {
+   "nl": {
+    "collection": [
+     [
+      "Nefeltari Vivi EB03-001 – Alternate Art – ONE PIEC",
+      "55.00"
+     ],
+     [
+      "Ectoplasma-ex · 30C 090/128 · FR",
+      "2.00"
+     ],
+     [
+      "Ballon · MEG 166/132 · FR",
+      "2.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokémon EV10 Rivalités Destinées – Booster (FR)",
+      "6.99"
+     ],
+     [
+      "Pokémon SV08 Surging Sparks – Booster (EN)",
+      "6.99"
+     ],
+     [
+      "Pokémon ME04 Chaos Ascendant – Booster (FR)",
+      "5.99"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Nefeltari Vivi EB03-001 – Alternate Art – ONE PIEC",
+      "55.00"
+     ],
+     [
+      "Ectoplasma-ex · 30C 090/128 · FR",
+      "2.00"
+     ],
+     [
+      "Ballon · MEG 166/132 · FR",
+      "2.00"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokémon EV10 Rivalités Destinées – Booster (FR)",
+      "6.99"
+     ],
+     [
+      "Pokémon SV08 Surging Sparks – Booster (EN)",
+      "6.99"
+     ],
+     [
+      "Pokémon ME04 Chaos Ascendant – Booster (FR)",
+      "5.99"
+     ]
+    ]
+   }
+  },
+  "collgamers": {
+   "nl": {
+    "collection": [
+     [
+      "Pokémon  - Pitch Black Elite Trainer Box & Cynthia",
+      "104.95"
+     ],
+     [
+      "Pokémon  - Pitch Black Elite Trainer Box & Iono's ",
+      "104.95"
+     ],
+     [
+      "YuGiOh! Retro Pack (reprint) 2 Booster Box & Legen",
+      "89.90"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokémon 30th Celebration - Classic Collection Boos",
+      "89.95"
+     ],
+     [
+      "Pokémon 30th Celebration - Booster Bundle - Pokémo",
+      "99.95"
+     ],
+     [
+      "Dragon Ball Super Card Game Masters B32 - Chromati",
+      "7.50"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Pokémon  - Pitch Black Elite Trainer Box & Cynthia",
+      "104.95"
+     ],
+     [
+      "Pokémon  - Pitch Black Elite Trainer Box & Iono's ",
+      "104.95"
+     ],
+     [
+      "YuGiOh! Retro Pack (reprint) 2 Booster Box & Legen",
+      "89.90"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokémon 30th Celebration - Classic Collection Boos",
+      "89.95"
+     ],
+     [
+      "Pokémon 30th Celebration - Booster Bundle - Pokémo",
+      "99.95"
+     ],
+     [
+      "Dragon Ball Super Card Game Masters B32 - Chromati",
+      "7.50"
+     ]
+    ]
+   }
+  },
+  "fantasiacards": {
+   "nl": {
+    "collection": [
+     [
+      "BUILD DIVIDE Bright - Fate/Grand Order Golden Sea ",
+      "49.99"
+     ],
+     [
+      "One Piece Card Game - OP08 - Two Legends- Booster ",
+      "11.99"
+     ],
+     [
+      "Topps 2026 UFC Royalty - Hobby Box",
+      "1299.99"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - Fusionsangriff - Booster [DE]",
+      "14.99"
+     ],
+     [
+      "Pokemon - 30 Jahre - Booster [DE]",
+      "10.99"
+     ],
+     [
+      "Pokemon - Wachsendes Chaos - Booster [DE]",
+      "6.99"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "BUILD DIVIDE Bright - Fate/Grand Order Golden Sea ",
+      "49.99"
+     ],
+     [
+      "One Piece Card Game - OP08 - Two Legends- Booster ",
+      "11.99"
+     ],
+     [
+      "Topps 2026 UFC Royalty - Hobby Box",
+      "1299.99"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - Fusionsangriff - Booster [DE]",
+      "14.99"
+     ],
+     [
+      "Pokemon - 30 Jahre - Booster [DE]",
+      "10.99"
+     ],
+     [
+      "Pokemon - Wachsendes Chaos - Booster [DE]",
+      "6.99"
+     ]
+    ]
+   }
+  },
+  "pocketgames": {
+   "nl": {
+    "error": "Expecting value: line 1 column 1 (char 0)"
+   },
+   "plain": {
+    "error": "Expecting value: line 1 column 1 (char 0)"
+   }
+  },
+  "tcghaven": {
+   "nl": {
+    "collection": [
+     [
+      "Pokémon TCG – ME07 Flowing Fists Elite Trainer Box",
+      "99.95"
+     ],
+     [
+      "Yu-Gi-Oh! – Structure Deck: Yugi Muto / Seto Kaiba",
+      "9.95"
+     ],
+     [
+      "Magic: The Gathering – Nauctis: The Sunken Realm C",
+      "344.95"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - Destined Rivals Booster Pack",
+      "13.95"
+     ],
+     [
+      "Pokémon – 30th Celebration Booster Bundle (EN)",
+      "91.95"
+     ],
+     [
+      "Pokémon – Mega Evolution Ascended Heroes Booster B",
+      "115.95"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Pokémon TCG – ME07 Flowing Fists Elite Trainer Box",
+      "99.95"
+     ],
+     [
+      "Yu-Gi-Oh! – Structure Deck: Yugi Muto / Seto Kaiba",
+      "9.95"
+     ],
+     [
+      "Magic: The Gathering – Nauctis: The Sunken Realm C",
+      "344.95"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Pokemon - Destined Rivals Booster Pack",
+      "13.95"
+     ],
+     [
+      "Pokémon – 30th Celebration Booster Bundle (EN)",
+      "91.95"
+     ],
+     [
+      "Pokémon – Mega Evolution Ascended Heroes Booster B",
+      "115.95"
+     ]
+    ]
+   }
+  },
+  "teamsamuringer": {
+   "nl": {
+    "collection": [
+     [
+      "Naruto Card Game Beginners Deck Gaara [ST-03][ENG]",
+      "24.99"
+     ],
+     [
+      "Naruto Card Game Beginners Deck Sasuke Uchiha [ST-",
+      "24.99"
+     ],
+     [
+      "Naruto Card Game Beginners Deck Naruto Uzumaki [ST",
+      "24.99"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Gundam Card Game Booster Pack Display 06 [GD06][EN",
+      "119.99"
+     ],
+     [
+      "Digimon Card Game Display Extra Booster Chivalrous",
+      "119.99"
+     ],
+     [
+      "Digimon Card Game - Dual Revolution - SLEEVED BOOS",
+      "5.99"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Naruto Card Game Beginners Deck Gaara [ST-03][ENG]",
+      "24.99"
+     ],
+     [
+      "Naruto Card Game Beginners Deck Sasuke Uchiha [ST-",
+      "24.99"
+     ],
+     [
+      "Naruto Card Game Beginners Deck Naruto Uzumaki [ST",
+      "24.99"
+     ]
+    ],
+    "currency": "EUR",
+    "search": [
+     [
+      "Gundam Card Game Booster Pack Display 06 [GD06][EN",
+      "119.99"
+     ],
+     [
+      "Digimon Card Game Display Extra Booster Chivalrous",
+      "119.99"
+     ],
+     [
+      "Digimon Card Game - Dual Revolution - SLEEVED BOOS",
+      "5.99"
+     ]
+    ]
+   }
+  },
+  "totalcards": {
+   "nl": {
+    "collection": [
+     [
+      "Magic The Gathering - Universes Beyond: Warhammer ",
+      "3.29"
+     ],
+     [
+      "Magic The Gathering - Universes Beyond: Warhammer ",
+      "24.96"
+     ],
+     [
+      "Pokemon - CS4.5: Final Flame Dance - Suicune V - 0",
+      "1.21"
+     ]
+    ],
+    "currency": "GBP",
+    "search": [
+     [
+      "Pokemon - Mega Evolution - Delta Reign - Booster P",
+      "5.79"
+     ],
+     [
+      "Pokemon - 30th Celebration - Booster Pack",
+      "9.96"
+     ],
+     [
+      "Pokemon - Mega Evolution - Chaos Rising - Booster ",
+      "6.63"
+     ]
+    ]
+   },
+   "plain": {
+    "collection": [
+     [
+      "Magic The Gathering - Universes Beyond: Warhammer ",
+      "3.95"
+     ],
+     [
+      "Magic The Gathering - Universes Beyond: Warhammer ",
+      "29.95"
+     ],
+     [
+      "Pokemon - CS4.5: Final Flame Dance - Suicune V - 0",
+      "1.45"
+     ]
+    ],
+    "currency": "GBP",
+    "search": [
+     [
+      "Pokemon - Mega Evolution - Delta Reign - Booster P",
+      "6.95"
+     ],
+     [
+      "Pokemon - 30th Celebration - Booster Pack",
+      "11.95"
+     ],
+     [
+      "Pokemon - Mega Evolution - Chaos Rising - Booster ",
+      "7.95"
+     ]
+    ]
+   }
+  }
+ },
  "groups": [
   {
    "abbreviation": "NT01",
@@ -49,8 +635,591 @@
   ]
  ],
  "news": {
-  "https://www.naruto-cardgame.com/en/products/": {
-   "head": "\r\n<!DOCTYPE html>\r\n<html lang=\"en\" dir=\"ltr\">\r\n\r\n<head prefix=\"og: http://ogp.me/ns#\">\r\n     <!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の始点 -->\r\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/019dcd34-7890-7528-9069-cff4dfa3ac79/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"019dcd34-7890-7528-9069-cff4dfa3ac79\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- naruto-cardgame.com に対する OneTrust Cookie 同意通知の終点 -->\r\n      <!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-TBD2VSB3');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/;\r\n  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\r\n  img-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://storage.googleapis.com/ https://www.googletagmanager.com/ data:;\">\r\n  \r\n  <title>PRODUCTS - NARUTO CARD GAME OFFICIAL WEBSITE</title>\r\n  <meta name=\"description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta name=\"theme-color\" content=\"#FFFFFF\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n\r\n    <meta name=\"twitter:site\" content=\"@narutotcg_en\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  \r\n  <meta property=\"og:url\" content=\"https://www.naruto-cardgame.com/en/products/\">\r\n  <meta property=\"og:type\" content=\"article\">\r\n  <meta property=\"og:title\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:site_name\" content=\"NARUTO CARD GAME OFFICIAL WEBSITE\">\r\n  <meta property=\"og:description\" content=\"The Official Website for the NARUTO CARD GAME. Fight alongside the Shinobi and master Ninjutsu in this strategic card game set in the world of NARUTO!\">\r\n  <meta property=\"og:image\" content=\"https://www.naruto-cardgame.com/ogp.jpg\">\r\n  <meta property=\"og:locale\" content=\"en_US\">\r\n\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.naruto-cardgame.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"en-SG\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-MY\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-ID\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-TH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-PH\" href=\"https://www.naruto-cardgame.com/asia-en/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.naruto-cardgame.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-Hant\" href=\"https://www.naruto-cardgame.com/asia-tc/\">\r\n  <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.naruto-cardgame.com/\">\r\n\r\n  <link rel=\"canonical\" href=\"https://www.naruto-cardgame.com/en/products/\" >\r\n\r\n  <link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\" sizes=\"any\">\r\n  <link rel=\"icon\" href=\"/favicon.png\" type=\"image/png\">\r\n  \r\n  <link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n  \r\n  <link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400&family=Noto+Sans+TC:wght@400&family=Poppins:wght@300;500;700;900&display=swap\" rel=\"stylesheet\">\r\n  \r\n  <link rel=\"stylesheet\" href=\"/css/library.css?17983921201\">\r\n  <link rel=\"stylesheet\" href=\"/css/common.css?17983921201\">\r\n\r\n  <script src=\"/js/library.js?17983921201\"></script>\r\n  <script src=\"/js/functions.js?17983921201\"></script>\r\n  <script src=\"/js/common.js?17983921201\"></script>\r\n  <script src=\"/js/products-list.js?17983921201\"></script>\r\n  <link rel=\"stylesheet\" href=\"/css/products.css?17983921201\">\r\n</head>\r\n\r\n<body class=\"lang-en\">\r\n  <!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-TBD2VSB3\" \r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n  <div class=\"wrapper page product-list\">\r\n    <header class=\"header\">\r\n  <div class=\"headerOuter js-headerscroll\">\r\n    <div class=\"headerBg\" aria-hidden=\"true\"></div>\r\n    <div class=\"headerInner\">\r\n      <div class=\"headerLeft\">\r\n        <div class=\"headerLogo\"><a href=\"/en/\"><img src=\"/images/common/logo.webp\" alt=\"NARUTO CARD GAME\"></a></div>\r\n        <nav class=\"headerMenu\">\r\n          <ul class=\"headerMenuList\">\r\n            <li class=\"headerMenuItem\"><a href=\"/en/welcome/\">ABOUT</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php\">NEWS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/products/\">PRODUCTS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/news/article-list.php?tags=events\">EVENTS</a></li>\r\n            <li class=\"headerMenuItem\"><a href=\"/en/retailers/\">FOR RETAILERS</a></li>\r\n          </ul>\r\n        </nav>\r\n      </div>\r\n      \r\n\r\n      <div class=\"headerRight\">\r\n        <div class=\"headerRightWrap\">\r\n          <ul class=\"snslist\">\r\n    <li><a href=\"https://x.com/narutotcg_eng\" target=\"_blank\"><img src=\"/images/common/sns_x.webp\" alt=\"X\"></a></li>\r\n    <li><a href=\"https://www.youtube.com/@NARUTO_TCG_EN\" target=\"_blank\"><img src=\"/images/common/sns_youtube.webp\" alt=\"YouTube\"></a></li>\r\n    <li><a href=\"https:",
+  "https://hokagetcg.com/shop": {
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<script type=\"importmap\">{\"imports\":{\"three\":\"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js\",\"three/addons/\":\"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/\"}}</script>\n<meta name=\"impact-site-verification\" value=\"ff5403c8-bd6a-45ea-a6a2-b4f4232c6c31\">\n<base href=\"/\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<script>/* big phones on their side (over 900 wide): same phone layout as the others */(function(){var m=document.querySelector(\"meta[name=viewport]\"),b=m.content,q=matchMedia(\"(orientation: landscape)\"),f=function(){var w=Math.max(screen.width,screen.height),h=Math.min(screen.width,screen.height),c=q.matches&&w>900&&w<1100&&h<=500&&matchMedia(\"(pointer: coarse)\").matches?\"width=900, viewport-fit=cover\":b;if(m.content!==c)m.content=c};f();q.addEventListener?q.addEventListener(\"change\",f):q.addListener(f)})()</script>\n<script>document.documentElement.dataset.mode=\"dark\"</script>\n<script>if(/^(\\/\\w\\w)?\\/play$/.test(location.pathname)&&/[?&]w=/.test(location.search)){var H=document.documentElement;H.classList.add(\"pr-ent\");setTimeout(function(){H.classList.remove(\"pr-ent\")},9000)}</script>\n<title>Naruto Card Game Pre-Order: Box NT-01 from €140, 115 Stores Compared</title>\n<meta name=\"description\" content=\"Where to pre-order the Naruto Card Game: 115 stores in 24 countries checked by hand, prices for Box NT-01, starter decks ST-01/02/03 and Double Pack…\">\n<meta property=\"og:title\" content=\"Naruto Card Game Pre-Order: Box NT-01 from €140, 115 Stores Compared\">\n<meta property=\"og:description\" content=\"Where to pre-order the Naruto Card Game: 115 stores in 24 countries checked by hand, prices for Box NT-01, starter decks ST-01/02/03 and Double Pack…\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Hokage TCG\">\n<meta property=\"og:image\" content=\"https://hokagetcg.com/img/og_shop.jpg?v=c6c20cda\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<link rel=\"canonical\" href=\"https://hokagetcg.com/shop\">\n<meta property=\"og:url\" content=\"https://hokagetcg.com/shop\">\n<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Hokage TCG news\" href=\"https://hokagetcg.com/rss.xml\">\n<meta name=\"robots\" content=\"max-image-preview:large, max-snippet:-1, max-video-preview:-1\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://hokagetcg.com/shop\"><link rel=\"alternate\" hreflang=\"it\" href=\"https://hokagetcg.com/it/shop\"><link rel=\"alternate\" hreflang=\"ja\" href=\"https://hokagetcg.com/ja/shop\"><link rel=\"alternate\" hreflang=\"fr\" href=\"https://hokagetcg.com/fr/shop\"><link rel=\"alternate\" hreflang=\"es\" href=\"https://hokagetcg.com/es/shop\"><link rel=\"alternate\" hreflang=\"de\" href=\"https://hokagetcg.com/de/shop\"><link rel=\"alternate\" hreflang=\"pt\" href=\"https://hokagetcg.com/pt/shop\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://hokagetcg.com/shop\">\n<meta property=\"og:locale\" content=\"en_US\">\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"NARUTO CARD GAME Booster Box ENTER: NARUTO UZUMAKI! (NT-01)\",\"sku\":\"NT-01\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Bandai\"},\"description\":\"Booster display of 24 packs, first set of the Bandai NARUTO CARD GAME, release June 2027.\",\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"EUR\",\"lowPrice\":\"140.00\",\"highPrice\":\"550.00\",\"offerCount\":8,\"availability\":\"https://schema.org/PreOrder\",\"url\":\"https://hokagetcg.com/shop\"}}</script>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Hokage TCG\",\"item\":\"https://hokagetcg.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Naruto Card Game Pre-Order: Box NT-01 from €140, 115 Stores Compared\",\"item\":\"https://hokagetcg.com/shop\"}]}</script>\n<meta name=\"theme-color\" content=\"#eb6101\">\n\n<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"48x48\">\n<link rel=\"icon\" href=\"/favicon.svg\" type=\"image/svg+xml\">\n<link rel=\"apple-touch-icon\" href=\"/apple-touch-icon.png\">\n<link rel=\"manifest\" href=\"/app.webmanifest\">\n<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n<meta name=\"mobile-web-app-capable\" content=\"yes\">\n<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\">\n<meta name=\"apple-mobile-web-app-title\" content=\"Hokage TCG\">\n<!-- everything the start needs, asked for at once (24 Dec): right away on a fast line; on a slow or unknown one only when the stylesheets are in, so the page is painted first (3 s -> 1.1 s) -->\n<script>document.documentElement.classList.add(\"hk-js\");var hkL=\"en\";try{var hkM=/^\\/(it|fr|es|de|ja|pt)(\\/|$)/.exec(location.pathname);if(hkM)hkL=hkM[1];var hkV=JSON.parse(localStorage.getItem(\"chakra2:lang2\"));if(/^(it|en|fr|es|de|ja|pt)$/.test(hkV))hkL=hkV}catch(e){}try{if(/^(\\/\\w\\w)?\\/account\\/?$/.test(location.pathname)&&localStorage.getItem(\"hokage:play:in\")===\"1\")document.documentElement.classList.add(\"hk-in\")}catch(e){}function hkGo(f){if(hkGo.d)return;hkGo.d=1;hkGo.f=f;var hkP,P=location.pathname,g=/^(\\/\\w\\w)?\\/play$/.test(P);try{g=g||/^\\/(\\w\\w\\/?)?$/.test(P)&&!localStorage.getItem(\"hk:first\")&&matchMedia(\"(max-width: 760px)\").matches}catch(e){}var add=function(x){var l=document.createElement(\"link\");l.rel=x[1]===1?\"modulepreload\":\"preload\";if(x[1]!==1)l.as=x[1]||\"script\";if(x[1]===\"image\")l.setAttribute(\"fetchpriority\",\"high\");l.href=/^http/.test(x[0])?x[0]:\"/\"+x[0];if(/^app/.test(x[0]))window.hkA=new Promise(function(r){l.onload=l.onerror=r});if(/^play\\.\\w+\\.js/.test(x[0]))hkP=new Promise(function(r){l.onload=l.onerror=r});document.head.appendChild(l)};[[\"icons.js?v=my650h23\"],[(hkL===\"it\"?\"data-lite\":\"data-en\")+\".js?v=my650h23\"],[\"app.js?v=my650h23\"],[\"rewards.js?v=my650h23\"]].concat(/^(\\/\\w\\w)?\\/(news|guides?)\\/./.test(location.pathname)?[[\"texts.js?v=my650h23\"]]:[]).concat(/^(en|it)$/.test(hkL)?[]:[[\"i18n/\"+hkL+\".js?v=my650h23\"]]).concat(window.hkI?[[hkI,\"image\"]]:[]",
+   "lines": [
+    "Naruto Card Game Pre-Order: Box NT-01 from €140, 115 Stores Compared",
+    "1.1 s) -->",
+    "Where to pre-order the Naruto Card Game: 115 stores in 24 countries checked by hand, prices for Box NT-01, starter decks ST-01/02/03 and Double Pack, which ones are still open and which take payment on the site.",
+    "LIMITED STARTER SET Limited Starter Set Naruto Uzumaki & Sasuke Uchiha · April 9, 2027",
+    "ST-01 Starter Deck Naruto · June 25, 2027",
+    "ST-02 Starter Deck Sasuke · June 25, 2027",
+    "ST-03 Starter Deck Gaara · June 25, 2027",
+    "BOOSTER 01 Enter: UZUMAKI NARUTO! · June 25, 2027",
+    "EVENTO|EVENT Premium Card Collection vol.00 Chakra Set · Premier Demo: Japan from January 2027, rest of the world from February 2027",
+    "EVENTO|EVENT Playmat NARUTO vs SASUKE · Premier Demo: Japan from January 2027, Wave 1 in the rest of the world",
+    "EVENTO|EVENT Official Playmat: Arriving in 2027 · Jump Festa 2027, Makuhari Messe, December 19-20, 2026",
+    "PROMO Chakra Card CP-001 · Gen Con · Yankee Stadium · tutorials 2026",
+    "eBay prices",
+    "All eBay listings",
+    "CP-001 Chakra Card price",
+    "PSA 10 graded cards",
+    "NT-01 booster box price",
+    "Premium Collection Vol.00 price",
+    "SP-001 Summon Card price",
+    "Pre-orders and stores",
+    "NoSoloMerch",
+    "(Spain): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · pre-order · pay on the site",
+    "ChocoCards",
+    "(Belgium, Nivelles): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · listed, no price · pay on the site",
+    "TeoStore",
+    "(Italy, Foggia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149.90 · pre-order · pay on the site",
+    "TCG Haven",
+    "(Netherlands): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €157.95 · pre-order · pay on the site",
+    "Brints Collectibles",
+    "(Singapore, Singapore): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · SGD 180 · pre-order · pay on the site",
+    "Tefuda Games",
+    "(Singapore, Singapore): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · SGD 200 · pre-order · pay on the site · ships to worldwide",
+    "Cardboard Collectible",
+    "(Singapore, Singapore): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · SGD 200 · pre-order · pay on the site",
+    "The One Piece Vault",
+    "(Romania, Marinesti): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €214.80 · pre-order · pay on the site · ships to EU, UK",
+    "PokeBox",
+    "(Australia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$219.99 · listed, no price · pay on the site",
+    "Ronin il Covo dei Samurai",
+    "(Italy, Treviglio): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €249.99 · pre-order · pay on the site · ships to Shipping or in-store pickup",
+    "Gameology",
+    "(Australia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$279.95 · listed, no price · pay on the site",
+    "Brickznmore",
+    "(Germany, Lambsborn): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €300 · pre-order · pay on the site",
+    "OPSS Market",
+    "(Italy, Forlì): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €350 · pre-order · pay on the site",
+    "Arcane Maid Café",
+    "(United States, Arcadia, CA): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $359.28 · pre-order · pay on the site",
+    "Skyfox Games",
+    "(Canada, Oshawa): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$499.99 · pre-order · pay on the site",
+    "Ità Casa",
+    "(Italy, Padova): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €550 · pre-order · pay on the site",
+    "(Poland): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · PLN 840 · pre-order · pay on the site",
+    "Alphaspel",
+    "(Sweden): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · SEK 1,299 · pre-order · pay on the site",
+    "Decks y Mazos",
+    "(Mexico, Apodaca, NL): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · MX$4,500 · pre-order · pay on the site",
+    "Lootable",
+    "(Australia, Currimundi): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "401 Games",
+    "(Canada, Toronto): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "New Realm Games",
+    "(Canada, Vaughan): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "FantasiaCards",
+    "(Germany, Kassel): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "Krucis Games",
+    "(Spain): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "Holo Horse Games",
+    "(United States, Hallsville, TX): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · pay on the site",
+    "GameShop360",
+    "(Italy, Sulmona): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · pay on the site",
+    "Blackfire",
+    "(Germany, Ratingen): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "Felimar Giochi",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · pay on the site · ships to Release 25/06/2027, page says 'In arrivo - contattaci', no price or cart yet",
+    "Dracoon",
+    "(Netherlands, Zaltbommel): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · pay on the site",
+    "TradingTCG",
+    "(Portugal): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · pay on the site",
+    "Green Gate Hobbies",
+    "(Philippines, Quezon City): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "Dragon World Store",
+    "(Czechia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · listed, no price · order by message",
+    "Metagames",
+    "(Switzerland): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CHF 89.95 · sold out · order by message",
+    "Many Realms",
+    "(United States, Las Vegas, NV): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $95.95 · sold out · pay on the site",
+    "Barto Store",
+    "(Spain): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €110 · sold out · pay on the site",
+    "Indústria 61",
+    "(Spain): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €115.95 · sold out · pay on the site",
+    "Dungeon Marvels",
+    "LorenZone",
+    "(France): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €118.78 · sold out · pay on the site",
+    "Comptoir des Ecoliers",
+    "(France): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €119.95 · sold out · pay on the site",
+    "Turol Games",
+    "(Spain, Alcañiz): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €120 · sold out · pay on the site · ships to Free shipping over 70 € to mainland Spain",
+    "FpvFaster",
+    "(Australia, Sydney (Lidcombe)): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$122.95 · sold out · pay on the site",
+    "The Uncommon Shop",
+    "(Switzerland): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CHF 129.95 · sold out · pay on the site",
+    "WarGen Wargames",
+    "(Spain, Madrid): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €130 · sold out · pay on the site",
+    "Llibreria Kritik",
+    "(Spain, Vic): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €130 · sold out · pay on the site",
+    "Kabenzots",
+    "(Spain, Girona): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €130 · sold out · pay on the site",
+    "Titan Toyz",
+    "(Canada): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$132.95 · sold out · pay on the site · ships to Canada and USA",
+    "A Jogar",
+    "(Portugal, Vila do Conde): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €134.99 · sold out · pay on the site",
+    "Gametraders Modbury Heights",
+    "(Australia, Modbury Heights): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$136.95 · sold out · pay on the site",
+    "MasterPacks",
+    "(Portugal, Forte da Casa): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €139.90 · sold out · pay on the site",
+    "Ninpo Store",
+    "(Spain, Madrid): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €139.95 · sold out · pay on the site",
+    "Altair TCG",
+    "(Spain, Almería): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €139.99 · sold out · pay on the site",
+    "(France): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €139.99 · sold out · pay on the site",
+    "Blue Mist Collectibles",
+    "(United States, Payson, UT): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $139.99 · sold out · pay on the site",
+    "AZ Card & Games",
+    "(Italy, Sesto Fiorentino): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · sold out · pay on the site",
+    "Mega Comics",
+    "(Italy, Civitanova Marche): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · sold out · pay on the site",
+    "Arcanum Comics & Games",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · sold out · pay on the site",
+    "S-Games",
+    "(Austria): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €140 · sold out · pay on the site",
+    "Stalozaidimai.EU",
+    "(Lithuania, Vilnius): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149 · sold out · pay on the site",
+    "OnyTCG",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149.90 · sold out · pay on the site",
+    "Carte Magic",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149.95 · sold out · pay on the site",
+    "Mayener Fantasyland",
+    "(Germany): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149.99 · sold out · order by message · ships to DE",
+    "Team-Samuringer",
+    "(Germany, Eschweiler): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €149.99 · sold out · pay on the site",
+    "Pull House",
+    "(Italy, Pavia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €150 · sold out · pay on the site",
+    "Rumble Store",
+    "(Italy, Genova): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €150 · sold out · pay on the site",
+    "Jumanji Games",
+    "(Italy, Ancona): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €159.99 · sold out · pay on the site · ships to Italia",
+    "Avacyn TCG",
+    "(United States, Richmond, KY): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $159.99 · sold out · pay on the site",
+    "Anime Market",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €160 · sold out · pay on the site",
+    "KawaiiSenpaiBoutique",
+    "Carretto Di Carta",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €169 · sold out · pay on the site",
+    "Victory Road Collections",
+    "(United States, Overland Park, KS): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $179.99 · sold out · pay on the site",
+    "PunkOuter Games",
+    "(United States, Gainesville, FL): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $179.99 · sold out · pay on the site",
+    "P-Rex Hobby",
+    "(Canada, Vancouver): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$183 · sold out · pay on the site · ships to Estimated price, may change at release",
+    "TCG Europe",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €199.90 · sold out · pay on the site · ships to Shipping",
+    "Supermarket del Fumetto",
+    "(Italy, Avellino): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €200 · sold out · pay on the site",
+    "Dragon Eye Gaming",
+    "(United States, Paramus, NJ): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · $200 · sold out · pay on the site",
+    "Cartell Games",
+    "(Australia, Brisbane (Jindalee)): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$214.99 · sold out · pay on the site",
+    "Everson Emporium (EETCG)",
+    "(Australia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$215 · sold out · pay on the site",
+    "Gamers Room",
+    "(Australia, Murrumbeena (Melbourne)): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$216 · sold out · pay on the site · ships to Release 25 Jun 2027, price incl. GST, max 2 per order",
+    "Perk TCG",
+    "(Australia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$240 · sold out · pay on the site",
+    "MyPops",
+    "(Canada): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$244.95 · sold out · pay on the site",
+    "Mazeek",
+    "(Italy, Foggia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · €249.90 · sold out · pay on the site",
+    "TheSix TCGs Markham",
+    "(Canada, Ajax): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$259.99 · sold out · pay on the site",
+    "Trinity Hobby",
+    "(Canada, Ontario): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$269.99 · sold out · pay on the site",
+    "Gamersphere",
+    "(New Zealand, Auckland): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · NZ$269.99 · sold out · pay on the site · ships to New Zealand",
+    "Blink Gift Station",
+    "(Australia, Sydney (Balgowlah)): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · A$299.99 · sold out · pay on the site",
+    "MY HOBBY",
+    "(Malaysia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · MYR 500 · sold out · pay on the site · ships to worldwide",
+    "Banana Games & Hobby",
+    "(Canada, Toronto): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CA$550 · sold out · pay on the site",
+    "Desk Monxter",
+    "(Malaysia): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · MYR 550 · sold out · pay on the site",
+    "Aquitaz",
+    "(Sweden, Värnamo): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · SEK 1,499 · sold out · pay on the site",
+    "Mi Dulce Japón",
+    "(Mexico, Ciudad del Carmen, Campeche): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · MX$2,600 · sold out · pay on the site",
+    "Gold Sliver",
+    "(Chile): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CLP 145,990 · sold out · pay on the site",
+    "Dyskeu",
+    "(Chile, Talca): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CLP 159,990 · sold out · pay on the site",
+    "Oasis Games",
+    "(Chile): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CLP 159,990 · sold out · pay on the site",
+    "Piedra Bruja",
+    "(Chile): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · CLP 169,990 · sold out · pay on the site · ships to Chile",
+    "Action Figure Mania",
+    "(Italy): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · sold out · order by message",
+    "ToyWiz",
+    "(United States): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · sold out · order by message",
+    "ROCKETS Cardshop & Coffee",
+    "(Mexico, Culiacán, Sinaloa): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · sold out · pay on the site",
+    "Collector's Cache",
+    "(United States, Lenexa, KS): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · sold out · pay on the site",
+    "Hope Club",
+    "(Canada): Booster Display ENTER: UZUMAKI NARUTO! (NT-01) · sold out · pay on the site · ships to Shipping or in-store pickup",
+    "TCG Market",
+    "(Italy): Starter Deck Naruto (ST-01) · €19.99 · pre-order · pay on the site",
+    "(Spain, Madrid): Starter Deck Naruto (ST-01) · €20 · pre-order · pay on the site",
+    "(Lithuania, Vilnius): Starter Deck Naruto (ST-01) · €20 · pre-order · pay on the site",
+    "(Belgium, Nivelles): Starter Deck Naruto (ST-01) · €23.33 · listed, no price · pay on the site",
+    "(Singapore, Singapore): Starter Deck Naruto (ST-01) · SGD 24 · pre-order · pay on the site · ships to worldwide",
+    "(Italy): Starter Deck Naruto (ST-01) · €24.90 · pre-order · pay on the site · ships to Shipping",
+    "(Singapore, Singapore): Starter Deck Naruto (ST-01) · SGD 24.90 · pre-order · pay on the site",
+    "(Spain, Almería): Starter Deck Naruto (ST-01) · €24.99 · pre-order · pay on the site",
+    "(Italy, Treviglio): Starter Deck Naruto (ST-01) · €24.99 · pre-order · pay on the site · ships to Shipping or in-store pickup",
+    "(Singapore, Singapore): Starter Deck Naruto (ST-01) · SGD 28 · pre-order · pay on the site",
+    "(Netherlands): Starter Deck Naruto (ST-01) · €28.95 · pre-order · pay on the site",
+    "Rainbow Collectibles",
+    "(Italy, Perugia): Starter Deck Naruto (ST-01) · €29.90 · pre-order · pay on the site",
+    "(Italy, Pavia): Starter Deck Naruto (ST-01) · €30 · pre-order · pay on the site",
+    "(Italy, Avellino): Starter Deck Naruto (ST-01) · €30 · pre-order · pay on the site",
+    "(Italy): Starter Deck Naruto (ST-01) · €35 · pre-order · pay on the site",
+    "(Australia): Starter Deck Naruto (ST-01) · A$39.95 · listed, no price · pay on the site",
+    "(Australia, Sydney (Balgowlah)): Starter Deck Naruto (ST-01) · A$39.99 · pre-order · pay on the site",
+    "(Australia): Starter Deck Naruto (ST-01) · A$39.99 · listed, no price · pay on the site",
+    "(United States, Arcadia, CA): Starter Deck Naruto (ST-01) · $50.97 · pre-order · pay on the site",
+    "(Canada, Oshawa): Starter Deck Naruto (ST-01) · CA$69.99 · pre-order · pay on the site",
+    "(Malaysia): Starter Deck Naruto (ST-01) · MYR 75 · pre-order · pay on the site · ships to worldwide",
+    "(Malaysia): Starter Deck Naruto (ST-01) · MYR 75 · pre-order · pay on the site",
+    "(Sweden): Starter Deck Naruto (ST-01) · SEK 269 · pre-order · pay on the site",
+    "(Mexico, Apodaca, NL): Starter Deck Naruto (ST-01) · MX$500 · pre-order · pay on the site",
+    "(Chile, Talca): Starter Deck Naruto (ST-01) · CLP 22,990 · pre-order · pay on the site",
+    "(Canada, Toronto): Starter Deck Naruto (ST-01) · listed, no price · order by message",
+    "Card Dynasty",
+    "(Canada, Saint-Sauveur, QC): Starter Deck Naruto (ST-01) · listed, no price · pay on the site",
+    "(Netherlands, Zaltbommel): Starter Deck Naruto (ST-01) · listed, no price · pay on the site",
+    "(Portugal): Starter Deck Naruto (ST-01) · listed, no price · pay on the site",
+    "(Philippines, Quezon City): Starter Deck Naruto (ST-01) · listed, no price · order by message",
+    "(Czechia): Starter Deck Naruto (ST-01) · listed, no price · order by message",
+    "(United States, Las Vegas, NV): Starter Deck Naruto (ST-01) · $14.95 · sold out · pay on the site",
+    "(France): Starter Deck Naruto (ST-01) · €17.84 · sold out · pay on the site",
+    "(United States, Hallsville, TX): Starter Deck Naruto (ST-01) · $17.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Naruto (ST-01) · €19.90 · sold out · pay on the site",
+    "(Switzerland): Starter Deck Naruto (ST-01) · CHF 19.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Naruto (ST-01) · €19.95 · sold out · pay on the site",
+    "(Germany): Starter Deck Naruto (ST-01) · €19.99 · sold out · order by message · ships to DE",
+    "(Italy, Ancona): Starter Deck Naruto (ST-01) · €19.99 · sold out · pay on the site · ships to Italia",
+    "(United States, Payson, UT): Starter Deck Naruto (ST-01) · $19.99 · sold out · pay on the site",
+    "(United States, Gainesville, FL): Starter Deck Naruto (ST-01) · $19.99 · sold out · pay on the site",
+    "(Spain, Vic): Starter Deck Naruto (ST-01) · €20 · sold out · pay on the site",
+    "(France): Starter Deck Naruto (ST-01) · €20.95 · sold out · pay on the site",
+    "(Spain, Girona): Starter Deck Naruto (ST-01) · €22.50 · sold out · pay on the site",
+    "Comic Stores",
+    "(Spain): Starter Deck Naruto (ST-01) · €22.79 · sold out · pay on the site",
+    "Rising Sun FPV",
+    "(Australia, Townsville): Starter Deck Naruto (ST-01) · A$22.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Naruto (ST-01) · €23.33 · sold out · pay on the site",
+    "(France): Starter Deck Naruto (ST-01) · €23.33 · sold out · pay on the site",
+    "(Italy, Sulmona): Starter Deck Naruto (ST-01) · €23.90 · sold out · pay on the site",
+    "(Portugal, Forte da Casa): Starter Deck Naruto (ST-01) · €23.90 · sold out · pay on the site",
+    "(Spain, Madrid): Starter Deck Naruto (ST-01) · €23.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Naruto (ST-01) · €23.95 · sold out · pay on the site",
+    "(Portugal, Vila do Conde): Starter Deck Naruto (ST-01) · €23.99 · sold out · pay on the site",
+    "(Spain): Starter Deck Naruto (ST-01) · €24 · sold out · pay on the site",
+    "Universe TCG",
+    "(Spain, Mollet del Vallès): Starter Deck Naruto (ST-01) · €24.90 · sold out · pay on the site",
+    "(Australia, Modbury Heights): Starter Deck Naruto (ST-01) · A$24.95 · sold out · pay on the site",
+    "(United States, Overland Park, KS): Starter Deck Naruto (ST-01) · $24.99 · sold out · pay on the site",
+    "(Germany, Eschweiler): Starter Deck Naruto (ST-01) · €24.99 · sold out · pay on the site",
+    "(Italy, Sesto Fiorentino): Starter Deck Naruto (ST-01) · €25 · sold out · pay on the site",
+    "(Italy, Civitanova Marche): Starter Deck Naruto (ST-01) · €25 · sold out · pay on the site",
+    "(Italy): Starter Deck Naruto (ST-01) · €25 · sold out · pay on the site",
+    "(Spain, Alcañiz): Starter Deck Naruto (ST-01) · €25 · sold out · pay on the site · ships to Free shipping over 70 € to mainland Spain",
+    "(United States, Paramus, NJ): Starter Deck Naruto (ST-01) · $26 · sold out · pay on the site",
+    "(Canada, Vaughan): Starter Deck Naruto (ST-01) · CA$26.95 · sold out · pay on the site",
+    "(Canada): Starter Deck Naruto (ST-01) · CA$26.95 · sold out · pay on the site · ships to Canada and USA",
+    "(Italy, Foggia): Starter Deck Naruto (ST-01) · €29.90 · sold out · pay on the site",
+    "Isle of Games",
+    "(United States, Tucson, AZ): Starter Deck Naruto (ST-01) · $29.99 · sold out · pay on the site",
+    "(Australia): Starter Deck Naruto (ST-01) · A$37.95 · sold out · pay on the site",
+    "(Australia, Murrumbeena (Melbourne)): Starter Deck Naruto (ST-01) · A$38 · sold out · pay on the site · ships to Release 25 Jun 2027, price incl. GST, max 2 per order",
+    "(Australia): Starter Deck Naruto (ST-01) · A$40 · sold out · pay on the site",
+    "(Canada, Toronto): Starter Deck Naruto (ST-01) · CA$90 · sold out · pay on the site",
+    "(Sweden, Värnamo): Starter Deck Naruto (ST-01) · SEK 269 · sold out · pay on the site",
+    "(Mexico, Ciudad del Carmen, Campeche): Starter Deck Naruto (ST-01) · MX$400 · sold out · pay on the site",
+    "(Mexico, Culiacán, Sinaloa): Starter Deck Naruto (ST-01) · sold out · pay on the site",
+    "(United States, Lenexa, KS): Starter Deck Naruto (ST-01) · sold out · pay on the site",
+    "(Canada): Starter Deck Naruto (ST-01) · sold out · pay on the site · ships to Shipping or in-store pickup",
+    "(Italy): Starter Deck Sasuke (ST-02) · €19.99 · pre-order · pay on the site",
+    "(Spain, Madrid): Starter Deck Sasuke (ST-02) · €20 · pre-order · pay on the site",
+    "(Lithuania, Vilnius): Starter Deck Sasuke (ST-02) · €20 · pre-order · pay on the site",
+    "(Belgium, Nivelles): Starter Deck Sasuke (ST-02) · €23.33 · listed, no price · pay on the site",
+    "(Italy, Sulmona): Starter Deck Sasuke (ST-02) · €23.90 · pre-order · pay on the site",
+    "Comics Figure Store",
+    "(Italy): Starter Deck Sasuke (ST-02) · €23.99 · pre-order · pay on the site",
+    "(Singapore, Singapore): Starter Deck Sasuke (ST-02) · SGD 24 · pre-order · pay on the site · ships to worldwide",
+    "(Italy): Starter Deck Sasuke (ST-02) · €24.90 · pre-order · pay on the site · ships to Shipping",
+    "(Singapore, Singapore): Starter Deck Sasuke (ST-02) · SGD 24.90 · pre-order · pay on the site",
+    "(Spain, Almería): Starter Deck Sasuke (ST-02) · €24.99 · pre-order · pay on the site",
+    "(Italy, Treviglio): Starter Deck Sasuke (ST-02) · €24.99 · pre-order · pay on the site · ships to Shipping or in-store pickup",
+    "(Singapore, Singapore): Starter Deck Sasuke (ST-02) · SGD 28 · pre-order · pay on the site",
+    "(Netherlands): Starter Deck Sasuke (ST-02) · €28.95 · pre-order · pay on the site",
+    "(Italy, Foggia): Starter Deck Sasuke (ST-02) · €29.90 · pre-order · pay on the site",
+    "(Italy, Perugia): Starter Deck Sasuke (ST-02) · €29.90 · pre-order · pay on the site",
+    "(Italy, Pavia): Starter Deck Sasuke (ST-02) · €30 · pre-order · pay on the site",
+    "(Italy, Avellino): Starter Deck Sasuke (ST-02) · €30 · pre-order · pay on the site",
+    "(Italy): Starter Deck Sasuke (ST-02) · €35 · pre-order · pay on the site",
+    "(Australia): Starter Deck Sasuke (ST-02) · A$39.95 · listed, no price · pay on the site",
+    "(Australia, Sydney (Balgowlah)): Starter Deck Sasuke (ST-02) · A$39.99 · pre-order · pay on the site",
+    "(Australia): Starter Deck Sasuke (ST-02) · A$39.99 · listed, no price · pay on the site",
+    "(United States, Arcadia, CA): Starter Deck Sasuke (ST-02) · $50.97 · pre-order · pay on the site",
+    "(Canada, Oshawa): Starter Deck Sasuke (ST-02) · CA$69.99 · pre-order · pay on the site",
+    "(Malaysia): Starter Deck Sasuke (ST-02) · MYR 75 · pre-order · pay on the site · ships to worldwide",
+    "(Malaysia): Starter Deck Sasuke (ST-02) · MYR 75 · pre-order · pay on the site",
+    "(Sweden): Starter Deck Sasuke (ST-02) · SEK 269 · pre-order · pay on the site",
+    "(Mexico, Apodaca, NL): Starter Deck Sasuke (ST-02) · MX$500 · pre-order · pay on the site",
+    "(Chile, Talca): Starter Deck Sasuke (ST-02) · CLP 22,990 · pre-order · pay on the site",
+    "(Canada, Toronto): Starter Deck Sasuke (ST-02) · listed, no price · order by message",
+    "(Canada, Saint-Sauveur, QC): Starter Deck Sasuke (ST-02) · listed, no price · pay on the site",
+    "(Netherlands, Zaltbommel): Starter Deck Sasuke (ST-02) · listed, no price · pay on the site",
+    "(Portugal): Starter Deck Sasuke (ST-02) · listed, no price · pay on the site",
+    "(Philippines, Quezon City): Starter Deck Sasuke (ST-02) · listed, no price · order by message",
+    "(Czechia): Starter Deck Sasuke (ST-02) · listed, no price · order by message",
+    "(United States, Las Vegas, NV): Starter Deck Sasuke (ST-02) · $14.95 · sold out · pay on the site",
+    "(France): Starter Deck Sasuke (ST-02) · €17.84 · sold out · pay on the site",
+    "(United States, Hallsville, TX): Starter Deck Sasuke (ST-02) · $17.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Sasuke (ST-02) · €19.90 · sold out · pay on the site",
+    "(Switzerland): Starter Deck Sasuke (ST-02) · CHF 19.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Sasuke (ST-02) · €19.95 · sold out · pay on the site",
+    "(Germany): Starter Deck Sasuke (ST-02) · €19.99 · sold out · order by message · ships to DE",
+    "(Italy, Ancona): Starter Deck Sasuke (ST-02) · €19.99 · sold out · pay on the site · ships to Italia",
+    "(Portugal, Vila do Conde): Starter Deck Sasuke (ST-02) · €19.99 · sold out · pay on the site",
+    "(United States, Payson, UT): Starter Deck Sasuke (ST-02) · $19.99 · sold out · pay on the site",
+    "(Spain, Vic): Starter Deck Sasuke (ST-02) · €20 · sold out · pay on the site",
+    "(France): Starter Deck Sasuke (ST-02) · €20.95 · sold out · pay on the site",
+    "(Spain, Girona): Starter Deck Sasuke (ST-02) · €22.50 · sold out · pay on the site",
+    "(Spain): Starter Deck Sasuke (ST-02) · €22.79 · sold out · pay on the site",
+    "(Australia, Townsville): Starter Deck Sasuke (ST-02) · A$22.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Sasuke (ST-02) · €23.33 · sold out · pay on the site",
+    "(France): Starter Deck Sasuke (ST-02) · €23.33 · sold out · pay on the site",
+    "(Portugal, Forte da Casa): Starter Deck Sasuke (ST-02) · €23.90 · sold out · pay on the site",
+    "(Spain, Madrid): Starter Deck Sasuke (ST-02) · €23.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Sasuke (ST-02) · €23.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Sasuke (ST-02) · €24 · sold out · pay on the site",
+    "(Spain, Mollet del Vallès): Starter Deck Sasuke (ST-02) · €24.90 · sold out · pay on the site",
+    "(Australia, Modbury Heights): Starter Deck Sasuke (ST-02) · A$24.95 · sold out · pay on the site",
+    "(United States, Overland Park, KS): Starter Deck Sasuke (ST-02) · $24.99 · sold out · pay on the site",
+    "(Germany, Eschweiler): Starter Deck Sasuke (ST-02) · €24.99 · sold out · pay on the site",
+    "(Italy, Sesto Fiorentino): Starter Deck Sasuke (ST-02) · €25 · sold out · pay on the site",
+    "(Italy, Civitanova Marche): Starter Deck Sasuke (ST-02) · €25 · sold out · pay on the site",
+    "(Italy): Starter Deck Sasuke (ST-02) · €25 · sold out · pay on the site",
+    "(Spain, Alcañiz): Starter Deck Sasuke (ST-02) · €25 · sold out · pay on the site · ships to Free shipping over 70 € to mainland Spain",
+    "(United States, Paramus, NJ): Starter Deck Sasuke (ST-02) · $26 · sold out · pay on the site",
+    "(Canada, Vaughan): Starter Deck Sasuke (ST-02) · CA$26.95 · sold out · pay on the site",
+    "(Canada): Starter Deck Sasuke (ST-02) · CA$26.95 · sold out · pay on the site · ships to Canada and USA",
+    "(United States, Tucson, AZ): Starter Deck Sasuke (ST-02) · $29.99 · sold out · pay on the site",
+    "(Australia): Starter Deck Sasuke (ST-02) · A$37.95 · sold out · pay on the site",
+    "(Australia, Murrumbeena (Melbourne)): Starter Deck Sasuke (ST-02) · A$38 · sold out · pay on the site · ships to Release 25 Jun 2027, price incl. GST, max 2 per order",
+    "(Australia): Starter Deck Sasuke (ST-02) · A$40 · sold out · pay on the site",
+    "(Canada, Toronto): Starter Deck Sasuke (ST-02) · CA$90 · sold out · pay on the site",
+    "(Sweden, Värnamo): Starter Deck Sasuke (ST-02) · SEK 269 · sold out · pay on the site",
+    "(Mexico, Ciudad del Carmen, Campeche): Starter Deck Sasuke (ST-02) · MX$400 · sold out · pay on the site",
+    "(Mexico, Culiacán, Sinaloa): Starter Deck Sasuke (ST-02) · sold out · pay on the site",
+    "(United States, Lenexa, KS): Starter Deck Sasuke (ST-02) · sold out · pay on the site",
+    "(Canada): Starter Deck Sasuke (ST-02) · sold out · pay on the site · ships to Shipping or in-store pickup",
+    "(Spain): Starter Deck Gaara (ST-03) · €19.95 · pre-order · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €19.99 · pre-order · pay on the site",
+    "(Spain, Madrid): Starter Deck Gaara (ST-03) · €20 · pre-order · pay on the site",
+    "(Lithuania, Vilnius): Starter Deck Gaara (ST-03) · €20 · pre-order · pay on the site",
+    "(Belgium, Nivelles): Starter Deck Gaara (ST-03) · €23.33 · listed, no price · pay on the site",
+    "(Italy, Sulmona): Starter Deck Gaara (ST-03) · €23.90 · pre-order · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €23.99 · pre-order · pay on the site",
+    "(Singapore, Singapore): Starter Deck Gaara (ST-03) · SGD 24 · pre-order · pay on the site · ships to worldwide",
+    "(Italy): Starter Deck Gaara (ST-03) · €24.90 · pre-order · pay on the site · ships to Shipping",
+    "(Singapore, Singapore): Starter Deck Gaara (ST-03) · SGD 24.90 · pre-order · pay on the site",
+    "(Spain, Almería): Starter Deck Gaara (ST-03) · €24.99 · pre-order · pay on the site",
+    "(Italy, Treviglio): Starter Deck Gaara (ST-03) · €24.99 · pre-order · pay on the site · ships to Shipping or in-store pickup",
+    "(Germany, Eschweiler): Starter Deck Gaara (ST-03) · €24.99 · pre-order · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €25 · pre-order · pay on the site",
+    "(Singapore, Singapore): Starter Deck Gaara (ST-03) · SGD 28 · pre-order · pay on the site",
+    "(Netherlands): Starter Deck Gaara (ST-03) · €28.95 · pre-order · pay on the site",
+    "(Italy, Foggia): Starter Deck Gaara (ST-03) · €29.90 · pre-order · pay on the site",
+    "(Italy, Perugia): Starter Deck Gaara (ST-03) · €29.90 · pre-order · pay on the site",
+    "(Italy, Pavia): Starter Deck Gaara (ST-03) · €30 · pre-order · pay on the site",
+    "(Italy, Avellino): Starter Deck Gaara (ST-03) · €30 · pre-order · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €35 · pre-order · pay on the site",
+    "(Australia): Starter Deck Gaara (ST-03) · A$39.95 · listed, no price · pay on the site",
+    "(Australia, Sydney (Balgowlah)): Starter Deck Gaara (ST-03) · A$39.99 · pre-order · pay on the site",
+    "(Australia): Starter Deck Gaara (ST-03) · A$39.99 · listed, no price · pay on the site",
+    "(United States, Arcadia, CA): Starter Deck Gaara (ST-03) · $50.97 · pre-order · pay on the site",
+    "(Canada, Oshawa): Starter Deck Gaara (ST-03) · CA$59.99 · pre-order · pay on the site",
+    "(Malaysia): Starter Deck Gaara (ST-03) · MYR 75 · pre-order · pay on the site · ships to worldwide",
+    "(Malaysia): Starter Deck Gaara (ST-03) · MYR 75 · pre-order · pay on the site",
+    "(Sweden): Starter Deck Gaara (ST-03) · SEK 269 · pre-order · pay on the site",
+    "(Mexico, Apodaca, NL): Starter Deck Gaara (ST-03) · MX$500 · pre-order · pay on the site",
+    "(Chile, Talca): Starter Deck Gaara (ST-03) · CLP 22,990 · pre-order · pay on the site",
+    "(Canada, Toronto): Starter Deck Gaara (ST-03) · listed, no price · order by message",
+    "(Canada, Saint-Sauveur, QC): Starter Deck Gaara (ST-03) · listed, no price · pay on the site",
+    "(Netherlands, Zaltbommel): Starter Deck Gaara (ST-03) · listed, no price · pay on the site",
+    "(Portugal): Starter Deck Gaara (ST-03) · listed, no price · pay on the site",
+    "(Philippines, Quezon City): Starter Deck Gaara (ST-03) · listed, no price · order by message",
+    "(Czechia): Starter Deck Gaara (ST-03) · listed, no price · order by message",
+    "(United States, Las Vegas, NV): Starter Deck Gaara (ST-03) · $14.95 · sold out · pay on the site",
+    "(France): Starter Deck Gaara (ST-03) · €17.84 · sold out · pay on the site",
+    "(United States, Hallsville, TX): Starter Deck Gaara (ST-03) · $17.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €19.90 · sold out · pay on the site",
+    "(Switzerland): Starter Deck Gaara (ST-03) · CHF 19.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Gaara (ST-03) · €19.95 · sold out · pay on the site",
+    "(Germany): Starter Deck Gaara (ST-03) · €19.99 · sold out · order by message · ships to DE",
+    "(Italy, Ancona): Starter Deck Gaara (ST-03) · €19.99 · sold out · pay on the site · ships to Italia",
+    "(Portugal, Vila do Conde): Starter Deck Gaara (ST-03) · €19.99 · sold out · pay on the site",
+    "(United States, Payson, UT): Starter Deck Gaara (ST-03) · $19.99 · sold out · pay on the site",
+    "(Spain, Vic): Starter Deck Gaara (ST-03) · €20 · sold out · pay on the site",
+    "(France): Starter Deck Gaara (ST-03) · €20.95 · sold out · pay on the site",
+    "(Spain, Girona): Starter Deck Gaara (ST-03) · €22.50 · sold out · pay on the site",
+    "(Spain): Starter Deck Gaara (ST-03) · €22.79 · sold out · pay on the site",
+    "(Australia, Townsville): Starter Deck Gaara (ST-03) · A$22.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Gaara (ST-03) · €23.33 · sold out · pay on the site",
+    "(France): Starter Deck Gaara (ST-03) · €23.33 · sold out · pay on the site",
+    "(Portugal, Forte da Casa): Starter Deck Gaara (ST-03) · €23.90 · sold out · pay on the site",
+    "(Spain, Madrid): Starter Deck Gaara (ST-03) · €23.95 · sold out · pay on the site",
+    "(Italy): Starter Deck Gaara (ST-03) · €23.95 · sold out · pay on the site",
+    "(Spain): Starter Deck Gaara (ST-03) · €24 · sold out · pay on the site",
+    "(Spain, Mollet del Vallès): Starter Deck Gaara (ST-03) · €24.90 · sold out · pay on the site",
+    "(Australia, Modbury Heights): Starter Deck Gaara (ST-03) · A$24.95 · sold out · pay on the site",
+    "(United States, Overland Park, KS): Starter Deck Gaara (ST-03) · $24.99 · sold out · pay on the site",
+    "(Italy, Sesto Fiorentino): Starter Deck Gaara (ST-03) · €25 · sold out · pay on the site",
+    "(Italy, Civitanova Marche): Starter Deck Gaara (ST-03) · €25 · sold out · pay on the site",
+    "(Spain, Alcañiz): Starter Deck Gaara (ST-03) · €25 · sold out · pay on the site · ships to Free shipping over 70 € to mainland Spain",
+    "(United States, Paramus, NJ): Starter Deck Gaara (ST-03) · $26 · sold out · pay on the site",
+    "(Canada, Vaughan): Starter Deck Gaara (ST-03) · CA$26.95 · sold out · pay on the site",
+    "(Canada): Starter Deck Gaara (ST-03) · CA$26.95 · sold out · pay on the site · ships to Canada and USA",
+    "(United States, Tucson, AZ): Starter Deck Gaara (ST-03) · $29.99 · sold out · pay on the site",
+    "(Australia): Starter Deck Gaara (ST-03) · A$37.95 · sold out · pay on the site",
+    "(Australia, Murrumbeena (Melbourne)): Starter Deck Gaara (ST-03) · A$38 · sold out · pay on the site · ships to Release 25 Jun 2027, price incl. GST, max 2 per order",
+    "(Australia): Starter Deck Gaara (ST-03) · A$40 · sold out · pay on the site",
+    "(Canada, Toronto): Starter Deck Gaara (ST-03) · CA$90 · sold out · pay on the site",
+    "(Sweden, Värnamo): Starter Deck Gaara (ST-03) · SEK 269 · sold out · pay on the site",
+    "(Mexico, Ciudad del Carmen, Campeche): Starter Deck Gaara (ST-03) · MX$400 · sold out · pay on the site",
+    "(Mexico, Culiacán, Sinaloa): Starter Deck Gaara (ST-03) · sold out · pay on the site",
+    "(United States, Lenexa, KS): Starter Deck Gaara (ST-03) · sold out · pay on the site",
+    "(Canada): Starter Deck Gaara (ST-03) · sold out · pay on the site · ships to Shipping or in-store pickup",
+    "(Spain, Madrid): Double Pack (DP-01) · €15 · pre-order · pay on the site",
+    "(Belgium, Nivelles): Double Pack (DP-01) · €16.25 · listed, no price · pay on the site",
+    "(Portugal, Forte da Casa): Double Pack (DP-01) · €16.90 · pre-order · pay on the site",
+    "(Netherlands): Double Pack (DP-01) · €20.95 · pre-order · pay on the site",
+    "(Italy, Treviglio): Double Pack (DP-01) · €24.99 · pre-order · pay on the site · ships to Shipping or in-store pickup",
+    "(Italy): Double Pack (DP-01) · €30 · pre-order · pay on the site",
+    "(Lithuania, Vilnius): Double Pack (DP-01) · €30 · pre-order · pay on the site",
+    "(United States, Arcadia, CA): Double Pack (DP-01) · $35.97 · pre-order · pay on the site",
+    "(Sweden): Double Pack (DP-01) · SEK 189 · pre-order · pay on the site",
+    "(Mexico, Apodaca, NL): Double Pack (DP-01) · MX$450 · pre-order · pay on the site",
+    "(Chile): Double Pack (DP-01) · CLP 24,990 · pre-order · pay on the site",
+    "(Canada, Toronto): Double Pack (DP-01) · listed, no price · order by message",
+    "(United States, Hallsville, TX): Double Pack (DP-01) · listed, no price · pay on the site",
+    "(Canada, Saint-Sauveur, QC): Double Pack (DP-01) · listed, no price · pay on the site",
+    "(Netherlands, Zaltbommel): Double Pack (DP-01) · listed, no price · pay on the site",
+    "Fantasy Sphere",
+    "(France, Toulouse): Double Pack (DP-01) · listed, no price · pay on the site · ships to Home delivery, pickup point or in-store (Toulouse)",
+    "(Portugal): Double Pack (DP-01) · listed, no price · pay on the site",
+    "(Czechia): Double Pack (DP-01) · listed, no price · order by message",
+    "(United States, Las Vegas, NV): Double Pack (DP-01) · $9.95 · sold out · pay on the site",
+    "(France): Double Pack (DP-01) · €11.89 · sold out · pay on the site",
+    "(France): Double Pack (DP-01) · €13.95 · sold out · pay on the site",
+    "(Spain): Double Pack (DP-01) · €13.95 · sold out · pay on the site",
+    "(Italy): Double Pack (DP-01) · €14.90 · sold out · pay on the site · ships to Shipping",
+    "(Spain): Double Pack (DP-01) · €14.95 · sold out · pay on the site",
+    "(United States, Payson, UT): Double Pack (DP-01) · $14.99 · sold out · pay on the site",
+    "(Spain, Girona): Double Pack (DP-01) · €15.95 · sold out · pay on the site",
+    "(Portugal, Vila do Conde): Double Pack (DP-01) · €15.99 · sold out · pay on the site",
+    "(Spain): Double Pack (DP-01) · €16.14 · sold out · pay on the site",
+    "(Spain): Double Pack (DP-01) · €16.25 · sold out · pay on the site",
+    "(France): Double Pack (DP-01) · €16.25 · sold out · pay on the site",
+    "(Spain, Madrid): Double Pack (DP-01) · €16.95 · sold out · pay on the site",
+    "(Italy): Double Pack (DP-01) · €16.95 · sold out · pay on the site",
+    "(Australia, Modbury Heights): Double Pack (DP-01) · A$16.95 · sold out · pay on the site",
+    "(Australia, Townsville): Double Pack (DP-01) · A$16.95 · sold out · pay on the site",
+    "(Italy, Ancona): Double Pack (DP-01) · €16.99 · sold out · pay on the site · ships to Italia",
+    "(Spain, Vic): Double Pack (DP-01) · €18 · sold out · pay on the site",
+    "(Germany): Double Pack (DP-01) · €18.90 · sold out · order by message · ships to DE",
+    "(Italy): Double Pack (DP-01) · €18.90 · sold out · pay on the site",
+    "(Italy, Sesto Fiorentino): Double Pack (DP-01) · €19 · sold out · pay on the site",
+    "(Italy, Pavia): Double Pack (DP-01) · €19.90 · sold out · pay on the site",
+    "(Italy): Double Pack (DP-01) · €20 · sold out · pay on the site",
+    "(Italy, Foggia): Double Pack (DP-01) · €24.90 · sold out · pay on the site",
+    "(Canada, Vaughan): Double Pack (DP-01) · CA$26.95 · sold out · pay on the site",
+    "(Australia): Double Pack (DP-01) · A$28 · sold out · pay on the site",
+    "(Australia, Sydney (Balgowlah)): Double Pack (DP-01) · A$29.99 · sold out · pay on the site",
+    "(United States, Tucson, AZ): Double Pack (DP-01) · $29.99 · sold out · pay on the site",
+    "(Spain): Double Pack (DP-01) · €34 · sold out · pay on the site",
+    "(Spain, Mollet del Vallès): Double Pack (DP-01) · €34.90 · sold out · pay on the site",
+    "(Canada, Ajax): Double Pack (DP-01) · CA$39.99 · sold out · pay on the site",
+    "(Canada, Toronto): Double Pack (DP-01) · CA$90 · sold out · pay on the site",
+    "(Sweden, Värnamo): Double Pack (DP-01) · SEK 189 · sold out · pay on the site",
+    "(Mexico, Culiacán, Sinaloa): Double Pack (DP-01) · sold out · pay on the site",
+    "(United States, Lenexa, KS): Double Pack (DP-01) · sold out · pay on the site",
+    "(Canada): Double Pack (DP-01) · sold out · pay on the site · ships to Shipping or in-store pickup",
+    "(Spain, Alcañiz): Double Pack (DP-01) · sold out · pay on the site · ships to Free shipping over 70 € to mainland Spain",
+    "DeckDynastie",
+    "(Germany, Ummendorf): Booster Box NT-01, Japanese edition · €100 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Booster Box NT-01, Japanese edition · HK$400 · sold out · pay on the site",
+    "2 Degree Studio",
+    "(Hong Kong SAR China, Hong Kong): Booster Box NT-01, Japanese edition · HK$450 · sold out · pay on the site · ships to worldwide",
+    "Shumiya",
+    "(Hong Kong SAR China, Hong Kong): Booster Box NT-01, Japanese edition · HK$480 · sold out · pay on the site",
+    "Cardoya",
+    "(Hong Kong SAR China, Hong Kong): Booster Box NT-01, Japanese edition · HK$500 · sold out · pay on the site · ships to Hong Kong",
+    "TC Sundries",
+    "(Hong Kong SAR China, Kwai Chung): Starter Deck Naruto ST-01, Japanese edition · HK$99.90 · pre-order · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Naruto ST-01, Japanese edition · HK$85 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Naruto ST-01, Japanese edition · HK$90 · sold out · pay on the site · ships to worldwide",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Naruto ST-01, Japanese edition · HK$99.90 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Naruto ST-01, Japanese edition · HK$100 · sold out · pay on the site · ships to Hong Kong",
+    "(Hong Kong SAR China, Kwai Chung): Starter Deck Sasuke ST-02, Japanese edition · HK$99.90 · pre-order · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Sasuke ST-02, Japanese edition · HK$85 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Sasuke ST-02, Japanese edition · HK$90 · sold out · pay on the site · ships to worldwide",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Sasuke ST-02, Japanese edition · HK$99.90 · sold out · pay on the site",
+    "(Hong Kong SAR China, Kwai Chung): Starter Deck Gaara ST-03, Japanese edition · HK$99.90 · pre-order · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Gaara ST-03, Japanese edition · HK$85 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Gaara ST-03, Japanese edition · HK$90 · sold out · pay on the site · ships to worldwide",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Gaara ST-03, Japanese edition · HK$99.90 · sold out · pay on the site",
+    "(Hong Kong SAR China, Hong Kong): Starter Deck Gaara ST-03, Japanese edition · HK$100 · sold out · pay on the site · ships to Hong Kong",
+    "Game Shack",
+    "(Canada, Toronto): · listed, no price · pay on the site",
+    "Australia",
+    "Canada",
+    "Switzerland",
+    "Germany",
+    "France",
+    "Lithuania",
+    "Poland",
+    "Portugal",
+    "Sweden",
+    "United States",
+    "Mexico",
+    "Belgium",
+    "Romania",
+    "Austria",
+    "Netherlands",
+    "Singapore",
+    "Malaysia",
+    "Philippines",
+    "New Zealand",
+    "Czechia",
+    "Hong Kong SAR China",
+    "Bandai TCG+",
+    ": Stores, demos and tournaments",
+    "TCGplayer",
+    ": Online store (US)",
+    "naruto-cardgame.com",
+    ": Products and dates",
+    "Play online",
+    "Tier list",
+    "How to play",
+    "Events",
+    "Products",
+    "Guides",
+    "Deck builder",
+    "How to play the Naruto Card Game",
+    "Naruto Card Game release date",
+    "Naruto Card Game NT-01 booster box: price, pre-order and release",
+    "Naruto Card Game pre-order: where to buy the NT-01 box and starter decks",
+    "Naruto Card Game Chakra card: what it does and every version",
+    "Naruto Card Game starter decks: Naruto ST-01, Sasuke ST-02, Gaara ST-03",
+    "Naruto Card Game promo cards: CP-001",
+    "Naruto Card Game Premier Demo Event: how to join",
+    "Naruto Card Game vs One Piece Card Game",
+    "discord",
+    "TikTok",
+    "Facebook",
+    "hokage.tcg.official@gmail.com",
+    "Privacy"
+   ],
    "status": 200
   }
  },
@@ -164,6 +1333,17 @@
    "platform": "shopify",
    "total_collections": 539
   },
+  "brickznmore": {
+   "collections": [
+    {
+     "handle": "tcg-bandai-naruto-card-game",
+     "n": 1,
+     "title": "TCG - Bandai Naruto Card Game"
+    }
+   ],
+   "platform": "shopify",
+   "total_collections": 335
+  },
   "cardcollector": {
    "collections": [
     {
@@ -190,12 +1370,48 @@
    "platform": "generic"
   },
   "cardgameshop": {
-   "home_mentions": 0,
+   "home_mentions": 4,
    "platform": "generic"
   },
   "chaoscards": {
-   "home_mentions": 6,
+   "home_mentions": 0,
    "platform": "generic"
+  },
+  "chococards": {
+   "collections": [
+    {
+     "handle": "naruto-boosters",
+     "n": 1,
+     "title": "Naruto Card Game – Boosters"
+    },
+    {
+     "handle": "naruto-card-game",
+     "n": 6,
+     "title": "Naruto Card Game – Cartes, Decks & Boosters"
+    },
+    {
+     "handle": "naruto-displays",
+     "n": 1,
+     "title": "Naruto Card Game – Displays"
+    },
+    {
+     "handle": "naruto-double-packs",
+     "n": 1,
+     "title": "Naruto Card Game – Double Packs"
+    },
+    {
+     "handle": "naruto-starter-decks",
+     "n": 3,
+     "title": "Naruto Card Game – Starter Decks ST-01 à ST-03"
+    },
+    {
+     "handle": "naruto-precommandes",
+     "n": 6,
+     "title": "Naruto Card Game – Précommandes à venir"
+    }
+   ],
+   "platform": "shopify",
+   "total_collections": 53
   },
   "collgamers": {
    "collections": [],
@@ -226,7 +1442,56 @@
    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "supercollectors": {
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "n": 4,
+   "platform": "woo",
+   "sample": [
+    "Naruto Mythos TCG Set 2 &#8211; Shinobi Shiren &#8211; Booster Box (Inglés)",
+    "Naruto Mythos TCG First Set &#8211; Special Pack Itachi (Inglés)",
+    "Naruto TCG: First Set 2nd Edition &#8211; Booster Box (Inglés)",
+    "Naruto KAYOU Smriti Heaven Scroll Series 1 &#8211; Box"
+   ]
+  },
+  "tcghaven": {
+   "collections": [
+    {
+     "handle": "mythos-tcg-naruto",
+     "n": 0,
+     "title": "Mythos TCG - Naruto"
+    },
+    {
+     "handle": "naruto-card-game",
+     "n": 5,
+     "title": "Naruto Card Game"
+    },
+    {
+     "handle": "naruto-mythostcg",
+     "n": 0,
+     "title": "Naruto Mythos TCG"
+    }
+   ],
+   "platform": "shopify",
+   "total_collections": 30
+  },
+  "teamsamuringer": {
+   "collections": [
+    {
+     "handle": "naruto-tcg",
+     "n": 4,
+     "title": "Naruto TCG"
+    },
+    {
+     "handle": "naruto-tcg-displays-boxes",
+     "n": 1,
+     "title": "Naruto TCG Displays/Boxes"
+    },
+    {
+     "handle": "naruto-tcg-starter-decks",
+     "n": 3,
+     "title": "Naruto TCG Starter Decks"
+    }
+   ],
+   "platform": "shopify",
+   "total_collections": 35
   },
   "totalcards": {
    "collections": [],

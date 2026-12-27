@@ -242,6 +242,8 @@ def test_shopify_naruto_search():
     from tcgwatcher import retail
     class H:
         def get(self, url, json_=False):
+            if url.endswith("/cart.js"):
+                return {"currency": "EUR"}, None
             assert "suggest.json" in url            # naruto_only shops: nothing else is polled
             return {"resources": {"results": {"products": [
                 {"title": "Naruto Card Game: NT-01 Booster Display 24 packs (ENG)", "handle": "nt01", "available": True, "price": "145.95", "tags": []},
@@ -292,3 +294,13 @@ def test_naruto_starter_never_counts_as_a_dragon_ball_box(monkeypatch):
                                         "status": "in_stock", "seen": "x", "trusted": True}}}
     monkeypatch.setattr(build.store, "read_json", lambda *a, **k: st)
     assert [r["price"] for r in build.retail_by_set("dbfw", {"eu_sources": True})["ST01"]] == [210.0]
+
+
+def test_shop_that_quotes_dollars_is_skipped():
+    from tcgwatcher import retail
+    class H:
+        def get(self, url, json_=False):
+            return ({"currency": "USD"}, None) if url.endswith("/cart.js") else ({"resources": {"results": {"products": [
+                {"title": "Naruto Card Game NT-01 Booster Box", "handle": "x", "available": True, "price": "164.00"}]}}}, None)
+    r = {"id": "teamsamuringer", "naruto_only": True, "category": "https://t.com/collections/all"}
+    assert retail.shopify_collection(H(), r) == (None, "prices in USD, not EUR")

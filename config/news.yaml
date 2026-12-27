@@ -110,7 +110,8 @@ sources:
     url: https://hokagetcg.com/shop
     base: https://hokagetcg.com
     parser: watch
-    keywords: '(Dracoon|OnyTCG|FantasiaCards|Team-Samuringer|CollGamers|Break ?The ?Case).*€.*pre-order'
+    with_previous: true
+    keywords: '^(Dracoon|OnyTCG|FantasiaCards|Team-Samuringer|CollGamers|Break ?The ?Case).*€.*pre-order'
   - id: watch_naruto_retailers
     game: naruto
     name: "Bandai: zelf Naruto verkopen / Bandai TCG+ store worden (nu: 'available soon')"
