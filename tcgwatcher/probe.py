@@ -45,6 +45,31 @@ def shops(needle):
     return out
 
 
+def currencies():
+    """Shopify shops quote in the visitor's currency; the Action runs in the US. What do we get, with and without a Dutch
+    localization cookie?"""
+    from .retail import load_retailers
+    from urllib.parse import urlparse
+    out = {}
+    for r in load_retailers()["retailers"]:
+        if r.get("platform") != "shopify" or r.get("enabled") is False:
+            continue
+        o = "{0.scheme}://{0.netloc}".format(urlparse(r["category"]))
+        row = {}
+        for label, ck in (("plain", {}), ("nl", {"localization": "NL", "cart_currency": "EUR"})):
+            try:
+                h = {"User-Agent": USER_AGENT}
+                cart = requests.get(f"{o}/cart.js", headers=h, cookies=ck, timeout=30).json()
+                d = requests.get(f"{o}/search/suggest.json?q=booster&resources[type]=product&resources[limit]=3", headers=h, cookies=ck, timeout=30).json()
+                p = requests.get(f"{o}/products.json?limit=3", headers=h, cookies=ck, timeout=30).json()
+                row[label] = {"currency": cart.get("currency"), "search": [(x["title"][:50], x["price"]) for x in d["resources"]["results"]["products"]],
+                              "collection": [(x["title"][:50], x["variants"][0]["price"]) for x in p.get("products", [])]}
+            except Exception as e:  # noqa: BLE001
+                row[label] = {"error": str(e)[:100]}
+        out[r["id"]] = row
+    return out
+
+
 def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
     s = requests.Session(); s.headers.update({"User-Agent": USER_AGENT})
     out = {"category": category}
@@ -92,7 +117,7 @@ def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
     # Cardmarket: which game id has this name in its sealed catalogue?
     if cm_name:
         found = {}
-        for gid in range(1, 41):
+        for gid in range(1, 81):
             try:
                 r = s.get(f"https://downloads.s3.cardmarket.com/productCatalog/productList/products_nonsingles_{gid}.json", timeout=60)
                 if r.status_code != 200:
@@ -104,12 +129,20 @@ def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
             except Exception as e:  # noqa: BLE001
                 found[gid] = {"error": str(e)[:80]}
         out["cardmarket_candidates"] = found
+    if cm_name and out.get("cardmarket_candidates"):
+        out["cardmarket_ours"] = {}
+        from .markets import OURS
+        for gid in out["cardmarket_candidates"]:
+            r = s.get(f"https://downloads.s3.cardmarket.com/productCatalog/productList/products_nonsingles_{gid}.json", timeout=60)
+            out["cardmarket_ours"][gid] = [p["name"] for p in r.json().get("products", []) if OURS.search(p.get("name") or "")][:15]
+    out["currency"] = currencies()
     # news pages: raw head so the item regex can be written from it
     out["news"] = {}
     for u in news_urls:
         try:
             r = s.get(u, timeout=60)
-            out["news"][u] = {"status": r.status_code, "head": r.text[:6000]}
+            from .news import _visible_lines
+            out["news"][u] = {"status": r.status_code, "head": r.text[:6000], "lines": _visible_lines(r.text)[:1500]}
         except Exception as e:  # noqa: BLE001
             out["news"][u] = {"error": str(e)[:120]}
     store.write_json(store.DATA / "probe" / f"{slug}.json", out, compact=False)
