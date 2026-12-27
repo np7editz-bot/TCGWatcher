@@ -3,60 +3,32 @@
  "messages": [],
  "transitions": [
   {
-   "first_seen": "2026-11-27T22:42:44Z",
-   "kind": "sold_out->preorder",
+   "first_seen": "2026-12-26T23:40:09Z",
+   "kind": "preorder->sold_out",
    "old_price": 9.99,
    "price": 9.99,
-   "price_obs": 67,
+   "price_obs": 4,
    "product_kind": "pack",
    "retailer": "fantasiacards",
-   "seen": "2026-12-27T05:43:19Z",
-   "status": "preorder",
-   "title": "Dragon Ball Super Card Game - Masters - B32 - Chromatic Ascension - Display - [ENG] (Pre-order - Release: 27.11.26)",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-eng"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "sold_out->in_stock",
-   "old_price": 39.99,
-   "price": 39.99,
-   "price_obs": 256,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-27T05:43:19Z",
-   "status": "in_stock",
-   "title": "Dragon Ball Super Card Game - Fusion World - Energy Marker Pack 01 [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-energy-marker-pack-01-eng"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "sold_out->in_stock",
-   "old_price": 5.99,
-   "price": 5.99,
-   "price_obs": 256,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-27T05:43:19Z",
-   "status": "in_stock",
-   "title": "Dragon Ball Super Card Game - Masters - B28 - Prismatic Clash - Booster [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b28-prismatic-clash-booster-eng"
-  },
-  {
-   "first_seen": "2026-10-19T07:45:08Z",
-   "kind": "preorder->sold_out",
-   "old_price": 185.0,
-   "price": 185.0,
-   "price_obs": 256,
-   "product_kind": "box",
-   "retailer": "breakthecase",
-   "seen": "2026-12-27T05:43:19Z",
+   "seen": "2026-12-27T13:14:46Z",
    "status": "sold_out",
-   "title": "Dragon Ball Fusion World - FB08 - SAIYAN’S PRIDE Display – Englisch",
+   "title": "Dragon Ball Super Card Game - Fusion World - FB12 - Display - [ENG] (Pre-order - Release: 11.12.2026)",
    "trusted": true,
-   "url": "https://www.breakthecase.de/products/dragon-ball-fusion-world-fb08-saiyan-s-pride-display-englisch"
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-fb12-reach-the-god-booster-eng"
+  },
+  {
+   "first_seen": "2026-10-25T07:35:10Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 6.49,
+   "price": 6.49,
+   "price_obs": 254,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-27T13:14:46Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Fusion World - FB08 - Saiyan's Pride - Booster [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-fb08-saiyans-pride-booster-eng"
   }
  ]
 }
