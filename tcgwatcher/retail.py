@@ -495,10 +495,11 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
         if naruto:
             if LANG_JP.search(t.get("title") or ""):
                 continue                               # Japanese edition: other market
-            verdict, worth = naruto_band(t.get("title"), k, t["price"], naruto_bands)
-            if worth:
-                naruto_items.append({"title": t["title"], "price": t["price"], "shop": t["retailer"], "url": t["url"], "verdict": verdict, "trust": trust(t["retailer"]),
-                                     "label": "🍥 NARUTO · " + ("📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]])})
+            if (shops.get(t["retailer"]) or {}).get("trust") not in ("A", "B"):
+                continue                               # Naruto: only shops we checked (owner 2026-12-27)
+            verdict, _ = naruto_band(t.get("title"), k, t["price"], naruto_bands)
+            naruto_items.append({"title": t["title"], "price": t["price"], "shop": t["retailer"], "url": t["url"], "verdict": verdict, "trust": trust(t["retailer"]),
+                                     "label": "🍥 NARUTO · " + ("📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]])})   # always: stock at a checked shop is worth knowing, the verdict judges the price
             continue
         st = sets.get(code)
         gid, gd = game_of.get(code, (None, {}))
@@ -534,7 +535,7 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
             verdict += f"\n{'✅ Onder' if per_box <= normal else '🟠 Boven'} de normale boxprijs van dit spel (€{normal:.0f}, laatste sets)"
         out.append({"text": f"{label} · <b>{code or 'sealed'}</b>\n{t['title'][:90]}\n<b>{price}</b> bij {t['retailer']}{old}\n{verdict}\n{trust(t['retailer'])}",
                     "buttons": [[(f"🛒 {t['retailer']}", t["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]})
-    naruto_items.sort(key=lambda i: (not i["verdict"].startswith("✅"), i["price"]))
+    naruto_items.sort(key=lambda i: ({"✅": 0, "🟠": 1, "⛔": 3}.get(i["verdict"][0], 2), i["price"]))
     if len(naruto_items) > 3:
         return [_naruto_digest(naruto_items)] + out
     single = [{"text": f"{i['label']}\n{html.escape(i['title'][:90])}\n<b>€{i['price']:.2f}</b> bij {i['shop']}\n{i['verdict']}\n{i['trust']}\n<i>Allocatie is nooit gegarandeerd: check annuleren en betaalmoment.</i>",

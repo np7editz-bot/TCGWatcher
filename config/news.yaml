@@ -106,11 +106,11 @@ sources:
     keywords: '(BANDAI CARD GAMES Fest|BCG Fest|Event Period|NARUTO|DRAGON BALL)'
   - id: watch_naruto_shops
     game: naruto
-    name: "Naruto pre-orders in NL/BE/DE-winkels (vergelijker; winkels hier zijn niet door ons gecontroleerd)"
+    name: "Naruto pre-order open bij een gecontroleerde winkel (via vergelijker)"
     url: https://hokagetcg.com/shop
     base: https://hokagetcg.com
     parser: watch
-    keywords: '\((Netherlands|Belgium|Germany)[^)]*\).*NT-01.*€.*pre-order'
+    keywords: '(Dracoon|OnyTCG|FantasiaCards|Team-Samuringer|CollGamers|Break ?The ?Case).*€.*pre-order'
   - id: watch_naruto_retailers
     game: naruto
     name: "Bandai: zelf Naruto verkopen / Bandai TCG+ store worden (nu: 'available soon')"

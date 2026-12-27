@@ -272,16 +272,23 @@ games:
     tcgcsv_category: 93
     enabled: true
     score: false                     # watch-only until the first set exists (worldwide launch June 2027)
-    eu_sources: false
+    eu_sources: true                 # CardTrader/Cardmarket/eBay join as soon as they list the game (markets.py finds it)
+    cardtrader_game: "naruto"
+    cardtrader_expansions: '^(nt|dp|st)-?\d{2}$'
+    cardmarket_slug: Naruto          # not verified: Cardmarket has no Naruto pages yet (2026-12-27)
+    ebay_sets: 4
+    auto_chase_usd: 25               # until rarities are known: follow every card above $25 (prices + slabs)
     alerts: true
     group_kinds:
-      booster: '^[A-Z]{2}\d{2}$'
+      booster: '^(?!ST|DP)[A-Z]{2}\d{2}$'
       starter: '^ST\d{2}$'
       promo:   '^PR|_PR$|Promo'      # anchored: an abbreviation like 'SPR01' must not read as promo
     box: { packs: 24, cards_per_pack: 12, case_boxes: 12 }
     sealed:
       box:  { endswith: "Booster Box", not_contains: ["Case"] }
-      case: { endswith: "Booster Box Case" }
+      case: { endswith: "Booster Case" }      # 'Enter: Naruto Uzumaki Booster Case'
       pack: { endswith: "Booster Pack", not_contains: ["Sleeved"] }
     classes: []
-    variants: []
+    variants:                        # Bandai's usual printings; checked against the real list when it is published
+      - { suffix: "(Super Alternate Art)", code: SAA }
+      - { suffix: "(Alternate Art)", code: AA }

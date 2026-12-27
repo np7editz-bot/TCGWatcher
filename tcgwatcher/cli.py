@@ -136,6 +136,11 @@ def main(argv=None):
         if not a.no_send:
             for m in msgs[:20]:
                 telegram.send(m["text"], buttons=m.get("buttons"))
+        from .markets import run as markets_run
+        try:
+            markets_run(send=not a.no_send)
+        except Exception as e:  # noqa: BLE001
+            log.error("naruto markets failed: %s", e)
     return 0
 
 

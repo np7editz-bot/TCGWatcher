@@ -146,7 +146,7 @@ def test_naruto_merch_and_silent_games_are_not_messages():
     latest = {"games": {"dbs": {"alerts": False, "sets": [{"code": "BT31", "ev_eu_excl_saa": 218.0, "flags": []}]},
                         "dbfw": {"alerts": True, "sets": [{"code": "FB11", "ev_eu_excl_saa": 156.0, "flags": []}]}}}
     ts = [{"kind": "new_listing", "retailer": "oppacards", "title": "Funko Pop Naruto – 71", "price": 11.95, "status": "in_stock", "url": "https://x/funko-pop-naruto-71/", "trusted": True, "product_kind": "other"},
-          {"kind": "new_listing", "retailer": "oppacards", "title": "Naruto Card Game Booster Box NR01", "price": 99.0, "status": "preorder", "url": "https://x/naruto-card-game-booster-box/", "trusted": True, "product_kind": "box"},
+          {"kind": "new_listing", "retailer": "collgamers", "title": "Naruto Card Game Booster Box NR01", "price": 99.0, "status": "preorder", "url": "https://x/naruto-card-game-booster-box/", "trusted": True, "product_kind": "box"},
           {"kind": "price_drop", "retailer": "oppacards", "title": "Dragon Ball Super – Impact Beyond Dimensions Booster Box BT31", "price": 139.95, "old_price": 250.0, "status": "in_stock", "url": "https://x/bt31/", "trusted": True, "product_kind": "box"},
           {"kind": "price_drop", "retailer": "oppacards", "title": "Dragon Ball Super Fusion World – Brightness of Hope Booster Box FB11", "price": 179.95, "old_price": 250.0, "status": "in_stock", "url": "https://x/fb11/", "trusted": True, "product_kind": "box"}]
     msgs = retail.format_alerts(ts, first_run=False, latest=latest, buy={"threshold": 0.8, "near": 0.7})
@@ -189,7 +189,7 @@ def test_collector_and_mystery_boxes_are_not_booster_boxes():
 
 def test_only_bandai_naruto_card_game_messages():
     from tcgwatcher.retail import format_alerts
-    mk = lambda title, price: {"trusted": True, "retailer": "oppacards", "title": title, "url": "https://oppacards.com/p/" + title.replace(" ", "-"),
+    mk = lambda title, price: {"trusted": True, "retailer": "collgamers", "title": title, "url": "https://oppacards.com/p/" + title.replace(" ", "-"),
                                "price": price, "status": "in_stock", "kind": "new_listing", "product_kind": "box"}
     ts = [mk("Naruto Mythos TCG Shinobi Shiren Booster Box – 1st Edition", 49.95), mk("Naruto Mythos First Set 2nd Edition Special Pack – Itachi", 9.95),
           mk("Kayou Naruto Heaven Scroll Booster Box", 39.0), mk("NARUTO CARD GAME Booster Pack 01 Display (Bandai)", 99.0)]
@@ -225,9 +225,9 @@ def test_naruto_guide_prices_filter_and_label():
     f = lambda *t: retail.format_alerts(list(t), False, naruto_bands=BANDS)
     assert "Goede prijs" in f(_nar("Naruto Card Game NT-01 Booster Box", 119.0, "box"))[0]["text"]
     assert "niet goedkoop" in f(_nar("Naruto Card Game NT-01 Booster Display 24 packs (ENG)", 145.95, "box"))[0]["text"]
-    assert f(_nar("Naruto Card Game NT-01 Booster Box", 300.0, "box")) == []
+    assert "Te duur" in f(_nar("Naruto Card Game NT-01 Booster Box", 300.0, "box"))[0]["text"]      # stock at a checked shop: always a message
     assert "€117 per box" in f(_nar("Naruto Card Game NT-01 Case 12 Booster Boxes", 1399.9, "case"))[0]["text"]
-    assert f(_nar("Naruto Card Game Double Pack Set DP-01", 34.9, "pack")) == []
+    assert "Te duur" in f(_nar("Naruto Card Game Double Pack Set DP-01", 34.9, "pack"))[0]["text"]
     assert len(f(_nar("Naruto Card Game Limited Starter Set Naruto & Sasuke", 60.0, "deck"))) == 1
     assert f(_nar("Naruto Card Game NT-01 Booster Box Japanese", 100.0, "box")) == []
 
@@ -256,7 +256,8 @@ def test_shop_trust_line_and_unverified_shops_stay_silent():
     ids = {r["id"]: r for r in retail.load_retailers()["retailers"]}
     assert ids["collgamers"]["trust"] == "A" and ids["tcghaven"]["trust"] == "C"
     f = lambda shop: retail.format_alerts([_nar("Naruto Card Game NT-01 Booster Box", 119.0, "box", shop)], False, naruto_bands=BANDS)[0]["text"]
-    assert "🟢 betrouwbare winkel" in f("collgamers") and "🟡 kleine winkel" in f("teamsamuringer") and "⚪" in f("supercollectors")
+    assert "🟢 betrouwbare winkel" in f("collgamers") and "🟡 kleine winkel" in f("teamsamuringer")
+    assert retail.format_alerts([_nar("Naruto Card Game NT-01 Booster Box", 119.0, "box", "supercollectors")], False, naruto_bands=BANDS) == []   # not reviewed
 
     class H:
         def get(self, url, json_=False):
@@ -281,3 +282,13 @@ def test_nt01_without_the_word_box_is_judged_as_a_box():
     from tcgwatcher import retail
     t = "Naruto Card Game ENTER：Naruto Uzumaki [NT-01] [ENG] [25.06.2027]"      # Team-Samuringer, 2026-12-27
     assert "niet goedkoop" in retail.naruto_band(t, None, 149.99, BANDS)[0] and retail.naruto_band(t, None, 300.0, BANDS)[1] is False
+
+
+def test_naruto_starter_never_counts_as_a_dragon_ball_box(monkeypatch):
+    from tcgwatcher import build
+    st = {"products": {"https://x/st01": {"retailer": "collgamers", "title": "Naruto Card Game Beginners Deck Display ST-01 (6 decks)", "price": 120.0,
+                                          "status": "preorder", "seen": "x", "trusted": True},
+                       "https://x/fw": {"retailer": "collgamers", "title": "Dragon Ball Fusion World ST01 Story Booster Box", "price": 210.0,
+                                        "status": "in_stock", "seen": "x", "trusted": True}}}
+    monkeypatch.setattr(build.store, "read_json", lambda *a, **k: st)
+    assert [r["price"] for r in build.retail_by_set("dbfw", {"eu_sources": True})["ST01"]] == [210.0]

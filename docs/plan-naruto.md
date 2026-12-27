@@ -33,3 +33,9 @@ Stand: 27 december 2026. Geldt voor Bandai's NARUTO CARD GAME (release 25 juni 2
 | Pre-order | indicatie op vorige sets | richtprijs goed/max | nu ook: vergelijking met de normale boxprijs |
 | Winkels | geen beoordeling | trust A/B/C | geldt nu voor alle spellen |
 | Vindbaarheid | collectiepagina's | productzoekfunctie | uitbreiden als de eerste weken goed gaan |
+
+## 6. Berichten (besluit 27 december)
+- **Winkels:** elke voorraad of pre-order bij een gecontroleerde winkel (A of B) geeft een bericht, met oordeel over de prijs. Andere winkels: stil.
+- **CardTrader:** elke 2 uur gecontroleerd. **Cardmarket:** elke dag. Beide voeren Naruto nog niet; de tool vindt het spel zelf en meldt
+  daarna alleen aanbod tot het maximum, en opnieuw als het minstens 5% goedkoper is.
+- **Kaarten en slabs:** zodra de kaartenlijst er is, volgt de tool alle kaarten vanaf $25, ook als slab. Rarities en pull rates worden dan ingesteld.

@@ -25,7 +25,7 @@ PROMO = re.compile(r"\b(winner|finalist|champion(ship)?|tournament|promo|event p
 SAA_T = re.compile(r"(\bSAA\b|super\s*alt|god\s*rare|★★|\bV\.?3\b|super\s*parallel|special\s*alt)", re.I)
 AA_T = re.compile(r"(alt(ernate)?[\s-]*art|\bparallel\b|\bAA\b|\bV\.?2\b|★)", re.I)
 CLIP = 4.0
-CHASE = ("SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
+CHASE = ("CHASE", "SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
          "AA", "ON", "SIG", "ULT")                                   # Riftbound showcase layer (SPC left out: SP numbers are ambiguous on eBay)
 EU = {"AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
       "PL", "PT", "RO", "SK", "SI", "ES", "SE", "CH", "NO"}      # same set as cardtrader.EU: EU27 + CH/NO, GB excluded (import VAT)
