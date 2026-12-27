@@ -1,5 +1,5 @@
 {
- "day": "2026-12-25",
+ "day": "2026-12-26",
  "findings": [
   {
    "area": "signalen",
@@ -9,7 +9,7 @@
   {
    "area": "signalen",
    "level": "little",
-   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +3.3%, EV -3%) — te weinig data (n=1)"
+   "text": "Masters: 1/1 KOOP-signalen staan na 14 d op of boven de signaalprijs (gem. +3.3%, EV -4%) — te weinig data (n=1)"
   },
   {
    "area": "signalen",
@@ -24,7 +24,7 @@
   {
    "area": "slabs",
    "level": "ok",
-   "text": "30/63 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "28/63 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
    "area": "data",
@@ -34,11 +34,11 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: briefing 1, buy 8, drop 1, near 6, new_group 11, new_sealed 6, slab 9"
+   "text": "berichten 30 d: briefing 1, buy 7, drop 1, near 6, new_group 11, new_sealed 6, slab 10"
   }
  ],
  "samples": {
   "sets": 34,
-  "signals": 96
+  "signals": 97
  }
 }

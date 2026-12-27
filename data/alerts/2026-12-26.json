@@ -1,0 +1,33 @@
+{
+ "alerts": [
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/638984_in_1000x1000.jpg",
+     "<b>#1 · Vegeta SB01-025 SR AA</b> · Fusion World SB01\nraw €100 → netto €163"
+    ]
+   ],
+   "at": "2026-12-27T01:10:07Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €100 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Manga-Booster-01-Fusion-World/Vegeta-SB01-025-Fusion-World-V2-Alternate-Art?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2026-12-26",
+   "kind": "slab",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/638984_in_1000x1000.jpg",
+   "text": "🏆 <b>1 nieuwe slab-kansen · Fusion World</b>\n\n<b>#1 · Vegeta SB01-025 SR AA</b> · Fusion World SB01 · 🔻 was €126 bij melding\nraw <b>€100</b> (Cardmarket) → PSA 10 €513 (10 listings) · netto <b>€163</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (73) staan op de radar met 📨.</i>"
+  }
+ ],
+ "day": "2026-12-26"
+}
