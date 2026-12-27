@@ -51,3 +51,11 @@ new_group: true            # new set/product line appears in TCGCSV (presale = e
 new_sealed_product: true   # new booster box / case / pack product appears in an existing group
 quality_issues: fail_only   # true = also warn-changes; fail_only = only when the page was not updated
 exclude_flags: [manga, story, low_coverage, no_cards, thin, young]   # sets with these flags never trigger ratio alerts
+
+# Richtprijzen NARUTO CARD GAME-pre-orders (EUR incl. btw, EN-editie). Bandai heeft nog geen adviesprijs; gebaseerd op EU-shops
+# (2026-12-27: eerste golf €110–120, nog open €120–160) en onze Fusion World-boxen (€126–150). Herzien zodra de MSRP bekend is.
+# good = goede prijs, max = daarboven geen bericht. box geldt ook per box in een case van 12.
+naruto_preorder:
+  box: { good: 125, max: 150 }
+  deck: { good: 22, max: 26 }
+  double_pack: { good: 15, max: 19 }

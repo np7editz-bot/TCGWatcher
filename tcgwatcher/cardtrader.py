@@ -78,7 +78,8 @@ def watched_expansions(ct):
                 continue
             if rx:
                 if rx.search(e.get("code") or ""):
-                    out.setdefault((e.get("code") or "").upper(), e)
+                    code = (e.get("code") or "").upper()
+                    out.setdefault(f"NARUTO-{code}" if gid_our == "naruto" else code, e)     # ST01 also exists in Dragon Ball
             else:
                 m = SETCODE.search(e.get("name") or "") or SETCODE.search(e.get("code") or "")
                 if m and m.group(1).upper() in ("FB", "SB", "ST", "FS", "BT", "BE", "SD", "EB"):

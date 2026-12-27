@@ -25,6 +25,31 @@ log = logging.getLogger("tcgwatcher.retail")
 # other licensed Naruto card lines are different games and never produce a message (owner, 2026-11-18 and 2026-11-23).
 NOT_BANDAI_NARUTO = re.compile(r"(mythos|cicaboom|kayou|heaven\s*scroll|konoha\s*shid[oō]|shinobi\s*shiren|ninja\s*card|boruto)", re.I)
 MATCH = re.compile(r"(fb\s?-?\d{2}|fs\s?-?\d{2}|sb\s?-?\d{2}|st\s?-?\d{2}|fusion[\s-]?world|dragon[\s-]?ball|naruto|riftbound|league of legends)", re.I)
+# Launch products: nothing is out before June 2027, so an orderable one is a pre-order whatever the title says.
+NARUTO_UNRELEASED = re.compile(r"(NT-?\s?01|ST-?\s?0[123]|DP-?\s?01)", re.I)
+
+
+def naruto_band(title, kind, price, bands, case_n=12):
+    """(verdict, worth a message) for a Bandai Naruto pre-order. Guide prices from config (alerts.yaml `naruto_preorder`);
+    products without a guide price (Limited Starter Set, playmat …) always count."""
+    t = title or ""
+    if re.search(r"NT-?\s?\d{2}", t, re.I) and not re.search(r"(double\s*pack|\bdeck\b)", t, re.I) and price >= 60:
+        kind = "case" if price >= 600 or re.search(r"\bcase\b", t, re.I) else "box"      # '[NT-01] [ENG]' without the word box
+    key = ("double_pack" if re.search(r"(double\s*pack|DP-?\s?01)", t, re.I)
+           else None if re.search(r"(limited|starter\s*set)", t, re.I)
+           else "box" if kind in ("box", "case") else "deck" if kind == "deck" else None)
+    b = (bands or {}).get(key)
+    if not b:
+        return "Nog geen richtprijs voor dit product", True
+    per = price / case_n if kind == "case" else price
+    each = f" (€{per:.0f} per box)" if kind == "case" else ""
+    if per <= b["good"]:
+        return f"✅ Goede prijs{each}: richtprijs ≤ €{b['good']}", True
+    if per <= b["max"]:
+        return f"🟠 Kan, maar niet goedkoop{each}: goed is ≤ €{b['good']}, maximum €{b['max']}", True
+    return f"⛔ Te duur{each}: maximum €{b['max']}", False
+
+
 # Riftbound sets carry no code in shop titles: name → our set code (TCGplayer abbreviations)
 RIFT_SETS = {"origins": "OGN", "spiritforged": "SFD", "unleashed": "UNL", "vendetta": "VEN", "radiance": "RAD", "legacy": "LGC"}
 
@@ -157,12 +182,34 @@ def status_from_text(text):
 
 
 # --- platform extractors -------------------------------------------------------------------------
+def shopify_naruto(http, retailer):
+    """Shopify's public product search for 'naruto card game': finds launch products wherever the shop files them.
+    The Dragon Ball collections polled above never contain them (missed the December 2026 pre-orders)."""
+    origin = "{0.scheme}://{0.netloc}".format(urlparse(retailer["category"]))
+    data, err = http.get(f"{origin}/search/suggest.json?q=naruto%20card%20game&resources[type]=product&resources[limit]=10", json_=True)
+    if not isinstance(data, dict):
+        return [], err or "no search"
+    rows = []
+    for p in (((data.get("resources") or {}).get("results") or {}).get("products") or []):
+        title, handle = p.get("title", ""), p.get("handle")
+        if not handle or not re.search(r"naruto", title, re.I):
+            continue
+        status = "sold_out"
+        if p.get("available"):
+            status = "preorder" if PRE.search(title + " " + " ".join(p.get("tags") or [])) or NARUTO_UNRELEASED.search(title) else "in_stock"
+        rows.append(_row(retailer, f"{origin}/products/{handle}", title, _num(p["price"]) if p.get("price") else None, status, "shopify"))
+    return rows, None
+
+
 def shopify_collection(http, retailer):
-    rows, err = [], None
+    rows, err = shopify_naruto(http, retailer)
+    if retailer.get("naruto_only"):
+        return (rows, None) if rows or not err else (None, err)
+    err, known = None, {r["url"] for r in rows}
     for cat in [retailer["category"]] + list(retailer.get("categories") or []):
         got, e = _shopify_one(http, dict(retailer, category=cat))
         if got:
-            rows += got
+            rows += [x for x in got if x["url"] not in known]
         err = err or e
     return (rows, None) if rows else (None, err)
 
@@ -320,7 +367,7 @@ def run(day=None, http=None, retailer_ids=None):
             continue
         for x in got:
             x["fetched_at"] = now
-            x["trusted"] = bool(r.get("enabled", True)) and not x.get("source", "").startswith("generic")
+            x["trusted"] = bool(r.get("enabled", True)) and r.get("trust") != "C" and not x.get("source", "").startswith("generic")
         rows.extend(got)
         log.info("%s: %d products (%s)", r["id"], len(got), got[0]["source"] if got else "-")
     doc = {"day": day, "fetched_at": now, "errors": errors, "results": rows}
@@ -337,7 +384,8 @@ def update_state(rows, now, succeeded=()):
     state = store.read_json(store.state_path("retail"), {"products": {}})
     prods = state["products"]
     seen_urls = {r["url"] for r in rows}
-    for url in [u for u, p in prods.items() if p["retailer"] in succeeded and u not in seen_urls]:
+    for url in [u for u, p in prods.items() if p["retailer"] in succeeded and u not in seen_urls
+                and not re.search(r"naruto", p.get("title") or "", re.I)]:   # found by search: one failed search must not re-alert it
         prods.pop(url)          # listing disappeared from a shop that answered → drop (no alert; sold_out is the signal)
     transitions = []
     for r in rows:
@@ -375,7 +423,28 @@ KIND_TEXT = {
 }
 
 
-def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
+TRUST = {"A": "🟢 betrouwbare winkel", "B": "🟡 kleine winkel: max 1 box, betaal met kopersbescherming"}
+
+
+def _normal_box(latest, gid, n=4):
+    """Median best buy price of the game's last n settled booster sets: what a box normally costs once it is out."""
+    sets = [s for s in ((latest or {}).get("games", {}).get(gid) or {}).get("sets", [])
+            if (s.get("best_buy") or {}).get("price") and not set(s.get("flags") or []) & {"young", "presale", "no_cards", "manga", "story", "thin"}]
+    prices = sorted(s["best_buy"]["price"] for s in sorted(sets, key=lambda s: s.get("published") or "")[-n:])
+    if len(prices) < 3:
+        return None
+    m = len(prices) // 2
+    return prices[m] if len(prices) % 2 else (prices[m - 1] + prices[m]) / 2
+
+
+def _naruto_digest(items):
+    """Many Naruto hits in one run (a new shop, an opening wave) → one message, cheapest first."""
+    lines = [f"• {html.escape(i['title'][:70])}\n  <b>€{i['price']:.2f}</b> · {i['trust'][0]} {i['shop']} · {i['verdict']}" for i in items[:12]]
+    return {"text": f"🍥 <b>NARUTO · {len(items)} pre-orders open</b>\n" + "\n".join(lines),
+            "buttons": [[(f"🛒 {i['shop']} €{i['price']:.0f}", i["url"])] for i in items[:6]]}
+
+
+def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, naruto_bands=None):
     """Only actionable messages: a box/case that becomes buyable (in stock or pre-order) and is worth it.
 
     worth it = EV€ of hits ÷ this price ≥ buy.near, or the set is not released/scored yet (new set, Naruto).
@@ -395,8 +464,10 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
                 if not g.get("alerts", True):
                     silent.add(st["code"])                 # silent game (Masters): no retail messages either
     thr_by = buy.get("threshold_by_game") or {}
-    currency = {r["id"]: r.get("currency", "EUR") for r in load_retailers()["retailers"]}
-    out = []
+    shops = {r["id"]: r for r in load_retailers()["retailers"]}
+    currency = {i: r.get("currency", "EUR") for i, r in shops.items()}
+    trust = lambda i: TRUST.get((shops.get(i) or {}).get("trust"), "⚪ winkel nog niet beoordeeld")
+    out, naruto_items = [], []
     enabled = {r["id"] for r in load_retailers()["retailers"] if r.get("enabled", True)}
     for t in transitions:
         if not t.get("trusted") or t.get("retailer") not in enabled:
@@ -421,7 +492,16 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
             continue
         if currency.get(t.get("retailer"), "EUR") != "EUR":
             continue                                   # UK shops (GBP, import VAT): never a buy message
-        st = None if naruto else sets.get(code)
+        if naruto:
+            if LANG_JP.search(t.get("title") or ""):
+                continue                               # Japanese edition: other market
+            if (shops.get(t["retailer"]) or {}).get("trust") not in ("A", "B"):
+                continue                               # Naruto: only shops we checked (owner 2026-12-27)
+            verdict, _ = naruto_band(t.get("title"), k, t["price"], naruto_bands)
+            naruto_items.append({"title": t["title"], "price": t["price"], "shop": t["retailer"], "url": t["url"], "verdict": verdict, "trust": trust(t["retailer"]),
+                                     "label": "🍥 NARUTO · " + ("📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]])})   # always: stock at a checked shop is worth knowing, the verdict judges the price
+            continue
+        st = sets.get(code)
         gid, gd = game_of.get(code, (None, {}))
         thr = thr_by.get(gid, buy["threshold"])        # same per-game threshold as the KOOP signal
         case_n = (gd.get("box") or {}).get("case_boxes") or 12
@@ -439,8 +519,6 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
         if ratio is None and st and "young" in st["flags"] and st.get("ev_eu_excl_saa") and not proxy:
             proxy = {"ev": st["ev_eu_excl_saa"], "from": ["eerste verkopen (set < 4 weken)"], "low": st["ev_eu_excl_saa"], "high": st["ev_eu_excl_saa"]}
         label = {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]] if becomes_buyable else "📉 GOEDKOPER"
-        if naruto:
-            label = "🍥 NARUTO · " + label
         price = f"€{t['price']:.2f}".replace(".", ",")
         old = f" (was €{t['old_price']:.2f})".replace(".", ",") if cheaper and t.get("old_price") else ""
         per_box = t["price"] / case_n if t.get("product_kind") == "case" else t["price"]
@@ -452,6 +530,14 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None):
                        f"<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>")
         else:
             verdict = "Nog geen waardering (set niet uit) — pre-order = eerste kans"
-        out.append({"text": f"{label} · <b>{code or 'sealed'}</b>\n{t['title'][:90]}\n<b>{price}</b> bij {t['retailer']}{old}\n{verdict}",
+        normal = _normal_box(latest, gid) if ratio is None and becomes_buyable else None
+        if normal:
+            verdict += f"\n{'✅ Onder' if per_box <= normal else '🟠 Boven'} de normale boxprijs van dit spel (€{normal:.0f}, laatste sets)"
+        out.append({"text": f"{label} · <b>{code or 'sealed'}</b>\n{t['title'][:90]}\n<b>{price}</b> bij {t['retailer']}{old}\n{verdict}\n{trust(t['retailer'])}",
                     "buttons": [[(f"🛒 {t['retailer']}", t["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]})
-    return out
+    naruto_items.sort(key=lambda i: ({"✅": 0, "🟠": 1, "⛔": 3}.get(i["verdict"][0], 2), i["price"]))
+    if len(naruto_items) > 3:
+        return [_naruto_digest(naruto_items)] + out
+    single = [{"text": f"{i['label']}\n{html.escape(i['title'][:90])}\n<b>€{i['price']:.2f}</b> bij {i['shop']}\n{i['verdict']}\n{i['trust']}\n<i>Allocatie is nooit gegarandeerd: check annuleren en betaalmoment.</i>",
+               "buttons": [[(f"🛒 {i['shop']}", i["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]} for i in naruto_items]
+    return single + out

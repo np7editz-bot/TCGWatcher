@@ -49,11 +49,11 @@ def build(day, quality=None):
                     sp.pop("prices", None)
         cards = []
         for p in m["products"]:
-            if not p.hit_class:
+            if not p.hit_class and not auto_chase(g, m, p):
                 continue
             pts = series.get(p.product_id, [])
             cards.append({"key": p.key, "set": p.set_code, "number": p.number, "name": p.name, "rarity": p.rarity,
-                          "variant": p.variant, "class": p.hit_class, "price": p.price, "price_src": p.price_src,
+                          "variant": p.variant, "class": p.hit_class or "CHASE", "price": p.price, "price_src": p.price_src,
                           "presale": p.presale, "product_id": p.product_id, "image": p.image, "url": p.url,
                           "chg7": change_pct(pts, day, 7), "chg30": change_pct(pts, day, 30)})
         other_sets = [{"code": c, **{k: v for k, v in meta.items() if k != "code"},
@@ -160,6 +160,15 @@ def build(day, quality=None):
 
 
 SETCODE = re.compile(r"\b(FB|SB|ST|FS|BT|BE|SD|EB)\s?-?(\d{2})\b", re.I)
+
+
+def auto_chase(g, m, p):
+    """A new game without rarity classes yet (Naruto): every card above `auto_chase_usd` in a booster/starter set is followed
+    for prices and slabs. A name with an unknown '(…)' printing is skipped: listings could not be told apart."""
+    lim = g.get("auto_chase_usd")
+    return bool(lim and not g.get("classes") and p.number and p.price and p.price >= lim
+                and (m["sets"].get(p.set_code) or {}).get("kind") in ("booster", "starter")
+                and (p.variant or "(" not in p.name))
 
 
 def eu_ev(s, cards, rate):
@@ -414,8 +423,8 @@ def retail_by_set(game_id, game=None):
         if p.get("retailer") not in enabled:
             continue          # shop since disabled/untrusted: its old observations must not feed the page or best_buy
         code = set_code_of(p.get("title"), url)
-        if not code:
-            continue
+        if not code or (re.search(r"naruto", f"{p.get('title') or ''} {url}", re.I) and game_id != "naruto"):
+            continue          # Naruto ST-01 is not Fusion World ST01 (Story Booster): never a box price for another game
         kind = kind_with_price(p.get("title") or "", url, p.get("price"))   # recomputed: the stored kind may predate a rule fix
         if kind not in ("box", "case") or not p.get("trusted"):
             continue          # only shops whose availability comes from their own API (Shopify/Woo) reach the page and best_buy
