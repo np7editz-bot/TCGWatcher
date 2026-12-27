@@ -33,6 +33,8 @@ def naruto_band(title, kind, price, bands, case_n=12):
     """(verdict, worth a message) for a Bandai Naruto pre-order. Guide prices from config (alerts.yaml `naruto_preorder`);
     products without a guide price (Limited Starter Set, playmat …) always count."""
     t = title or ""
+    if re.search(r"NT-?\s?\d{2}", t, re.I) and not re.search(r"(double\s*pack|\bdeck\b)", t, re.I) and price >= 60:
+        kind = "case" if price >= 600 or re.search(r"\bcase\b", t, re.I) else "box"      # '[NT-01] [ENG]' without the word box
     key = ("double_pack" if re.search(r"(double\s*pack|DP-?\s?01)", t, re.I)
            else None if re.search(r"(limited|starter\s*set)", t, re.I)
            else "box" if kind in ("box", "case") else "deck" if kind == "deck" else None)
@@ -365,7 +367,7 @@ def run(day=None, http=None, retailer_ids=None):
             continue
         for x in got:
             x["fetched_at"] = now
-            x["trusted"] = bool(r.get("enabled", True)) and not x.get("source", "").startswith("generic")
+            x["trusted"] = bool(r.get("enabled", True)) and r.get("trust") != "C" and not x.get("source", "").startswith("generic")
         rows.extend(got)
         log.info("%s: %d products (%s)", r["id"], len(got), got[0]["source"] if got else "-")
     doc = {"day": day, "fetched_at": now, "errors": errors, "results": rows}
@@ -421,9 +423,23 @@ KIND_TEXT = {
 }
 
 
+TRUST = {"A": "🟢 betrouwbare winkel", "B": "🟡 kleine winkel: max 1 box, betaal met kopersbescherming"}
+
+
+def _normal_box(latest, gid, n=4):
+    """Median best buy price of the game's last n settled booster sets: what a box normally costs once it is out."""
+    sets = [s for s in ((latest or {}).get("games", {}).get(gid) or {}).get("sets", [])
+            if (s.get("best_buy") or {}).get("price") and not set(s.get("flags") or []) & {"young", "presale", "no_cards", "manga", "story", "thin"}]
+    prices = sorted(s["best_buy"]["price"] for s in sorted(sets, key=lambda s: s.get("published") or "")[-n:])
+    if len(prices) < 3:
+        return None
+    m = len(prices) // 2
+    return prices[m] if len(prices) % 2 else (prices[m - 1] + prices[m]) / 2
+
+
 def _naruto_digest(items):
     """Many Naruto hits in one run (a new shop, an opening wave) → one message, cheapest first."""
-    lines = [f"• {html.escape(i['title'][:70])}\n  <b>€{i['price']:.2f}</b> · {i['shop']} · {i['verdict']}" for i in items[:12]]
+    lines = [f"• {html.escape(i['title'][:70])}\n  <b>€{i['price']:.2f}</b> · {i['trust'][0]} {i['shop']} · {i['verdict']}" for i in items[:12]]
     return {"text": f"🍥 <b>NARUTO · {len(items)} pre-orders open</b>\n" + "\n".join(lines),
             "buttons": [[(f"🛒 {i['shop']} €{i['price']:.0f}", i["url"])] for i in items[:6]]}
 
@@ -448,7 +464,9 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
                 if not g.get("alerts", True):
                     silent.add(st["code"])                 # silent game (Masters): no retail messages either
     thr_by = buy.get("threshold_by_game") or {}
-    currency = {r["id"]: r.get("currency", "EUR") for r in load_retailers()["retailers"]}
+    shops = {r["id"]: r for r in load_retailers()["retailers"]}
+    currency = {i: r.get("currency", "EUR") for i, r in shops.items()}
+    trust = lambda i: TRUST.get((shops.get(i) or {}).get("trust"), "⚪ winkel nog niet beoordeeld")
     out, naruto_items = [], []
     enabled = {r["id"] for r in load_retailers()["retailers"] if r.get("enabled", True)}
     for t in transitions:
@@ -479,7 +497,7 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
                 continue                               # Japanese edition: other market
             verdict, worth = naruto_band(t.get("title"), k, t["price"], naruto_bands)
             if worth:
-                naruto_items.append({"title": t["title"], "price": t["price"], "shop": t["retailer"], "url": t["url"], "verdict": verdict,
+                naruto_items.append({"title": t["title"], "price": t["price"], "shop": t["retailer"], "url": t["url"], "verdict": verdict, "trust": trust(t["retailer"]),
                                      "label": "🍥 NARUTO · " + ("📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]])})
             continue
         st = sets.get(code)
@@ -511,11 +529,14 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
                        f"<i>Nieuwe sets zakken de eerste weken (FB11: EV −24% in een maand); echte ratio volgt zodra de kaarten geprijsd zijn.</i>")
         else:
             verdict = "Nog geen waardering (set niet uit) — pre-order = eerste kans"
-        out.append({"text": f"{label} · <b>{code or 'sealed'}</b>\n{t['title'][:90]}\n<b>{price}</b> bij {t['retailer']}{old}\n{verdict}",
+        normal = _normal_box(latest, gid) if ratio is None and becomes_buyable else None
+        if normal:
+            verdict += f"\n{'✅ Onder' if per_box <= normal else '🟠 Boven'} de normale boxprijs van dit spel (€{normal:.0f}, laatste sets)"
+        out.append({"text": f"{label} · <b>{code or 'sealed'}</b>\n{t['title'][:90]}\n<b>{price}</b> bij {t['retailer']}{old}\n{verdict}\n{trust(t['retailer'])}",
                     "buttons": [[(f"🛒 {t['retailer']}", t["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]})
     naruto_items.sort(key=lambda i: (not i["verdict"].startswith("✅"), i["price"]))
     if len(naruto_items) > 3:
         return [_naruto_digest(naruto_items)] + out
-    single = [{"text": f"{i['label']}\n{html.escape(i['title'][:90])}\n<b>€{i['price']:.2f}</b> bij {i['shop']}\n{i['verdict']}\n<i>Allocatie is nooit gegarandeerd: check annuleren en betaalmoment.</i>",
+    single = [{"text": f"{i['label']}\n{html.escape(i['title'][:90])}\n<b>€{i['price']:.2f}</b> bij {i['shop']}\n{i['verdict']}\n{i['trust']}\n<i>Allocatie is nooit gegarandeerd: check annuleren en betaalmoment.</i>",
                "buttons": [[(f"🛒 {i['shop']}", i["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]} for i in naruto_items]
     return single + out

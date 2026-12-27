@@ -249,3 +249,35 @@ def test_shopify_naruto_search():
                 {"title": "One Piece OP-01", "handle": "op", "available": True, "price": "99.00"}]}}}, None
     rows, err = retail.shopify_collection(H(), {"id": "tcghaven", "naruto_only": True, "category": "https://tcghaven.nl/collections/all"})
     assert err is None and (rows[0]["status"], rows[0]["price"], rows[0]["kind"]) == ("preorder", 145.95, "box") and rows[1]["status"] == "sold_out" and len(rows) == 2
+
+
+def test_shop_trust_line_and_unverified_shops_stay_silent():
+    from tcgwatcher import retail
+    ids = {r["id"]: r for r in retail.load_retailers()["retailers"]}
+    assert ids["collgamers"]["trust"] == "A" and ids["tcghaven"]["trust"] == "C"
+    f = lambda shop: retail.format_alerts([_nar("Naruto Card Game NT-01 Booster Box", 119.0, "box", shop)], False, naruto_bands=BANDS)[0]["text"]
+    assert "🟢 betrouwbare winkel" in f("collgamers") and "🟡 kleine winkel" in f("teamsamuringer") and "⚪" in f("supercollectors")
+
+    class H:
+        def get(self, url, json_=False):
+            return {"resources": {"results": {"products": [{"title": "Naruto Card Game NT-01 Booster Box", "handle": "x", "available": True, "price": "119.00"}]}}}, None
+    import unittest.mock as m
+    with m.patch.object(retail.store, "write_json"), m.patch.object(retail, "update_state", lambda rows, *a, **k: rows):
+        rows = retail.run(day="2099-01-01", http=H(), retailer_ids=["tcghaven", "teamsamuringer"])["transitions"]
+    assert {r["retailer"]: r["trusted"] for r in rows} == {"tcghaven": False, "teamsamuringer": True}
+
+
+def test_presale_box_is_compared_with_the_normal_box_price():
+    from tcgwatcher import retail
+    mk = lambda c, p, d, fl=(): {"code": c, "published": d, "flags": list(fl), "best_buy": {"price": p}, "ev_eu_excl_saa": 0.0}
+    latest = {"games": {"dbfw": {"alerts": True, "sets": [mk("FB09", 250, "2026-03-13"), mk("FB10", 170, "2026-06-19"), mk("FB11", 136, "2026-10-16"),
+                                                          mk("FB08", 170, "2025-12-12"), mk("FB13", 150, "2027-03-12", ["no_cards", "presale", "young"])]}}}
+    t = {"kind": "new_listing", "status": "preorder", "retailer": "collgamers", "title": "Dragon Ball Fusion World FB13 Booster Box", "price": 149.95,
+         "product_kind": "box", "url": "https://x/fb13", "trusted": True}
+    assert "✅ Onder de normale boxprijs van dit spel (€170" in retail.format_alerts([t], False, latest=latest)[0]["text"]
+
+
+def test_nt01_without_the_word_box_is_judged_as_a_box():
+    from tcgwatcher import retail
+    t = "Naruto Card Game ENTER：Naruto Uzumaki [NT-01] [ENG] [25.06.2027]"      # Team-Samuringer, 2026-12-27
+    assert "niet goedkoop" in retail.naruto_band(t, None, 149.99, BANDS)[0] and retail.naruto_band(t, None, 300.0, BANDS)[1] is False
