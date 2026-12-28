@@ -9,7 +9,13 @@
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|0": "2026-12-25",
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|1": "2026-12-24"
  },
- "health": {},
+ "health": {
+  "yt_naruto": {
+   "error": "no items parsed (page layout changed?)",
+   "fails": 1,
+   "since": "2026-12-28T06:28:00Z"
+  }
+ },
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
