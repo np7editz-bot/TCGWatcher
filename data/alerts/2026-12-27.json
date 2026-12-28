@@ -1,0 +1,39 @@
+{
+ "alerts": [
+  {
+   "at": "2026-12-28T01:39:22Z",
+   "buttons": [
+    [
+     [
+      "🛒 €157 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/391245"
+     ]
+    ],
+    [
+     [
+      "🛒 €115 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/374963"
+     ]
+    ],
+    [
+     [
+      "🛒 €167 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/330791"
+     ]
+    ],
+    [
+     [
+      "📊 Open radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "briefing:2026-12-27",
+   "kind": "briefing",
+   "photo": null,
+   "text": "📋 <b>Weekoverzicht · zondag 27 december</b>\n\n<b>Koop-signalen</b>\n🎯 Masters BT31 · ratio 1.29 · €157 CardTrader Zero\n🎯 Riftbound VEN · ratio 0.97 · €115 CardTrader Zero\n🎯 Riftbound OGN · ratio 0.91 · €167 CardTrader Zero\n🎯 Masters BT32 · ratio 0.91 · €157 CardTrader Zero\n\n<b>Bijna (binnen 0,12 van de drempel)</b>\n👀 Masters BT30 · 0.80 · nu €197 → koop vanaf €185\n👀 Masters BT29 · 0.78 · nu €152 → koop vanaf €139\n👀 Fusion World FB11 · 0.76 · nu €136 → koop vanaf €129\n👀 Masters BT28 · 0.74 · nu €127 → koop vanaf €110\n👀 Fusion World FB10 · 0.71 · nu €170 → koop vanaf €152\n\n<b>Prijzen deze week (≥ 5%)</b>\n📉 Riftbound OGN €187 → €167 (-11%)\n📉 Fusion World FB07 €400 → €363 (-9%)\n📉 Fusion World FB10 €185 → €170 (-8%)\n📈 Fusion World FB04 €80 → €87 (+8%)\n📈 Riftbound SFD €125 → €136 (+9%)\n📈 Riftbound UNL €124 → €137 (+11%)\n\n<b>Slabs</b>\n35 rendabele kandidaten · 1 nog niet gemeld · beste nieuwe: Chi-chi netto €82\n\n<b>Agenda (3 weken)</b>\n📅 woensdag 6 januari 18:00 · Riftbound Legacy-loting: inschrijving open (t/m 8 jan)\n📅 vrijdag 8 januari · NARUTO CARD GAME — inschrijving Premier Demo Event opent in Bandai TCG+ (1x per persoon; winkel in NL/BE/DE kiezen)\n📅 maandag 11 januari 18:00 · Riftbound Legacy-loting: trekking — check je mail (24 u om te betalen)\n📅 vrijdag 15 januari · Fusion World Story Booster 02 (ST02) — EN release; ratio pas na ~4 weken betrouwbaar (story-set, 20 packs)\n📅 vrijdag 15 januari · BANDAI CARD GAMES Fest London (15–17 jan) — Naruto-playmat te koop (NT-01-verkoop niet officieel bevestigd); toernooiticket vooraf nodig\n\n<b>Officieel nieuws deze week (9)</b>\n• Ultimate Battle 2027 Vol.1\n• DBSCG FW FS13/FS14 Release Event​\n• [DIGITAL ver.] \"Visual Alt-Art Selection Pack Vol.1\" Arrives!\n• [DIGITAL ver.] \"Rank Up Sets\" Arrives!\n• [DIGITAL ver.] \"REACH THE GOD Supply & Alt-Art Card Collection Set\" Arrives!\n• [DIGITAL ver.] Event Match 'Leader Limited Battle -REACH THE GOD [FB12]-' Now Li"
+  }
+ ],
+ "day": "2026-12-27"
+}
