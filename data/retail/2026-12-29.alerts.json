@@ -5,30 +5,16 @@
   {
    "first_seen": "2026-10-19T08:00:42Z",
    "kind": "in_stock->sold_out",
-   "old_price": 9.99,
-   "price": 9.99,
-   "price_obs": 265,
-   "product_kind": "pack",
+   "old_price": 169.99,
+   "price": 169.99,
+   "price_obs": 266,
+   "product_kind": "box",
    "retailer": "fantasiacards",
-   "seen": "2026-12-29T02:57:49Z",
+   "seen": "2026-12-29T04:01:59Z",
    "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - B31 - Impact Beyond Dimensions - Booster - [ENG]",
+   "title": "Dragon Ball Super Card Game - Masters - B29 - Fearsome Rivals - Display [ENG]",
    "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b31-impact-beyond-dimensions-booster-eng"
-  },
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 34.99,
-   "price": 34.99,
-   "price_obs": 265,
-   "product_kind": "other",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-29T02:57:49Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - Mega Booster Bundle [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-mega-booster-bundle-eng"
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-b29-fearsome-rivals-display-eng-1"
   }
  ]
 }
