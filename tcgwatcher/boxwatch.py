@@ -6,7 +6,7 @@ Benchmark per edition = TCGplayer market price × ECB rate (config/alerts.yaml `
   ✅ good   ≤ good_pct × market
   🟠 fair   ≤ what importing one yourself costs: market × (1 + VAT) + shipping
   ⛔        above that
-Sources: eBay (deliverable to NL, price incl. shipping, and VAT for sellers outside the EU), CardTrader (EU sellers) and —
+Sources: eBay US and NL (EBAY_DE shows none of it; deliverable to NL, price incl. shipping, and VAT for sellers outside the EU), CardTrader (EU sellers) and —
 through retail.py, on every shop run — the shops. First run reports the best offer per edition; after that only when it is
 ≥ 5% cheaper or its verdict improves. State: data/state/boxwatch.json, written for delivered messages only."""
 import datetime as dt
@@ -57,8 +57,8 @@ def verdict(price, ed, marks):
     if price <= b["good"]:
         return f"✅ Goede prijs (markt VS €{b['market']}, goed t/m €{b['good']})"
     if price <= b["fair"]:
-        return f"🟠 Redelijk: goedkoper dan zelf importeren (±€{b['fair']}), goed is t/m €{b['good']}"
-    return f"⛔ Te duur: zelf importeren kost ±€{b['fair']}"
+        return f"🟠 Redelijk: marktprijs plus import is ±€{b['fair']}, goed is t/m €{b['good']}"
+    return f"⛔ Duur: Amerikaanse marktprijs €{b['market']}, met import ±€{b['fair']}"
 
 
 ED_LABEL = {"first": "1e editie", "second": "2e editie", None: "editie niet vermeld, vraag het na"}
@@ -73,8 +73,8 @@ def ebay_boxes(client, cfg, rate, marks):
     from .ebay import EU, _price_eur
     floor = 0.5 * min((b["market"] for b in marks.values()), default=0)
     out, seen = [], set()
-    for q in cfg["queries"]:
-        for it in client.search(q, "EBAY_DE", extra_filter="deliveryCountry:NL"):
+    for mp, q in [(m, q) for m in cfg["marketplaces"] for q in cfg["queries"]]:
+        for it in client.search(q, mp, limit=100, extra_filter="deliveryCountry:NL"):
             t, loc = it.get("title") or "", ((it.get("itemLocation") or {}).get("country") or "").upper()
             s = it.get("seller") or {}
             if (it.get("itemId") in seen or not is_solo(t) or not re.search(r"(box|display)", t, re.I) or NOT_BOX.search(t) or JP.search(t) or loc in ("JP", "KR", "CN", "HK")
@@ -112,29 +112,62 @@ def cardtrader_boxes(ct, cfg, eu_cfg):
     return out
 
 
-def slab_offers(ebay_doc, cfg, game):
-    """Cheapest graded copy per card and grade from the nightly eBay data, landed in NL, against the raw market price."""
-    out = []
-    for key, c in ((ebay_doc or {}).get("cards") or {}).items():
-        if not key.startswith(game + ":") or not c.get("raw_eur"):
-            continue
-        for g in ("10.0", "9.5", "9.0"):
-            b = (c.get("best") or {}).get(g)
-            if not b:
+CARD_NO = re.compile(r"SLG-1-(\d{3})|(?<![\d/-])#?(0\d{2})(?![\d/])", re.I)
+NOT_SLAB = re.compile(r"(winner|release\s*event|tournament|promo|UEPR|action\s*point|\bAP\s?-?0?\d{0,2}\b|\blot\b|proxy|custom|digital)", re.I)
+
+
+def slab_offers(client, cfg, cards, rate):
+    """Cheapest graded copy per star print and grade, landed in NL. Sellers write '048 … 1 STAR' or 'SLG-1-048 SR*', so a title
+    is matched on Solo Leveling + card number + number of stars. Compared with doing it yourself: raw market price + grading."""
+    from .ebay import EU, GRADE, _price_eur, ua_stars
+    by = {(c["number"].split("-")[-1], {"S1": 1, "S2": 2, "S3": 3}[c["class"]]): c for c in cards if c.get("class") in ("S1", "S2", "S3") and c.get("price")}
+    best, seen = {}, set()
+    for mp, q in [(m, q) for m in cfg["marketplaces"] for q in cfg["slab_queries"]]:
+        for it in client.search(q, mp, limit=200, extra_filter="deliveryCountry:NL"):
+            t, loc = it.get("title") or "", ((it.get("itemLocation") or {}).get("country") or "").upper()
+            g, no = GRADE.search(t), CARD_NO.search(t)
+            if it.get("itemId") in seen or not g or not no or not re.search(r"solo\s*level", t, re.I) or JP.search(t) or NOT_SLAB.search(t) or loc in ("JP", "KR", "CN", "HK"):
                 continue
-            opts = [(round(b["low"], 2) if b.get("eu_low") == b["low"] else round(b["low"] * (1 + cfg["vat"]) + cfg["handling_eur"], 2), b["url"])]
-            if b.get("eu_low"):
-                opts.append((b["eu_low"], b["eu_url"]))
-            price, url = min(opts)
-            out.append({"id": f"{key}@{g}", "name": c["name"], "number": c["number"], "class": c["class"], "grade": g, "grader": b["grader"], "n": b["n"],
-                        "price": price, "raw": c["raw_eur"], "ratio": round(price / c["raw_eur"], 2), "url": url, "image": c.get("image")})
-    return sorted(out, key=lambda x: x["ratio"])
+            seen.add(it.get("itemId"))
+            c = by.get((no.group(1) or no.group(2), ua_stars(t)))
+            s = it.get("seller") or {}
+            p = _price_eur(it, rate)
+            if not c or not p or p < 0.5 * c["price"] * rate or float(s.get("feedbackPercentage") or 0) < cfg["min_feedback_pct"]:
+                continue
+            price, self_made = landed(p, loc, cfg, EU), round(c["price"] * rate + cfg["grading_eur"], 2)
+            k = f"{c['key']}@{g.group(1).upper()}{float(g.group(2)):g}"
+            n = (best.get(k) or {}).get("n", 0) + 1
+            if k not in best or price < best[k]["price"]:
+                best[k] = {"id": k, "key": c["key"], "name": re.sub(r"\s*\(.*", "", c["name"]), "number": c["number"].split("/")[-1], "class": c["class"], "grade": float(g.group(2)),
+                           "grader": g.group(1).upper(), "price": price, "raw": round(c["price"] * rate, 2), "self": self_made, "ratio": round(price / self_made, 2),
+                           "url": it.get("itemWebUrl"), "image": c.get("image"), "country": loc}
+            best[k]["n"] = n
+    return sorted(best.values(), key=lambda x: x["ratio"])
 
 
 def _slab_line(s):
-    v = "✅ voor de prijs van een losse kaart" if s["ratio"] <= 1.15 else "🟠 beperkte meerprijs" if s["ratio"] <= 1.6 else f"{s['ratio']:.1f}× de losse kaart"
-    return (f"<b>{html.escape(s['name'])} {s['class'].replace('S3', 'SR★★★').replace('S2', 'SR★★').replace('S1', '★')}</b> {s['number']}\n"
-            f"{s['grader']} {float(s['grade']):g} <b>€{s['price']:.0f}</b> · los €{s['raw']:.0f} · {v}")
+    v = "✅ goedkoper dan of gelijk aan zelf graden" if s["ratio"] <= 1.15 else "🟠 beperkte meerprijs" if s["ratio"] <= 1.6 else f"⛔ {s['ratio']:.1f}× zo duur als zelf graden"
+    return (f"<b>{html.escape(s['name'])} {({'S3': 'SR★★★', 'S2': 'SR★★', 'S1': '★'})[s['class']]}</b> {s['number']}\n"
+            f"{s['grader']} {s['grade']:g} <b>€{s['price']:.0f}</b> ({s['country']}) · los €{s['raw']:.0f} + graden = €{s['self']:.0f} · {v}")
+
+
+def attach(game, state):
+    """Page: tonight's best box offer and slabs on the game's own tab (build.py; read from the state so shop runs keep it)."""
+    f = (state or {}).get("found") or {}
+    for s in game.get("sets", []):
+        o = sorted(f.get("boxes") or [], key=lambda o: o["price"])
+        if o and not s.get("best_buy"):
+            opt = [{"price": x["price"], "source": f"{x['source']} {x['country']} ({ED_LABEL[x['edition']]})", "url": x["url"], "status": "in_stock", "n": 1, "note": x["note"]} for x in o[:5]]
+            s["best_buy"] = {**opt[0], "ratio": round((s.get("ev_eu_excl_saa") or 0) / opt[0]["price"], 3), "options": opt, "offers": len(o), "thin": False}
+    slabs = {}
+    for x in f.get("slabs") or []:
+        g = slabs.setdefault(x["key"], {})
+        k = str(float(x["grade"]))
+        if k not in g or x["price"] < g[k]["low"]:
+            g[k] = {"low": x["price"], "n": x["n"], "url": x["url"], "grader": x["grader"]}
+    for c in game.get("cards", []):
+        if slabs.get(c["key"]):
+            c["slabs"] = slabs[c["key"]]
 
 
 def run(day, send=True, ebay=None, ct=None, sender=None):
@@ -142,7 +175,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
     from .build import LATEST
     from .cardtrader import CardTrader
     from .config import load_alerts
-    from .ebay import EbayClient, latest_day as ebay_latest
+    from .ebay import EbayClient
     acfg = load_alerts()
     sender = sender or telegram.send
     latest = store.read_json(LATEST) or {}
@@ -155,7 +188,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
     for name, cfg in (acfg.get("box_watch") or {}).items():
         marks = benchmarks(cfg, day, rate)
         st = state.setdefault(name, {"boxes": {}, "slabs": {}})
-        offers = []
+        offers, slabs = [], []
         ebay = ebay or EbayClient()
         ct = ct or CardTrader()
         try:
@@ -163,10 +196,16 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
         except Exception as e:  # noqa: BLE001
             log.warning("%s ebay: %s", name, e)
         try:
+            slabs = slab_offers(ebay, cfg, ((latest.get("games") or {}).get(cfg["game"]) or {}).get("cards") or [], rate) if ebay.configured else []
+        except Exception as e:  # noqa: BLE001
+            log.warning("%s slabs: %s", name, e)
+        try:
             offers += cardtrader_boxes(ct, cfg, acfg.get("eu_landed") or {}) if ct.token else []
         except Exception as e:  # noqa: BLE001
             log.warning("%s cardtrader: %s", name, e)
-        log.info("%s: benchmarks %s, %d box offers", name, marks, len(offers))
+        log.info("%s: benchmarks %s, %d box offers, %d slabs", name, marks, len(offers), len(slabs))
+        if offers or slabs:
+            st["found"] = {"day": day, "boxes": sorted(offers, key=lambda o: o["price"])[:10], "slabs": slabs[:40]}
         best = {}
         for o in sorted(offers, key=lambda o: o["price"]):
             best.setdefault(o["edition"] or "unknown", o)
@@ -184,10 +223,10 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
                 for ed, o, v in news:
                     st["boxes"][ed] = {"price": o["price"], "verdict": v[0], "day": day}
         # slabs: max 5 a day; a card/grade comes back only when at least 10% cheaper
-        fresh = [s for s in slab_offers(ebay_latest(), cfg, cfg["game"]) if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:5]
+        fresh = [s for s in slabs if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:5]
         if fresh:
-            txt = f"🏆 <b>{cfg['short']} · slabs</b>\n\n" + "\n\n".join(_slab_line(s) for s in fresh) + "\n\n<i>Prijs in NL, buiten de EU incl. geschatte btw. Controleer titel, taal (Engels) en foto.</i>"
-            if send and sender(txt, photo=fresh[0]["image"], buttons=[[(f"🛒 {s['name'][:18]} {s['grader']} {float(s['grade']):g} €{s['price']:.0f}", s["url"])] for s in fresh]):
+            txt = f"🏆 <b>{cfg['short']} · slabs</b>\n\n" + "\n\n".join(_slab_line(s) for s in fresh) + f"\n\n<i>Prijs in NL incl. verzending en geschatte btw (geen invoerrechten). Graden gerekend op €{cfg['grading_eur']}, zonder zekerheid op een 10. Controleer taal en foto.</i>"
+            if send and sender(txt, photo=fresh[0]["image"], buttons=[[(f"🛒 {s['name'][:18]} {s['grader']} {s['grade']:g} €{s['price']:.0f}", s["url"])] for s in fresh]):
                 sent += 1
                 st["slabs"].update({s["id"]: s["price"] for s in fresh})
     if send:

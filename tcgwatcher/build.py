@@ -91,7 +91,7 @@ def build(day, quality=None):
             s["ratio_eu"] = round(s["ev_eu_excl_saa"] / box_eu["landed"], 3) if box_eu else None
             if s.get("box") and s["box"].get("price") and box_eu:
                 s["spread_eu_us_pct"] = round((box_eu["low"] - s["box"]["price"] * rate) / (s["box"]["price"] * rate) * 100, 1)
-        eb = ebay_latest() if g.get("eu_sources") or g.get("ebay_slabs") else None
+        eb = ebay_latest() if g.get("eu_sources") else None
         if eb:
             for c in cards:
                 e = eb["cards"].get(c["key"])
@@ -152,6 +152,9 @@ def build(day, quality=None):
             "all_sets": [{"code": c, "name": v["name"], "kind": v["kind"], "published": v["published"]} for c, v in m["sets"].items()],
             "quality": quality.get("games", {}).get(gid, {}).get("status", "unknown"),
         }
+        if g.get("box_watch"):
+            from .boxwatch import attach
+            attach(out["games"][gid], store.read_json(store.state_path("boxwatch"), {}).get(g["box_watch"]))
     out["paper"] = paper_summary(out)
     out["news"] = recent_news()
     store.write_json(LATEST, out)

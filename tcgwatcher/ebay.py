@@ -25,7 +25,7 @@ PROMO = re.compile(r"\b(winner|finalist|champion(ship)?|tournament|promo|event p
 SAA_T = re.compile(r"(\bSAA\b|super\s*alt|god\s*rare|★★|\bV\.?3\b|super\s*parallel|special\s*alt)", re.I)
 AA_T = re.compile(r"(alt(ernate)?[\s-]*art|\bparallel\b|\bAA\b|\bV\.?2\b|★)", re.I)
 CLIP = 4.0
-CHASE = ("S3", "S2", "S1", "CHASE", "SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
+CHASE = ("CHASE", "SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
          "AA", "ON", "SIG", "ULT")                                   # Riftbound showcase layer (SPC left out: SP numbers are ambiguous on eBay)
 EU = {"AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
       "PL", "PT", "RO", "SK", "SI", "ES", "SE", "CH", "NO"}      # same set as cardtrader.EU: EU27 + CH/NO, GB excluded (import VAT)
@@ -105,8 +105,6 @@ def variant_matches(title, variant, number=""):
     """Same number ≠ same card: base SCR, Alternate Art (★) and Super Alternate Art (★★) share a number.
     Masters (BT…) has a real 'God Rare' variant; in Fusion World sellers use 'God Rare' as a synonym for ★★.
     Riftbound (numbers like 027a/298): Showcase kinds are named in titles — alt art / overnumbered / signature / ultimate."""
-    if number.upper().startswith("SLG-"):
-        return ua_stars(title) == {"S3": 3, "S2": 2, "S1": 1}.get(variant, 0)
     if "/" in number:
         sig = bool(re.search(r"(signature|signed|\bsig\b)", title, re.I))
         on = bool(re.search(r"(over-?numbered|\bON\b)", title, re.I))
@@ -151,8 +149,6 @@ def parse_listing(item, number, fx_usd_eur, variant=""):
     if number.lower() not in title.lower():
         return None
     m = GRADE.search(title)
-    if number.upper().startswith("SLG-") and re.search(r"\b(UA|EX)\d{2}BT\b", title, re.I):
-        return None                                 # the Japanese set shares the card numbers (UE17BT = English)
     if not m or JP.search(title) or PROMO.search(title) or not variant_matches(title, variant, number):
         return None
     if ((item.get("itemLocation") or {}).get("country") or "").upper() == "JP":
@@ -313,7 +309,7 @@ def targets(latest, per_set=10, min_raw_eur=20):
     cfg = load_games()
     for gid, g in latest["games"].items():
         gc = cfg.get(gid, {})
-        if not (gc.get("eu_sources", gid == "dbfw") or gc.get("ebay_slabs")):
+        if not gc.get("eu_sources", gid == "dbfw"):
             continue
         recent = sorted((s for s in g.get("sets", [])), key=lambda s: s.get("published") or "", reverse=True)[: gc.get("ebay_sets") or 999]
         allowed = {s["code"] for s in recent} if g.get("sets") else None
@@ -326,7 +322,7 @@ def targets(latest, per_set=10, min_raw_eur=20):
           for c in cs[:per_set]:
             name = re.sub(r"\s*\(.*?\)|\s*-\s*(FB|SB|ST|BT)\d.*$|,.*$", "", c["name"]).split(" // ")[0].strip()
             sibl = [x for x in g.get("cards", []) if x["set"] == code and x["number"] == c["number"] and x["key"] != c["key"]]
-            out.append({"key": c["key"], "number": c["number"].split("/")[-1] if gc.get("short_numbers") else c["number"], "name": name, "set": code, "class": c["class"], "variant": c.get("variant", ""),
+            out.append({"key": c["key"], "number": c["number"], "name": name, "set": code, "class": c["class"], "variant": c.get("variant", ""),
                         "product_id": c.get("product_id"),
                         "sibling_images": [x["image"] for x in sibl if x.get("image")],
                         "raw_eur": round(((c.get("cm") or {}).get("avg30") or (c.get("cm") or {}).get("avg7") or (c.get("cm") or {}).get("trend")

@@ -101,6 +101,12 @@ def main(argv=None):
             try:
                 from .boxwatch import run as boxwatch_run
                 log.info("boxwatch: %s", boxwatch_run(day, send=not a.no_send))
+                from .boxwatch import attach
+                from .config import load_games
+                for gid, g in load_games().items():
+                    if g.get("box_watch") and gid in latest["games"]:
+                        attach(latest["games"][gid], store.read_json(store.state_path("boxwatch"), {}).get(g["box_watch"]))
+                        store.write_json(LATEST, latest)
             except Exception as e:  # noqa: BLE001
                 log.error("boxwatch failed: %s", e)
             if open_positions(day, latest, alerts, active_buy={k.split(":")[-1] for k in active if k.startswith("buy:")}):

@@ -301,8 +301,7 @@ games:
     enabled: true
     score: true
     eu_sources: false                # English Union Arena is a US/Canada product: 0 EU box offers and 6 EU singles on CardTrader (2026-12-30)
-    ebay_slabs: true                 # slabs come from eBay; raw value = TCGplayer market
-    short_numbers: true              # 'UE17BT/SLG-1-022' is written 'SLG-1-022' in listings
+    box_watch: ue17bt                # boxes and slabs: boxwatch.py (config/alerts.yaml box_watch)
     alerts: true
     paper: false
     group_kinds:
