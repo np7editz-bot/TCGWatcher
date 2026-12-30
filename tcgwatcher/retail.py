@@ -475,11 +475,13 @@ def _normal_box(latest, gid, n=4):
 
 def _solo_message(t, kind, cheaper, latest, cfg, shop, trust_line):
     """English Solo Leveling box at a checked shop: always a message, the verdict judges the price. Japanese boxes never."""
-    from .boxwatch import benchmarks, verdict, edition, ED_LABEL, NEW_SET, JP as JP_SET
+    from .boxwatch import benchmarks, with_going, verdict, edition, ED_LABEL, NEW_SET, JP as JP_SET
     if not cfg or kind != "box" or shop.get("trust") not in ("A", "B") or shop.get("currency", "EUR") != "EUR" or JP_SET.search(t["title"]) or LANG_JP.search(t["title"]):
         return None
     rate = (latest.get("fx") or {}).get("usd_eur")
     marks = benchmarks(cfg, latest.get("day") or "", rate) if rate else {}
+    supply = (store.read_json(store.state_path("boxwatch"), {}).get("ue17bt") or {}).get("supply") or {}
+    marks = with_going(marks, supply[max(supply)].get("going") if supply else None, cfg)
     new = bool(NEW_SET.search(t["title"]))
     ed = edition(t["title"])
     label = "📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]]

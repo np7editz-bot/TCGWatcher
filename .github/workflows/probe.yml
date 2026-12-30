@@ -8,6 +8,7 @@ on:
       cm_name: { description: "name in Cardmarket catalogues", required: false, default: "Riftbound" }
       ct_name: { description: "name in CardTrader games", required: false, default: "Riftbound" }
       news: { description: "news URLs (space separated)", required: false, default: "https://riftbound.com/en-us/news https://riftbound.leagueoflegends.com/en-us/news/" }
+      backfill: { description: "category:first day, e.g. 81:2026-03-20 (one-off price history)", required: false, default: "" }
 
 permissions:
   contents: write
@@ -25,6 +26,9 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python -m tcgwatcher probe --category ${{ inputs.category }} --slug ${{ inputs.slug }} --cm-name "${{ inputs.cm_name }}" --ct-name "${{ inputs.ct_name }}" --news ${{ inputs.news }}
+      - if: inputs.backfill != ''
+        env: { BF: "${{ inputs.backfill }}" }
+        run: python -m tcgwatcher backfill --category "${BF%%:*}" --since "${BF#*:}"
       - run: |
           git config user.name "tcgwatcher-bot"; git config user.email "tcgwatcher-bot@users.noreply.github.com"
-          git add data/probe && (git diff --cached --quiet || (git commit -m "probe: ${{ inputs.slug }}" && git pull --rebase origin ${{ github.ref_name }} && git push))
+          git add data/probe data/prices && (git diff --cached --quiet || (git commit -m "probe: ${{ inputs.slug }}" && git pull --rebase origin ${{ github.ref_name }} && git push))

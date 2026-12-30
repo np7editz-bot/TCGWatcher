@@ -79,3 +79,6 @@ box_watch:
     handling_eur: 5
     min_feedback_pct: 98
     min_feedback_n: 50
+    below_going: 0.85               # ✅ also when 15% under what the 5 cheapest offers of that edition ask (TCGplayer's market price lags in a thin market)
+    slabs_per_day: 5
+    movers: { min_usd: 40, card_pct: 20, box_pct: 10 }   # 📈 week change worth a message
