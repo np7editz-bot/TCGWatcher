@@ -45,6 +45,47 @@ def shops(needle):
     return out
 
 
+def detail(s, category, groups, name, ct_name):
+    """Prices of the groups whose name contains `name`, their CardTrader blueprints/offers and the shops' own search hits:
+    what is needed to set guide prices and matching rules for a new game."""
+    from .cardtrader import CardTrader, EU
+    from .retail import load_retailers
+    from urllib.parse import urlparse, quote
+    out = {"products": [], "cardtrader": [], "shops": {}}
+    for g in groups:
+        if name.lower() not in (g.get("name") or "").lower():
+            continue
+        prices = {}
+        for r in s.get(f"{TCGCSV}/{category}/{g['groupId']}/prices", timeout=60).json().get("results", []):
+            prices.setdefault(r["productId"], []).append({k: r.get(k) for k in ("subTypeName", "marketPrice", "lowPrice", "midPrice")})
+        for p in s.get(f"{TCGCSV}/{category}/{g['groupId']}/products", timeout=60).json().get("results", []):
+            ext = {e["name"]: e["value"] for e in p.get("extendedData", [])}
+            out["products"].append({"id": p["productId"], "name": p["name"], "rarity": ext.get("Rarity"), "number": ext.get("Number"), "group": g.get("abbreviation"), "prices": prices.get(p["productId"])})
+    ct = CardTrader()
+    if ct.token:
+        ids = {g["id"] for g in ct.get("/games") if ct_name.lower() in (g.get("display_name") or g.get("name") or "").lower()}
+        for e in ct.get("/expansions"):
+            if e["game_id"] not in ids or name.lower() not in (e.get("name") or "").lower():
+                continue
+            bp = {str(b["id"]): b for b in ct.get("/blueprints/export", {"expansion_id": e["id"]})}
+            for bid, rows in ct.get("/marketplace/products", {"expansion_id": e["id"], "language": "en"}, sleep=1.2).items():
+                b = bp.get(str(bid), {})
+                eu = [p for p in rows if ((p.get("user") or {}).get("country_code") or "").upper() in EU]
+                out["cardtrader"].append({"id": bid, "exp": e.get("code"), "name": b.get("name"), "version": b.get("version"), "tcg": b.get("tcg_player_id"), "n": len(rows), "n_eu": len(eu),
+                                          "eu": sorted([p["price"]["cents"] / 100, bool((p.get("user") or {}).get("can_sell_via_hub")), bool(p.get("graded"))] for p in eu)[:4]})
+    for r in load_retailers()["retailers"]:
+        if r.get("platform") != "shopify" or r.get("enabled") is False:
+            continue
+        o = "{0.scheme}://{0.netloc}".format(urlparse(r["category"]))
+        try:
+            d = requests.get(f"{o}/search/suggest.json?q={quote(name)}&resources[type]=product&resources[limit]=10", timeout=30,
+                             headers={"User-Agent": USER_AGENT}, cookies={"localization": "NL", "cart_currency": "EUR"}).json()
+            out["shops"][r["id"]] = [(x["title"][:110], x["price"], x["available"]) for x in d["resources"]["results"]["products"]]
+        except Exception as e:  # noqa: BLE001
+            out["shops"][r["id"]] = str(e)[:80]
+    return out
+
+
 def currencies():
     """Shopify shops quote in the visitor's currency; the Action runs in the US. What do we get, with and without a Dutch
     localization cookie?"""
@@ -135,6 +176,11 @@ def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
         for gid in out["cardmarket_candidates"]:
             r = s.get(f"https://downloads.s3.cardmarket.com/productCatalog/productList/products_nonsingles_{gid}.json", timeout=60)
             out["cardmarket_ours"][gid] = [p["name"] for p in r.json().get("products", []) if OURS.search(p.get("name") or "")][:15]
+    if cm_name:
+        try:
+            out["detail"] = detail(s, category, groups, cm_name, ct_name or slug)
+        except Exception as e:  # noqa: BLE001
+            out["detail"] = {"error": f"{type(e).__name__} {e}"[:200]}
     out["currency"] = currencies()
     # news pages: raw head so the item regex can be written from it
     out["news"] = {}
