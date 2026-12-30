@@ -8,8 +8,9 @@ from . import store
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="tcgwatcher")
-    ap.add_argument("step", choices=["fetch", "validate", "build", "alerts", "retail", "news", "cardtrader", "cardmarket", "ebay", "calibrate", "paper", "probe", "all"])
+    ap.add_argument("step", choices=["fetch", "validate", "build", "alerts", "retail", "news", "cardtrader", "cardmarket", "ebay", "calibrate", "paper", "probe", "backfill", "boxwatch", "all"])
     ap.add_argument("--category", type=int, help="probe: TCGplayer category id")
+    ap.add_argument("--since", help="backfill: first day")
     ap.add_argument("--slug", help="probe: output name")
     ap.add_argument("--cm-name", help="probe: name to look for in Cardmarket's catalogues")
     ap.add_argument("--ct-name", help="probe: name to look for in CardTrader's game list")
@@ -26,6 +27,14 @@ def main(argv=None):
     if a.step == "probe":
         from .probe import run as probe
         probe(a.category, a.slug, a.cm_name, a.news, a.ct_name)
+        return 0
+    if a.step == "backfill":
+        from .backfill import run as backfill
+        backfill(a.category, a.since)
+        return 0
+    if a.step == "boxwatch":                       # every shop run too, not only at night: a good box is gone within hours
+        from .boxwatch import run as boxwatch_run
+        log.info("boxwatch: %s", boxwatch_run(store.read_json(store.state_path("sync"), {}).get("day"), send=not a.no_send))
         return 0
     if a.step in ("fetch", "all"):
         from .fetch import fetch_all

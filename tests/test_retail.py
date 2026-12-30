@@ -304,3 +304,19 @@ def test_shop_that_quotes_dollars_is_skipped():
                 {"title": "Naruto Card Game NT-01 Booster Box", "handle": "x", "available": True, "price": "164.00"}]}}}, None)
     r = {"id": "teamsamuringer", "naruto_only": True, "category": "https://t.com/collections/all"}
     assert retail.shopify_collection(H(), r) == (None, "prices in USD, not EUR")
+
+
+def test_shop_that_charges_kronor_is_converted(monkeypatch):
+    from tcgwatcher import retail, fx
+    class Http:
+        def get(self, url, json_=False):
+            if url.endswith("/cart.js"):
+                return {"currency": "SEK"}, None
+            hit = [{"title": "Union Arena: Solo Leveling (UE17BT) Booster Display (16 Pack) (ENG)", "handle": "sl", "price": "1499.00", "available": True}] if "solo" in url else []
+            return {"resources": {"results": {"products": hit}}}, None
+    r = {"id": "aquitaz", "charges": "SEK", "naruto_only": True, "category": "https://aquitaz.se/collections/all"}
+    monkeypatch.setattr(fx, "to_eur", lambda c: 0.09)
+    rows, err = retail.shopify_collection(Http(), r)
+    assert err is None and rows[0]["price"] == 134.91 and rows[0]["kind"] == "box" and rows[0]["status"] == "in_stock"
+    monkeypatch.setattr(fx, "to_eur", lambda c: None)
+    assert retail.shopify_collection(Http(), r)[0] is None

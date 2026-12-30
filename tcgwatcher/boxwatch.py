@@ -13,6 +13,7 @@ import datetime as dt
 import html
 import logging
 import re
+import statistics
 from . import store
 
 log = logging.getLogger("tcgwatcher.boxwatch")
@@ -65,6 +66,21 @@ def benchmarks(cfg, day, rate):
     return out
 
 
+def going_rate(offers, n=5, need=4):
+    """edition → median of its cheapest offers right now, landed in NL. Shown as information only, never a reason for ✅: sellers keep
+    asking the old price while the market falls (second edition: $188 → $110 in December 2026, eBay still asked ±€220)."""
+    out = {}
+    for ed in ("first", "second"):
+        ps = sorted(o["price"] for o in offers if o["edition"] == ed)[:n]
+        if len(ps) >= need:
+            out[ed] = round(statistics.median(ps))
+    return out
+
+
+def with_going(marks, going):
+    return {ed: dict(m, going=going[ed]) if (going or {}).get(ed) else m for ed, m in marks.items()}
+
+
 def verdict(price, ed, marks):
     """Unknown edition is judged as the cheaper second edition: never call a possible reprint a bargain at first-edition price."""
     b = marks.get(ed or "second") or marks.get("first")
@@ -74,7 +90,7 @@ def verdict(price, ed, marks):
         return f"✅ Goede prijs (markt VS €{b['market']}, goed t/m €{b['good']})"
     if price <= b["fair"]:
         return f"🟠 Redelijk: marktprijs plus import is ±€{b['fair']}, goed is t/m €{b['good']}"
-    return f"⛔ Duur: Amerikaanse marktprijs €{b['market']}, met import ±€{b['fair']}"
+    return f"⛔ Duur: Amerikaanse marktprijs €{b['market']}, met import ±€{b['fair']}" + (f"; andere aanbieders nu ±€{b['going']}" if b.get("going") else "")
 
 
 ED_LABEL = {"first": "1e editie", "second": "2e editie", None: "editie niet vermeld, vraag het na"}
@@ -167,6 +183,50 @@ def _slab_line(s):
             f"{s['grader']} {s['grade']:g} <b>€{s['price']:.0f}</b> ({s['country']}) · los €{s['raw']:.0f} + graden = €{s['self']:.0f} · {v}")
 
 
+def _market(cat, day):
+    return {(r["productId"], r.get("subTypeName")): r["marketPrice"] for r in store.read_json(store.prices_path(cat, day), {"results": []})["results"] if r.get("marketPrice")} if day else {}
+
+
+def movers(cfg, day, back=7):
+    """Boxes and valuable cards against `back` days ago (nearest price day, at most 3 days older): [{name, usd, pct, box}], dearest first."""
+    cat, d0 = cfg["category"], dt.date.fromisoformat(day)
+    before = lambda n, slack: next((d for d in reversed(store.list_price_days(cat)) if n <= (d0 - dt.date.fromisoformat(d)).days <= n + slack), None)
+    now, old, month, boxes, out = _market(cat, day), _market(cat, before(back, 3)), _market(cat, before(28, 7)), set(cfg["editions"].values()), {}
+    for g in store.read_json(store.groups_path(cat), {"results": []})["results"]:
+        for p in (store.read_json(store.catalog_path(cat, g["groupId"])) or {}).get("results", []):
+            card = any(e.get("name") == "Number" and e.get("value") for e in p.get("extendedData") or [])
+            for (pid, sub), usd in now.items():
+                if pid == p["productId"] and (pid in boxes or card and usd >= cfg["movers"]["min_usd"]) and usd > out.get(pid, {}).get("usd", 0):
+                    o, m = old.get((pid, sub)), month.get((pid, sub))
+                    out[pid] = {"id": str(pid), "name": p["name"].replace("SOLO LEVELING - ", ""), "usd": usd, "pct": round(100 * (usd / o - 1)) if o else None, "pct30": round(100 * (usd / m - 1)) if m else None, "box": pid in boxes}
+    return sorted(out.values(), key=lambda m: (not m["box"], -m["usd"]))
+
+
+def market_message(cfg, st, day, rate):
+    """Once per price day: big week moves at once; every 7 days the overview (boxes, supply, dearest cards). Returns (text, commit)."""
+    if st.get("market_day") == day:
+        return None, None
+    rows, sup = movers(cfg, day), st.get("supply") or {}
+    chg = lambda m: ", ".join(f"{v:+d}% {n}" for v, n in ((m["pct"], "week"), (m["pct30"], "maand")) if v is not None)
+    line = lambda m: f"{'📦' if m['box'] else '•'} {html.escape(m['name'])} <b>€{m['usd'] * rate:.0f}</b>" + (f" ({chg(m)})" if chg(m) else "")
+    since = lambda k: (dt.date.fromisoformat(day) - dt.date.fromisoformat(k)).days if k else 999
+    if not rows:
+        return None, None
+    if since(st.get("overview_day")) >= 7:
+        last = sup[max(sup)] if sup else {}
+        old = next((sup[d] for d in sorted(sup, reverse=True) if since(d) >= 6), None)
+        txt = (f"📊 <b>{cfg['short']} · weekoverzicht</b>\n" + "\n".join(line(m) for m in rows if m["box"])
+               + (f"\nAanbod Engelse boxen: {last['n']} aanbiedingen" + (f" (vorige week {old['n']})" if old else "") + "".join(f"\nVraagprijs nu {ED_LABEL[e]}: ±€{v}" for e, v in (last.get("going") or {}).items()) if last else "")
+               + "\n\n<b>Duurste kaarten</b>\n" + "\n".join(line(m) for m in [m for m in rows if not m["box"]][:10]) + "\n<i>Amerikaanse marktprijs, ongegradeerd.</i>")
+        return txt, {"market_day": day, "overview_day": day}
+    said = st.get("moved") or {}
+    hit = [m for m in rows if m["pct"] is not None and abs(m["pct"]) >= cfg["movers"]["box_pct" if m["box"] else "card_pct"] and since(said.get(m["id"])) >= 7][:8]
+    if not hit:
+        return None, {"market_day": day}
+    return (f"{'📈' if sum(m['pct'] for m in hit) > 0 else '📉'} <b>{cfg['short']} · prijs beweegt</b>\n" + "\n".join(line(m) for m in hit) + "\n<i>Amerikaanse marktprijs. Weinig verkopen, dus een uitschieter kan.</i>",
+            {"market_day": day, "moved": {**said, **{m["id"]: day for m in hit}}})
+
+
 def attach(game, state):
     """Page: tonight's best box offer and slabs on the game's own tab (build.py; read from the state so shop runs keep it)."""
     f = (state or {}).get("found") or {}
@@ -186,7 +246,7 @@ def attach(game, state):
             c["slabs"] = slabs[c["key"]]
 
 
-def run(day, send=True, ebay=None, ct=None, sender=None):
+def run(day, send=True, ebay=None, ct=None, sender=None, today=None):
     from . import telegram
     from .build import LATEST
     from .cardtrader import CardTrader
@@ -198,7 +258,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
     rate = (latest.get("fx") or {}).get("usd_eur")
     path = store.state_path("boxwatch")
     state = store.read_json(path, {})
-    sent = 0
+    sent, today = 0, today or dt.datetime.now(dt.timezone.utc).date().isoformat()
     if not rate:
         return {"messages": 0}
     for name, cfg in (acfg.get("box_watch") or {}).items():
@@ -220,6 +280,10 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
         except Exception as e:  # noqa: BLE001
             log.warning("%s cardtrader: %s", name, e)
         log.info("%s: benchmarks %s, %d box offers, %d slabs", name, marks, len(offers), len(slabs))
+        if offers:
+            going = going_rate(offers)
+            marks = with_going(marks, going)
+            st["supply"] = {d: v for d, v in sorted({**(st.get("supply") or {}), today: {"n": len(offers), "low": min(o["price"] for o in offers), "going": going}}.items())[-90:]}
         if offers or slabs:
             st["found"] = {"day": day, "boxes": sorted(offers, key=lambda o: o["price"])[:10], "slabs": slabs[:40]}
         best = {}
@@ -228,7 +292,8 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
         news = []
         for ed, o in best.items():
             v, prev = verdict(o["price"], o["edition"], marks), st["boxes"].get(ed)
-            if prev and o["price"] > 0.95 * prev["price"] and RANK.get(v[0], 3) >= RANK.get(prev["verdict"], 3):
+            again = prev and v[0] in "✅🟠" and (dt.date.fromisoformat(today) - dt.date.fromisoformat(prev["day"])).days >= 7      # a good price a week later is news again
+            if prev and not again and o["price"] > 0.95 * prev["price"] and RANK.get(v[0], 3) >= RANK.get(prev["verdict"], 3):
                 continue
             news.append((ed, o, v))
         if news:
@@ -237,7 +302,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
             if send and sender(txt, buttons=[[(f"🛒 {ED_LABEL[o['edition']][:10]} €{o['price']:.0f}", o["url"])] for _, o, _ in news] + [[("📊 Radar", SITE_URL)]]):
                 sent += 1
                 for ed, o, v in news:
-                    st["boxes"][ed] = {"price": o["price"], "verdict": v[0], "day": day}
+                    st["boxes"][ed] = {"price": o["price"], "verdict": v[0], "day": today}
         fresh_products = new_products(cfg, st, day)[:5]
         if fresh_products:
             txt = (f"🆕 <b>{cfg['short']} · nieuw product aangekondigd</b>\n" + "\n".join(f"• <b>{html.escape(p['name'])}</b>" for p in fresh_products)
@@ -246,13 +311,19 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
             if send and sender(txt, photo=fresh_products[0]["image"], buttons=[[("Premium Bandai VS", "https://p-bandai.com/us/"), ("TCGplayer", fresh_products[0]["url"] or SITE_URL)]]):
                 sent += 1
                 st["products"].update({p["id"]: day for p in fresh_products})
-        # slabs: max 5 a day; a card/grade comes back only when at least 10% cheaper
-        fresh = [s for s in slabs if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:5]
+        txt, commit = market_message(cfg, st, day, rate)
+        if send and commit and (not txt or sender(txt, buttons=[[("📊 Radar", SITE_URL)]])):
+            sent += bool(txt)
+            st.update(commit)
+        # slabs: max 5 a day (this runs with every shop run); a card/grade comes back only when at least 10% cheaper
+        quota = cfg.get("slabs_per_day", 5) - (st.get("slab_count") or {}).get(today, 0)
+        fresh = [s for s in slabs if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:max(0, quota)]
         if fresh:
             txt = f"🏆 <b>{cfg['short']} · slabs</b>\n\n" + "\n\n".join(_slab_line(s) for s in fresh) + f"\n\n<i>Prijs in NL incl. verzending en geschatte btw (geen invoerrechten). Graden gerekend op €{cfg['grading_eur']}, zonder zekerheid op een 10. Controleer taal en foto.</i>"
             if send and sender(txt, photo=fresh[0]["image"], buttons=[[(f"🛒 {s['name'][:18]} {s['grader']} {s['grade']:g} €{s['price']:.0f}", s["url"])] for s in fresh]):
                 sent += 1
                 st["slabs"].update({s["id"]: s["price"] for s in fresh})
+                st["slab_count"] = {today: (st.get("slab_count") or {}).get(today, 0) + len(fresh)}
     if send:
         store.write_json(path, state, compact=False)
     return {"messages": sent}

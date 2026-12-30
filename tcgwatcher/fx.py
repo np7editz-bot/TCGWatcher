@@ -7,6 +7,17 @@ from . import store, USER_AGENT
 log = logging.getLogger("tcgwatcher.fx")
 
 
+def to_eur(currency):
+    """ECB rate for a shop that charges in another EU currency (SEK), or None: then the shop is skipped this run, never guessed."""
+    try:
+        r = requests.get("https://api.frankfurter.dev/v1/latest", params={"from": currency, "to": "EUR"}, headers={"User-Agent": USER_AGENT}, timeout=30)
+        r.raise_for_status()
+        return r.json()["rates"]["EUR"]
+    except Exception as e:  # noqa: BLE001
+        log.warning("fx %s failed (%s)", currency, e)
+        return None
+
+
 def usd_eur(day):
     cached = store.read_json(store.fx_path(day))
     if cached:

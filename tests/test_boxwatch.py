@@ -135,3 +135,53 @@ def test_rss_reports_only_new_recent_sales():
     assert news.rss_watch(src, old, s, "2026-12-30") is None
     m = news.rss_watch(src, old + it("Solo Leveling Vol.2 lottery announced", "Wed, 30 Dec 2026") + it("Solo Leveling anime news", "Wed, 30 Dec 2026") + it("Solo Leveling lottery 2025", "Mon, 01 Dec 2025"), s, "2026-12-31")
     assert "Vol.2" in m["text"] and "🎟️" in m["text"] and "2025" not in m["text"] and news.rss_watch(src, old, s, "2027-01-01") is None
+
+
+def test_asking_prices_inform_but_never_make_a_box_good():
+    offers = [{"edition": "second", "price": p} for p in (209, 218, 225, 230, 234, 400)]
+    marks = boxwatch.with_going(MARKS, boxwatch.going_rate(offers))
+    assert marks["second"]["going"] == 225 and "going" not in marks["first"]
+    assert boxwatch.verdict(180, "second", marks)[0] == "⛔" and "±€225" in boxwatch.verdict(180, "second", marks)
+
+
+def _market(monkeypatch, now, old):
+    cat = [{"productId": 709842, "name": "SOLO LEVELING - Booster Box (Second Edition)"}, {"productId": 1, "name": "Jinwoo (SR***)", "extendedData": [{"name": "Number", "value": "x"}]},
+           {"productId": 2, "name": "Cheap", "extendedData": [{"name": "Number", "value": "y"}]}]
+    rows = lambda d: {"results": [{"productId": k, "subTypeName": "Foil", "marketPrice": v} for k, v in d.items()]}
+    monkeypatch.setattr(boxwatch.store, "list_price_days", lambda c: ["2026-12-20", "2026-12-23", "2026-12-30"])
+    monkeypatch.setattr(boxwatch.store, "read_json", lambda p, d=None: rows(now) if "2026-12-30" in str(p) else rows(old) if "2026-12-23" in str(p) else
+                        {"results": [{"groupId": 5}]} if str(p).endswith("_groups.json") else {"results": cat})
+
+
+def test_market_overview_weekly_and_moves(monkeypatch):
+    _market(monkeypatch, {709842: 88, 1: 4600, 2: 5}, {709842: 110, 1: 4500, 2: 1})
+    txt, commit = boxwatch.market_message(CFG, {}, "2026-12-30", 1.0)
+    assert "weekoverzicht" in txt and "-20% week" in txt and "Jinwoo" in txt and "Cheap" not in txt and commit["overview_day"] == "2026-12-30"
+    st = {"overview_day": "2026-12-28"}
+    txt, commit = boxwatch.market_message(CFG, st, "2026-12-30", 1.0)
+    assert "prijs beweegt" in txt and "Jinwoo" not in txt
+    assert boxwatch.market_message(CFG, dict(st, **commit), "2026-12-30", 1.0) == (None, None)
+
+
+def test_slab_quota_counts_per_day_not_per_run(monkeypatch):
+    box, latest = {}, {"fx": {"usd_eur": 0.935}, "games": {}}
+    monkeypatch.setattr(boxwatch.store, "read_json", lambda p, d=None: latest if str(p).endswith("latest.json") else box.get(str(p), d))
+    monkeypatch.setattr(boxwatch.store, "write_json", lambda p, v, **k: box.__setitem__(str(p), v))
+    monkeypatch.setattr(boxwatch, "benchmarks", lambda *a: MARKS)
+    monkeypatch.setattr(boxwatch, "market_message", lambda *a: (None, None))
+    monkeypatch.setattr(boxwatch, "slab_offers", lambda *a: [{"id": f"c{i}", "price": 100.0, "name": "N", "class": "S1", "number": "1", "grader": "PSA", "grade": 10.0, "country": "US",
+                                                               "raw": 50, "self": 80, "ratio": 1.2, "url": "u", "image": None} for i in range(8)])
+    class CT: token = None
+    sent = []
+    go = lambda t: boxwatch.run("2026-12-30", ebay=Ebay([]), ct=CT(), sender=lambda x, **k: (sent.append(x), True)[1], today=t)["messages"]
+    assert [go("2026-12-30"), go("2026-12-30"), go("2026-12-31"), go("2027-01-01")] == [1, 0, 1, 0]
+
+
+def test_backfill_days_and_rows(tmp_path):
+    import datetime as dt, json
+    from tcgwatcher import backfill
+    d = backfill.days_wanted(dt.date(2026, 10, 1), dt.date(2026, 12, 30))
+    assert d[0] == "2026-12-29" and d[1] == "2026-12-28" and len(d) == len(set(d)) < 50 and min(d) >= "2026-10-01"
+    (tmp_path / "81" / "5").mkdir(parents=True)
+    (tmp_path / "81" / "5" / "prices").write_text(json.dumps({"results": [{"productId": 1, "marketPrice": 2}]}))
+    assert backfill.rows_from(tmp_path, 81, [5, 6]) == [{"productId": 1, "marketPrice": 2, "groupId": 5}]

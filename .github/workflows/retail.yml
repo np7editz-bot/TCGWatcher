@@ -2,7 +2,7 @@ name: retail
 
 on:
   schedule:
-    - cron: "23 * * * *"       # asked every hour: GitHub skips most scheduled runs (12 a day asked, ~4 came, Dec 2026)
+    - cron: "23,53 * * * *"     # asked every hour: GitHub skips most scheduled runs (12 a day asked, ~4 came, Dec 2026)
   workflow_dispatch:
 
 concurrency:
@@ -27,9 +27,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           CARDTRADER_TOKEN: ${{ secrets.CARDTRADER_TOKEN }}      # Naruto on CardTrader, every 2 hours
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}            # Solo Leveling boxes and slabs, ~12 calls a run (limit 5000 a day)
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: |
           python -m tcgwatcher news
           python -m tcgwatcher retail
+          python -m tcgwatcher boxwatch || echo "boxwatch failed"
           python -m tcgwatcher build
       - name: Commit data
         run: |
