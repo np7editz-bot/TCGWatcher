@@ -1,19 +1,5 @@
 {
  "day": "2026-12-30",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-12-30T02:12:29Z",
-   "kind": "new_listing",
-   "price": 19.99,
-   "price_obs": 1,
-   "product_kind": "other",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-30T02:12:29Z",
-   "status": "in_stock",
-   "title": "5x Naruto Mythos - Konoha Shido - 2nd Edition Booster Bundle",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/5x-naruto-konoha-shido-booster-bundle-2-edition-eng"
-  }
- ]
+ "transitions": []
 }
