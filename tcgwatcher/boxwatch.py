@@ -146,7 +146,7 @@ def slab_offers(client, cfg, cards, rate):
 
 
 def _slab_line(s):
-    v = "✅ goedkoper dan of gelijk aan zelf graden" if s["ratio"] <= 1.15 else "🟠 beperkte meerprijs" if s["ratio"] <= 1.6 else f"⛔ {s['ratio']:.1f}× zo duur als zelf graden"
+    v = "⚠️ goedkoper dan een losse kaart: controleer foto, certificaatnummer en verkoper" if s["price"] < s["raw"] else "✅ goedkoper dan of gelijk aan zelf graden" if s["ratio"] <= 1.15 else "🟠 beperkte meerprijs" if s["ratio"] <= 1.6 else f"⛔ {s['ratio']:.1f}× zo duur als zelf graden"
     return (f"<b>{html.escape(s['name'])} {({'S3': 'SR★★★', 'S2': 'SR★★', 'S1': '★'})[s['class']]}</b> {s['number']}\n"
             f"{s['grader']} {s['grade']:g} <b>€{s['price']:.0f}</b> ({s['country']}) · los €{s['raw']:.0f} + graden = €{s['self']:.0f} · {v}")
 

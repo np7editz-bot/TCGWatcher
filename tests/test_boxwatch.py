@@ -65,6 +65,7 @@ def test_slabs_from_real_titles():
              _it("Solo Leveling Union Arena Sung Jinwoo SLG-1-022 PSA 10", 60), _it("Union Arena Solo Leveling Sung Jinwoo 022 SR** PSA 9", 1500)]
     out = boxwatch.slab_offers(Ebay(items), dict(CFG, slab_queries=["q"], marketplaces=["EBAY_US"]), CARDS, 0.935)
     assert [(s["number"], s["class"], s["grade"], s["price"], s["n"]) for s in out] == [("SLG-1-022", "S2", 9.0, 1702.02, 1), ("SLG-1-048", "S1", 10.0, 231.27, 2)]
+    assert "⚠️" in boxwatch._slab_line(dict(out[0], price=1200.0))        # graded for less than a loose copy: too good to be true?
     assert "SR★★" in boxwatch._slab_line(out[0]) and "✅" not in boxwatch._slab_line(out[1])
 
 
