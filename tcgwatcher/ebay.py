@@ -53,18 +53,18 @@ class EbayClient:
         self.token = r.json()["access_token"]
         return self.token
 
-    def search(self, q, marketplace="EBAY_DE", limit=50, sleep=0.3):
+    def search(self, q, marketplace="EBAY_DE", limit=50, sleep=0.3, extra_filter=None):
         if not self.token:
             self.auth()
         r = self.s.get(f"{API}/buy/browse/v1/item_summary/search", timeout=40,
-                       params={"q": q, "limit": limit, "filter": "buyingOptions:{FIXED_PRICE}", "sort": "price"},
+                       params={"q": q, "limit": limit, "filter": "buyingOptions:{FIXED_PRICE}" + (f",{extra_filter}" if extra_filter else ""), "sort": "price"},
                        headers={"Authorization": f"Bearer {self.token}", "X-EBAY-C-MARKETPLACE-ID": marketplace,
                                 "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=NL,zip=5460"})
         self.calls += 1
         time.sleep(sleep)
         if r.status_code == 401:               # token expired mid-run
             self.auth()
-            return self.search(q, marketplace, limit, sleep)
+            return self.search(q, marketplace, limit, sleep, extra_filter)
         r.raise_for_status()
         return r.json().get("itemSummaries", []) or []
 
@@ -86,6 +86,19 @@ def _price_eur(item, fx_usd_eur):
     if cur == "GBP":
         return round(total * 1.15, 2)
     return None
+
+
+def ua_stars(title):
+    """Union Arena printings: SR, SR★, SR★★, SR★★★ (signed). Sellers write stars, asterisks, '2 star' or 'signed'."""
+    t = title or ""
+    if re.search(r"(\b3[\s-]*stars?\b|three[\s-]*star|triple[\s-]*star|signed|signature|autograph|\bauto\b)", t, re.I):
+        return 3
+    if re.search(r"(\b2[\s-]*stars?\b|two[\s-]*star|double[\s-]*star)", t, re.I):
+        return 2
+    m = re.search(r"([★☆*⭐]\s?){1,3}", t)
+    if m:
+        return min(3, len(re.findall(r"[★☆*⭐]", m.group(0))))
+    return 1 if re.search(r"(\b1[\s-]*star\b|one[\s-]*star|parallel|alt(ernate)?[\s-]*art)", t, re.I) else 0
 
 
 def variant_matches(title, variant, number=""):

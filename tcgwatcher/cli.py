@@ -98,6 +98,17 @@ def main(argv=None):
                 evaluate.evaluate(day, latest, load_alerts())
             except Exception as e:  # noqa: BLE001 — never let the evaluation stop the nightly run
                 log.error("evaluate failed: %s", e)
+            try:
+                from .boxwatch import run as boxwatch_run
+                log.info("boxwatch: %s", boxwatch_run(day, send=not a.no_send))
+                from .boxwatch import attach
+                from .config import load_games
+                for gid, g in load_games().items():
+                    if g.get("box_watch") and gid in latest["games"]:
+                        attach(latest["games"][gid], store.read_json(store.state_path("boxwatch"), {}).get(g["box_watch"]))
+                        store.write_json(LATEST, latest)
+            except Exception as e:  # noqa: BLE001
+                log.error("boxwatch failed: %s", e)
             if open_positions(day, latest, alerts, active_buy={k.split(":")[-1] for k in active if k.startswith("buy:")}):
                 from .build import paper_summary       # new positions → refresh the page's portfolio block right away
                 latest["paper"] = paper_summary(latest)
@@ -130,7 +141,7 @@ def main(argv=None):
         log.info("retail: %d rows, errors=%s, %d transitions", r["rows"], r["errors"], len(r["transitions"]))
         from .config import load_alerts
         from .build import LATEST
-        msgs = format_alerts(r["transitions"], first, muted, latest=store.read_json(LATEST, {}), buy=load_alerts().get("buy"), naruto_bands=load_alerts().get("naruto_preorder"))
+        msgs = format_alerts(r["transitions"], first, muted, latest=store.read_json(LATEST, {}), buy=load_alerts().get("buy"), naruto_bands=load_alerts().get("naruto_preorder"), box_watch=load_alerts().get("box_watch"))
         store.write_json(store.DATA / "retail" / f"{r['day']}.alerts.json",
                          {"day": r["day"], "messages": msgs, "transitions": r["transitions"]}, compact=False)
         if not a.no_send:

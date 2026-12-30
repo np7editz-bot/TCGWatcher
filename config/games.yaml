@@ -292,3 +292,42 @@ games:
     variants:                        # Bandai's usual printings; checked against the real list when it is published
       - { suffix: "(Super Alternate Art)", code: SAA }
       - { suffix: "(Alternate Art)", code: AA }
+
+  solo:                              # Union Arena, but only its Solo Leveling sets (owner 2026-12-30: English boxes and slabs)
+    name: "Solo Leveling (Union Arena)"
+    short: "Solo Leveling"
+    tcgcsv_category: 81
+    only_groups: 'SOLO LEVELING'     # category 81 holds 80+ other Union Arena titles
+    enabled: true
+    score: true
+    eu_sources: false                # English Union Arena is a US/Canada product: 0 EU box offers and 6 EU singles on CardTrader (2026-12-30)
+    box_watch: ue17bt                # boxes and slabs: boxwatch.py (config/alerts.yaml box_watch)
+    alerts: true
+    paper: false
+    group_kinds:
+      promo: '_RE$|^UEPR'
+      booster: '^UE\d{2}BT$'
+      starter: '^UE\d{2}ST$'
+    box: { packs: 16, cards_per_pack: 12, case_boxes: 16 }
+    set_overrides: {}
+    sealed:
+      case: { endswith: "Booster Box Case (First Edition)" }
+      box:  { endswith: "Booster Box (First Edition)" }       # second edition: boxwatch.py (own product id)
+      pack: { endswith: "Booster Pack (First Edition)" }
+    # Bandai publishes no odds. est per 16-pack box from documented openings of other Union Arena sets (tcgtalk.com 2026: ~6 SR per
+    # English box, ~1 parallel per box, SR** ~1 in 16 boxes, 0 SR*** in 32 boxes). Not checked for UE17BT. Action Point cards are left
+    # out: some are worth $70-250, but how many come per box is unknown.
+    classes:
+      - { id: S3, label: "SR★★★ (gesigneerd)", rule: { rarity: "SR***" }, est: 0.02, lottery: true, note: "aanname, geen in 32 boxen" }
+      - { id: S2, label: "SR★★", rule: { rarity: "SR**" }, est: 0.0625, lottery: true, note: "~1 per 16 boxen" }
+      - { id: S1, label: "Parallel ★", rule: { rarity_in: ["SR*", "R*", "U*", "C*"] }, est: 1.0, note: "~1 per box" }
+      - { id: SR, label: "Super Rare", rule: { rarity: "Super Rare" }, est: 6.0, note: "~6 per box" }
+    variants:
+      - { suffix: "(SR***)", code: S3 }
+      - { suffix: "(SR**)", code: S2 }
+      - { suffix: "(SR*)", code: S1 }
+      - { suffix: "(R*)", code: S1 }
+      - { suffix: "(U*)", code: S1 }
+      - { suffix: "(C*)", code: S1 }
+      - { suffix: "(Serial Numbered)", code: SN }
+    box_excluded_variants: [SN]

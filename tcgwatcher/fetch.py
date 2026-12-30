@@ -8,6 +8,7 @@ Rules that make the data trustworthy:
 """
 import datetime as dt
 import logging
+import re
 from .config import load_games
 from .tcgcsv import TcgCsv
 from . import store
@@ -39,6 +40,8 @@ def fetch_all(client: TcgCsv | None = None, force: bool = False) -> dict:
     for gid, g in games.items():
         cat = g["tcgcsv_category"]
         groups = client.groups(cat)
+        if g.get("only_groups"):                       # one title out of a big category (Solo Leveling in Union Arena)
+            groups = [x for x in groups if re.search(g["only_groups"], x.get("name") or "", re.I)]
         store.write_json(store.groups_path(cat), {"fetched_at": _now(), "source_last_updated": last_updated,
                                                   "category": cat, "results": groups})
         price_rows = []

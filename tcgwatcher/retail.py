@@ -24,7 +24,7 @@ log = logging.getLogger("tcgwatcher.retail")
 # Only Bandai's NARUTO CARD GAME (launch June 2027) is tracked. Naruto Mythos TCG (Cicaboom), Kayou's Heaven Scroll and
 # other licensed Naruto card lines are different games and never produce a message (owner, 2026-11-18 and 2026-11-23).
 NOT_BANDAI_NARUTO = re.compile(r"(mythos|cicaboom|kayou|heaven\s*scroll|konoha\s*shid[oō]|shinobi\s*shiren|ninja\s*card|boruto)", re.I)
-MATCH = re.compile(r"(fb\s?-?\d{2}|fs\s?-?\d{2}|sb\s?-?\d{2}|st\s?-?\d{2}|fusion[\s-]?world|dragon[\s-]?ball|naruto|riftbound|league of legends)", re.I)
+MATCH = re.compile(r"(fb\s?-?\d{2}|fs\s?-?\d{2}|sb\s?-?\d{2}|st\s?-?\d{2}|fusion[\s-]?world|dragon[\s-]?ball|naruto|riftbound|league of legends|UE17BT|union[\s-]?arena.*solo[\s-]?level|solo[\s-]?level.*union[\s-]?arena)", re.I)
 # Launch products: nothing is out before June 2027, so an orderable one is a pre-order whatever the title says.
 NARUTO_UNRELEASED = re.compile(r"(NT-?\s?01|ST-?\s?0[123]|DP-?\s?01)", re.I)
 
@@ -201,6 +201,20 @@ def shopify_naruto(http, retailer):
     return rows, None
 
 
+def shopify_solo(http, retailer):
+    """Union Arena's Solo Leveling through the same public product search."""
+    from .boxwatch import is_solo
+    origin = "{0.scheme}://{0.netloc}".format(urlparse(retailer["category"]))
+    data, _ = http.get(f"{origin}/search/suggest.json?q=union%20arena%20solo%20leveling&resources[type]=product&resources[limit]=10", json_=True)
+    rows = []
+    for p in ((((data if isinstance(data, dict) else {}).get("resources") or {}).get("results") or {}).get("products") or []):
+        title, handle = p.get("title", ""), p.get("handle")
+        if handle and is_solo(title):
+            status = "sold_out" if not p.get("available") else "preorder" if PRE.search(title + " " + " ".join(p.get("tags") or [])) else "in_stock"
+            rows.append(_row(retailer, f"{origin}/products/{handle}", title, _num(p["price"]) if p.get("price") else None, status, "shopify"))
+    return rows
+
+
 def _dutch_prices(http, retailer):
     """Shopify quotes in the visitor's country; our Action runs in the US (Team-Samuringer: €24.99 came back as 28, dollars
     without a sign, 2026-12-27). Ask for the Netherlands and verify the currency. Returns an error text or None."""
@@ -220,6 +234,7 @@ def shopify_collection(http, retailer):
     if wrong:
         return None, wrong
     rows, err = shopify_naruto(http, retailer)
+    rows += shopify_solo(http, retailer)
     if retailer.get("naruto_only"):
         return (rows, None) if rows or not err else (None, err)
     err, known = None, {r["url"] for r in rows}
@@ -264,7 +279,7 @@ def woo_store(http, retailer):
     origin = "{0.scheme}://{0.netloc}".format(urlparse(retailer["category"]))
     rows = []
     seen = set()
-    for q in ("fusion world", "dragon ball", "naruto", "riftbound"):
+    for q in ("fusion world", "dragon ball", "naruto", "riftbound", "solo leveling"):
         data, err = http.get(f"{origin}/wp-json/wc/store/v1/products?search={q.replace(' ', '%20')}&per_page=100", json_=True)
         if not isinstance(data, list):
             if err and q == "fusion world":
@@ -406,7 +421,7 @@ def update_state(rows, now, succeeded=()):
     prods = state["products"]
     seen_urls = {r["url"] for r in rows}
     for url in [u for u, p in prods.items() if p["retailer"] in succeeded and u not in seen_urls
-                and not re.search(r"naruto", p.get("title") or "", re.I)]:   # found by search: one failed search must not re-alert it
+                and not re.search(r"(naruto|solo\s*level)", p.get("title") or "", re.I)]:   # found by search: one failed search must not re-alert it
         prods.pop(url)          # listing disappeared from a shop that answered → drop (no alert; sold_out is the signal)
     transitions = []
     for r in rows:
@@ -458,6 +473,20 @@ def _normal_box(latest, gid, n=4):
     return prices[m] if len(prices) % 2 else (prices[m - 1] + prices[m]) / 2
 
 
+def _solo_message(t, kind, cheaper, latest, cfg, shop, trust_line):
+    """English Solo Leveling box at a checked shop: always a message, the verdict judges the price. Japanese boxes never."""
+    from .boxwatch import benchmarks, verdict, edition, ED_LABEL, JP as JP_SET
+    if not cfg or kind != "box" or shop.get("trust") not in ("A", "B") or shop.get("currency", "EUR") != "EUR" or JP_SET.search(t["title"]) or LANG_JP.search(t["title"]):
+        return None
+    rate = (latest.get("fx") or {}).get("usd_eur")
+    marks = benchmarks(cfg, latest.get("day") or "", rate) if rate else {}
+    ed = edition(t["title"])
+    label = "📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]]
+    return {"text": f"⚔️ SOLO LEVELING · {label}\n{html.escape(t['title'][:90])}\n<b>€{t['price']:.2f}</b> bij {t['retailer']} · {ED_LABEL[ed]}\n{verdict(t['price'], ed, marks)}\n{trust_line}\n"
+                    "<i>Controleer of het de Engelse versie (UE17BT) is.</i>",
+            "buttons": [[(f"🛒 {t['retailer']}", t["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]}
+
+
 def _naruto_digest(items):
     """Many Naruto hits in one run (a new shop, an opening wave) → one message, cheapest first."""
     lines = [f"• {html.escape(i['title'][:70])}\n  <b>€{i['price']:.2f}</b> · {i['trust'][0]} {i['shop']} · {i['verdict']}" for i in items[:12]]
@@ -465,7 +494,7 @@ def _naruto_digest(items):
             "buttons": [[(f"🛒 {i['shop']} €{i['price']:.0f}", i["url"])] for i in items[:6]]}
 
 
-def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, naruto_bands=None):
+def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, naruto_bands=None, box_watch=None):
     """Only actionable messages: a box/case that becomes buyable (in stock or pre-order) and is worth it.
 
     worth it = EV€ of hits ÷ this price ≥ buy.near, or the set is not released/scored yet (new set, Naruto).
@@ -488,6 +517,7 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
     shops = {r["id"]: r for r in load_retailers()["retailers"]}
     currency = {i: r.get("currency", "EUR") for i, r in shops.items()}
     trust = lambda i: TRUST.get((shops.get(i) or {}).get("trust"), "⚪ winkel nog niet beoordeeld")
+    from .boxwatch import is_solo
     out, naruto_items = [], []
     enabled = {r["id"] for r in load_retailers()["retailers"] if r.get("enabled", True)}
     for t in transitions:
@@ -507,6 +537,13 @@ def format_alerts(transitions, first_run, muted=(), latest=None, buy=None, narut
         becomes_buyable = t["status"] in ("in_stock", "preorder") and (t["kind"] == "new_listing" or t["kind"].endswith(f"->{t['status']}"))
         cheaper = t["kind"] == "price_drop"
         if not (becomes_buyable or cheaper):
+            continue
+        if re.search(r"solo\s*level", t.get("title") or "", re.I) and not is_solo(t["title"]):
+            continue                                   # Epoch Ascended, Mapniverse …: other Solo Leveling card lines
+        if is_solo(t.get("title")):
+            m = _solo_message(t, k, cheaper, (latest or {}), (box_watch or {}).get("ue17bt"), (shops.get(t["retailer"]) or {}), trust(t["retailer"]))
+            if m:
+                out.append(m)
             continue
         code = set_code_of(t.get("title"), t["url"])
         if code and (code in muted or code in silent):

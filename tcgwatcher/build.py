@@ -152,6 +152,9 @@ def build(day, quality=None):
             "all_sets": [{"code": c, "name": v["name"], "kind": v["kind"], "published": v["published"]} for c, v in m["sets"].items()],
             "quality": quality.get("games", {}).get(gid, {}).get("status", "unknown"),
         }
+        if g.get("box_watch"):
+            from .boxwatch import attach
+            attach(out["games"][gid], store.read_json(store.state_path("boxwatch"), {}).get(g["box_watch"]))
     out["paper"] = paper_summary(out)
     out["news"] = recent_news()
     store.write_json(LATEST, out)
