@@ -137,11 +137,11 @@ def test_rss_reports_only_new_recent_sales():
     assert "Vol.2" in m["text"] and "🎟️" in m["text"] and "2025" not in m["text"] and news.rss_watch(src, old, s, "2027-01-01") is None
 
 
-def test_going_rate_makes_a_lagging_market_price_harmless():
+def test_asking_prices_inform_but_never_make_a_box_good():
     offers = [{"edition": "second", "price": p} for p in (209, 218, 225, 230, 234, 400)]
-    marks = boxwatch.with_going(MARKS, boxwatch.going_rate(offers), CFG)
+    marks = boxwatch.with_going(MARKS, boxwatch.going_rate(offers))
     assert marks["second"]["going"] == 225 and "going" not in marks["first"]
-    assert boxwatch.verdict(180, "second", marks).startswith("✅ 20% onder") and boxwatch.verdict(209, "second", marks)[0] == "⛔"
+    assert boxwatch.verdict(180, "second", marks)[0] == "⛔" and "±€225" in boxwatch.verdict(180, "second", marks)
 
 
 def _market(monkeypatch, now, old):
@@ -154,9 +154,9 @@ def _market(monkeypatch, now, old):
 
 
 def test_market_overview_weekly_and_moves(monkeypatch):
-    _market(monkeypatch, {709842: 132, 1: 4600, 2: 5}, {709842: 110, 1: 4500, 2: 1})
+    _market(monkeypatch, {709842: 88, 1: 4600, 2: 5}, {709842: 110, 1: 4500, 2: 1})
     txt, commit = boxwatch.market_message(CFG, {}, "2026-12-30", 1.0)
-    assert "weekoverzicht" in txt and "+20%" in txt and "Jinwoo" in txt and "Cheap" not in txt and commit["overview_day"] == "2026-12-30"
+    assert "weekoverzicht" in txt and "-20% week" in txt and "Jinwoo" in txt and "Cheap" not in txt and commit["overview_day"] == "2026-12-30"
     st = {"overview_day": "2026-12-28"}
     txt, commit = boxwatch.market_message(CFG, st, "2026-12-30", 1.0)
     assert "prijs beweegt" in txt and "Jinwoo" not in txt

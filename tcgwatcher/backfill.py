@@ -43,7 +43,10 @@ def run(category, since, session=None):
         if store.prices_path(category, day).exists():
             continue
         r = s.get(URL.format(day=day), timeout=120)
-        time.sleep(1)
+        time.sleep(6)
+        if r.status_code == 429:                   # throttled: stop, do not keep knocking (28 archives in a row was the limit, 2026-12-30)
+            log.warning("%s: throttled, stopping", day)
+            break
         if r.status_code != 200:
             log.warning("%s: http %s", day, r.status_code)
             continue

@@ -226,13 +226,20 @@ def _dutch_prices(http, retailer):
             http.s.cookies.set(k, v, domain=u.netloc)
     cart, _ = http.get(f"{u.scheme}://{u.netloc}/cart.js", json_=True)
     cur = cart.get("currency") if isinstance(cart, dict) else None
-    return f"prices in {cur}, not EUR" if cur and cur != "EUR" else None
+    want = retailer.get("charges", "EUR")
+    return f"prices in {cur}, not {want}" if cur and cur != want else None
 
 
 def shopify_collection(http, retailer):
     wrong = _dutch_prices(http, retailer)
     if wrong:
         return None, wrong
+    if retailer.get("charges"):                    # EU shop that only charges its own currency (Aquitaz: SEK) → prices stored in €
+        from .fx import to_eur
+        rate = to_eur(retailer["charges"])
+        if not rate:
+            return None, f"no {retailer['charges']} rate"
+        retailer = dict(retailer, _fx=rate)
     rows, err = shopify_naruto(http, retailer)
     rows += shopify_solo(http, retailer)
     if retailer.get("naruto_only"):
@@ -366,6 +373,8 @@ def _row(retailer, url, title, price, status, source):
     mult = retailer.get("price_multiplier")          # e.g. 1.21 when a shop exposes ex-VAT prices in meta tags
     if price is not None and mult and source.startswith("generic"):
         price = round(price * mult, 2)
+    if price is not None and retailer.get("_fx"):
+        price = round(price * retailer["_fx"], 2)
     return {"retailer": retailer["id"], "country": retailer.get("country"), "url": url, "title": title,
             "price": price, "currency": retailer.get("currency", "EUR"), "status": status, "source": source,
             "kind": kind_with_price(title or "", url, price)}
@@ -481,7 +490,7 @@ def _solo_message(t, kind, cheaper, latest, cfg, shop, trust_line):
     rate = (latest.get("fx") or {}).get("usd_eur")
     marks = benchmarks(cfg, latest.get("day") or "", rate) if rate else {}
     supply = (store.read_json(store.state_path("boxwatch"), {}).get("ue17bt") or {}).get("supply") or {}
-    marks = with_going(marks, supply[max(supply)].get("going") if supply else None, cfg)
+    marks = with_going(marks, supply[max(supply)].get("going") if supply else None)
     new = bool(NEW_SET.search(t["title"]))
     ed = edition(t["title"])
     label = "📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]]

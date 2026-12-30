@@ -67,8 +67,8 @@ def benchmarks(cfg, day, rate):
 
 
 def going_rate(offers, n=5, need=4):
-    """edition → median of its cheapest offers right now, landed in NL: what a box really costs. TCGplayer's market price is built on
-    few sales here (second edition: market $110 while the cheapest offers asked $170+, 2026-12-30)."""
+    """edition → median of its cheapest offers right now, landed in NL. Shown as information only, never a reason for ✅: sellers keep
+    asking the old price while the market falls (second edition: $188 → $110 in December 2026, eBay still asked ±€220)."""
     out = {}
     for ed in ("first", "second"):
         ps = sorted(o["price"] for o in offers if o["edition"] == ed)[:n]
@@ -77,8 +77,8 @@ def going_rate(offers, n=5, need=4):
     return out
 
 
-def with_going(marks, going, cfg):
-    return {ed: dict(m, going=going[ed], below=cfg.get("below_going", 0.85)) if (going or {}).get(ed) else m for ed, m in marks.items()}
+def with_going(marks, going):
+    return {ed: dict(m, going=going[ed]) if (going or {}).get(ed) else m for ed, m in marks.items()}
 
 
 def verdict(price, ed, marks):
@@ -88,8 +88,6 @@ def verdict(price, ed, marks):
         return "⚪ geen marktprijs bekend"
     if price <= b["good"]:
         return f"✅ Goede prijs (markt VS €{b['market']}, goed t/m €{b['good']})"
-    if b.get("going") and price <= b["below"] * b["going"]:
-        return f"✅ {100 - round(100 * price / b['going'])}% onder het huidige aanbod (±€{b['going']}); marktprijs VS €{b['market']}"
     if price <= b["fair"]:
         return f"🟠 Redelijk: marktprijs plus import is ±€{b['fair']}, goed is t/m €{b['good']}"
     return f"⛔ Duur: Amerikaanse marktprijs €{b['market']}, met import ±€{b['fair']}" + (f"; andere aanbieders nu ±€{b['going']}" if b.get("going") else "")
@@ -185,19 +183,22 @@ def _slab_line(s):
             f"{s['grader']} {s['grade']:g} <b>€{s['price']:.0f}</b> ({s['country']}) · los €{s['raw']:.0f} + graden = €{s['self']:.0f} · {v}")
 
 
+def _market(cat, day):
+    return {(r["productId"], r.get("subTypeName")): r["marketPrice"] for r in store.read_json(store.prices_path(cat, day), {"results": []})["results"] if r.get("marketPrice")} if day else {}
+
+
 def movers(cfg, day, back=7):
     """Boxes and valuable cards against `back` days ago (nearest price day, at most 3 days older): [{name, usd, pct, box}], dearest first."""
     cat, d0 = cfg["category"], dt.date.fromisoformat(day)
-    old_day = next((d for d in reversed(store.list_price_days(cat)) if back <= (d0 - dt.date.fromisoformat(d)).days <= back + 3), None)
-    read = lambda d: {(r["productId"], r.get("subTypeName")): r["marketPrice"] for r in store.read_json(store.prices_path(cat, d), {"results": []})["results"] if r.get("marketPrice")}
-    now, old, boxes, out = read(day), read(old_day) if old_day else {}, set(cfg["editions"].values()), {}
+    before = lambda n, slack: next((d for d in reversed(store.list_price_days(cat)) if n <= (d0 - dt.date.fromisoformat(d)).days <= n + slack), None)
+    now, old, month, boxes, out = _market(cat, day), _market(cat, before(back, 3)), _market(cat, before(28, 7)), set(cfg["editions"].values()), {}
     for g in store.read_json(store.groups_path(cat), {"results": []})["results"]:
         for p in (store.read_json(store.catalog_path(cat, g["groupId"])) or {}).get("results", []):
             card = any(e.get("name") == "Number" and e.get("value") for e in p.get("extendedData") or [])
             for (pid, sub), usd in now.items():
                 if pid == p["productId"] and (pid in boxes or card and usd >= cfg["movers"]["min_usd"]) and usd > out.get(pid, {}).get("usd", 0):
-                    o = old.get((pid, sub))
-                    out[pid] = {"id": str(pid), "name": p["name"].replace("SOLO LEVELING - ", ""), "usd": usd, "pct": round(100 * (usd / o - 1)) if o else None, "box": pid in boxes}
+                    o, m = old.get((pid, sub)), month.get((pid, sub))
+                    out[pid] = {"id": str(pid), "name": p["name"].replace("SOLO LEVELING - ", ""), "usd": usd, "pct": round(100 * (usd / o - 1)) if o else None, "pct30": round(100 * (usd / m - 1)) if m else None, "box": pid in boxes}
     return sorted(out.values(), key=lambda m: (not m["box"], -m["usd"]))
 
 
@@ -206,7 +207,8 @@ def market_message(cfg, st, day, rate):
     if st.get("market_day") == day:
         return None, None
     rows, sup = movers(cfg, day), st.get("supply") or {}
-    line = lambda m: f"{'📦' if m['box'] else '•'} {html.escape(m['name'])} <b>€{m['usd'] * rate:.0f}</b>" + (f" ({m['pct']:+d}% in 7 dagen)" if m["pct"] is not None else "")
+    chg = lambda m: ", ".join(f"{v:+d}% {n}" for v, n in ((m["pct"], "week"), (m["pct30"], "maand")) if v is not None)
+    line = lambda m: f"{'📦' if m['box'] else '•'} {html.escape(m['name'])} <b>€{m['usd'] * rate:.0f}</b>" + (f" ({chg(m)})" if chg(m) else "")
     since = lambda k: (dt.date.fromisoformat(day) - dt.date.fromisoformat(k)).days if k else 999
     if not rows:
         return None, None
@@ -280,7 +282,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None, today=None):
         log.info("%s: benchmarks %s, %d box offers, %d slabs", name, marks, len(offers), len(slabs))
         if offers:
             going = going_rate(offers)
-            marks = with_going(marks, going, cfg)
+            marks = with_going(marks, going)
             st["supply"] = {d: v for d, v in sorted({**(st.get("supply") or {}), today: {"n": len(offers), "low": min(o["price"] for o in offers), "going": going}}.items())[-90:]}
         if offers or slabs:
             st["found"] = {"day": day, "boxes": sorted(offers, key=lambda o: o["price"])[:10], "slabs": slabs[:40]}
