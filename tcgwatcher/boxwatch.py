@@ -216,7 +216,7 @@ def market_message(cfg, st, day, rate):
         last = sup[max(sup)] if sup else {}
         old = next((sup[d] for d in sorted(sup, reverse=True) if since(d) >= 6), None)
         txt = (f"📊 <b>{cfg['short']} · weekoverzicht</b>\n" + "\n".join(line(m) for m in rows if m["box"])
-               + (f"\nAanbod Engelse boxen: {last['n']} verkopers" + (f" (vorige week {old['n']})" if old else "") + "".join(f"\nVraagprijs nu {ED_LABEL[e]}: ±€{v}" for e, v in (last.get("going") or {}).items()) if last else "")
+               + (f"\nAanbod Engelse boxen: {last['n']} aanbiedingen" + (f" (vorige week {old['n']})" if old else "") + "".join(f"\nVraagprijs nu {ED_LABEL[e]}: ±€{v}" for e, v in (last.get("going") or {}).items()) if last else "")
                + "\n\n<b>Duurste kaarten</b>\n" + "\n".join(line(m) for m in [m for m in rows if not m["box"]][:10]) + "\n<i>Amerikaanse marktprijs, ongegradeerd.</i>")
         return txt, {"market_day": day, "overview_day": day}
     said = st.get("moved") or {}
