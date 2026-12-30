@@ -475,15 +475,16 @@ def _normal_box(latest, gid, n=4):
 
 def _solo_message(t, kind, cheaper, latest, cfg, shop, trust_line):
     """English Solo Leveling box at a checked shop: always a message, the verdict judges the price. Japanese boxes never."""
-    from .boxwatch import benchmarks, verdict, edition, ED_LABEL, JP as JP_SET
+    from .boxwatch import benchmarks, verdict, edition, ED_LABEL, NEW_SET, JP as JP_SET
     if not cfg or kind != "box" or shop.get("trust") not in ("A", "B") or shop.get("currency", "EUR") != "EUR" or JP_SET.search(t["title"]) or LANG_JP.search(t["title"]):
         return None
     rate = (latest.get("fx") or {}).get("usd_eur")
     marks = benchmarks(cfg, latest.get("day") or "", rate) if rate else {}
+    new = bool(NEW_SET.search(t["title"]))
     ed = edition(t["title"])
     label = "📉 GOEDKOPER" if cheaper else {"preorder": "🟡 PRE-ORDER OPEN", "in_stock": "✅ OP VOORRAAD"}[t["status"]]
-    return {"text": f"⚔️ SOLO LEVELING · {label}\n{html.escape(t['title'][:90])}\n<b>€{t['price']:.2f}</b> bij {t['retailer']} · {ED_LABEL[ed]}\n{verdict(t['price'], ed, marks)}\n{trust_line}\n"
-                    "<i>Controleer of het de Engelse versie (UE17BT) is.</i>",
+    return {"text": f"⚔️ SOLO LEVELING · {label}\n{html.escape(t['title'][:90])}\n<b>€{t['price']:.2f}</b> bij {t['retailer']} · {'nieuwe set' if new else ED_LABEL[ed]}\n{'🆕 Nieuwe set: nog geen marktprijs (UE17BT kostte bij Bandai zelf $79,84)' if new else verdict(t['price'], ed, marks)}\n{trust_line}\n"
+                    "<i>Controleer of het de Engelse versie is.</i>",
             "buttons": [[(f"🛒 {t['retailer']}", t["url"]), ("📊 Radar", "https://np7editz-bot.github.io/TCGWatcher/")]]}
 
 

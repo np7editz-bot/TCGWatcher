@@ -125,7 +125,47 @@ sources:
     url: https://www.unionarena-tcg.com/na/news/
     base: https://www.unionarena-tcg.com
     parser: watch
-    keywords: '(SOLO LEVELING|UE17BT|reprint|second edition)'
+    keywords: '(SOLO LEVELING|UE17BT|reprint|second edition|premium bandai|lottery)'
+  - id: watch_solo_products
+    game: solo
+    name: "Union Arena (EN) — nieuw Solo Leveling-product op de productpagina"
+    url: https://www.unionarena-tcg.com/na/products/
+    base: https://www.unionarena-tcg.com
+    parser: watch
+    with_links: true
+    keywords: '(solo leveling|slg)'
+  - id: watch_solo_ue17bt
+    game: solo
+    name: "UE17BT-productpagina (herdruk, verkoop, loting)"
+    url: https://www.unionarena-tcg.com/na/products/boosters/slg-1.php
+    base: https://www.unionarena-tcg.com
+    parser: watch
+    with_links: true
+    keywords: '(edition|reprint|premium|p-bandai|lottery|pre-?order|release date|msrp|vol)'
+  - id: watch_solo_events
+    game: solo
+    name: "Union Arena (EN) — events rond Solo Leveling"
+    url: https://www.unionarena-tcg.com/na/events/
+    base: https://www.unionarena-tcg.com
+    parser: watch
+    with_links: true
+    keywords: '(solo leveling|slg)'
+  - id: watch_ua_retailers
+    game: solo
+    name: "Union Arena voor winkels — distributeurs en regio (nu alleen Noord-Amerika)"
+    url: https://www.unionarena-tcg.com/na/retailers/
+    base: https://www.unionarena-tcg.com
+    parser: watch
+    keywords: '(only available|north america|europe|distribut|asmodee|blackfire|netherlands|germany)'
+  # Bandai sold UE17BT itself on Premium Bandai USA ($79.84 a box: pre-order 8 Apr, lottery 16-22 Apr, second edition 14-22 May 2026).
+  # That site shows a bot check and X has no open feed, so neither is read; news coverage is the substitute.
+  - id: rss_solo_sales
+    game: solo
+    name: "Solo Leveling TCG — verkoop, loting, herdruk en nieuwe sets in het nieuws"
+    url: 'https://news.google.com/rss/search?q=%22Solo+Leveling%22+%22Union+Arena%22&hl=en-US&gl=US&ceid=US:en'
+    base: https://news.google.com
+    parser: rss
+    keywords: '(solo leveling|union arena).*(lottery|pre-?order|restock|reprint|edition|vol\.?\s?[2-9]|new set|booster|premium bandai|release)|(lottery|pre-?order|restock|reprint|new set).*(solo leveling|union arena)'
 # Socials: YouTube is the one channel with a stable feed (no API key). `url` is the channel page; the channel id is read
 # from it. X/Instagram/TikTok have no open feed — not watched. Fill in the handles and set enabled: true.
   - id: yt_naruto
