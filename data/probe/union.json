@@ -1,3737 +1,279 @@
 {
  "boxwatch": {
-  "tries": {
-   "EBAY_DE|None|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_DE|None|Union Arena Solo Leveling": [
-    50,
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.00",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-008 SR Esil JP",
-     "1.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-051 SR Eri Mizuki JP",
-     "1.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-044 SR Aoi Mizushino JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-003 SR Rin Asahina JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-064 SR Choi Jong-In Shin Mogami JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-AP09 AP karte Near Mint",
-     "5.95",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-AP10 AP karte  Near Mint",
-     "5.95",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-021 SR Sung Jinwoo JP",
-     "7.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UA51BT/SLG-1-049 SR",
-     "7.50",
-     "EUR",
-     "BE",
-     "3.00",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - Sung Jin Woo SR -UA51BT/SLG-1-049 JP",
-     "4.99",
-     "EUR",
-     "DE",
-     "5.50",
-     "99.7"
-    ],
-    [
-     "Union Arena - Solo Leveling - Sung Jin Woo SR -UA51BT/SLG-1-048 jp",
-     "4.99",
-     "EUR",
-     "DE",
-     "5.50",
-     "99.7"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP09 action point card Egrid Bell AP",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP12 Action Point AP Japanese",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP10 Action Point Shirakawa Ootora AP",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP08 Action Point Kousaka Shizuku Mog",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "​Union Arena Action Point Solo Leveling Han Song-Yi Jin-Ah Mizushino AP12 Mint",
-     "3.90",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "​Union Arena Action Point Solo Leveling Sung Jin-Woo Yoo Jinho AP07 Mint",
-     "3.99",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UAPR/SLG-1-030 Shadow Soldier C",
-     "6.00",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UA51BT ALL CARDS CARD LIST JAP PREORDER",
-     "1.00",
-     "EUR",
-     "IT",
-     "13.00",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-021 SR Sung Jinwoo Japanisch ",
-     "7.90",
-     "EUR",
-     "DE",
-     "7.35",
-     "100.0"
-    ],
-    [
-     "Aoi Mizushino SR COLOR UA18BT/SLG-1-044 Green Union Arena Solo Leveling Mint",
-     "4.50",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "Esil SR UA18BT/SLG-1-008 Purple Union Arena Solo Leveling Mint",
-     "4.50",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-003 SR ☆ Song-Yi Han",
-     "12.99",
-     "EUR",
-     "DE",
-     "1.80",
-     "100.0"
-    ],
-    [
-     "Cha Hae-In SR UA18BT/SLG-1-058 SR Green Union Arena Solo Leveling Mint",
-     "4.90",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ]
-   ],
-   "EBAY_DE|None|Union Arena Solo Leveling UE17BT booster box": [
-    0
-   ],
-   "EBAY_DE|None|Union Arena Sung Jinwoo PSA 10": [
-    1,
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "138.41",
-     "EUR",
-     "GB",
-     "21.10",
-     "100.0"
-    ]
-   ],
-   "EBAY_DE|deliveryCountry:NL|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_DE|deliveryCountry:NL|Union Arena Solo Leveling": [
-    50,
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.00",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-008 SR Esil JP",
-     "1.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-051 SR Eri Mizuki JP",
-     "1.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-044 SR Aoi Mizushino JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-003 SR Rin Asahina JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-064 SR Choi Jong-In Shin Mogami JP",
-     "2.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-AP09 AP karte Near Mint",
-     "5.95",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-AP10 AP karte  Near Mint",
-     "5.95",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-021 SR Sung Jinwoo JP",
-     "7.99",
-     "EUR",
-     "DE",
-     "1.99",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UA51BT/SLG-1-049 SR",
-     "7.50",
-     "EUR",
-     "BE",
-     "3.00",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - Sung Jin Woo SR -UA51BT/SLG-1-049 JP",
-     "4.99",
-     "EUR",
-     "DE",
-     "5.50",
-     "99.7"
-    ],
-    [
-     "Union Arena - Solo Leveling - Sung Jin Woo SR -UA51BT/SLG-1-048 jp",
-     "4.99",
-     "EUR",
-     "DE",
-     "5.50",
-     "99.7"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP09 action point card Egrid Bell AP",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP12 Action Point AP Japanese",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP10 Action Point Shirakawa Ootora AP",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UA51BT/SLG-1-AP08 Action Point Kousaka Shizuku Mog",
-     "3.50",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "​Union Arena Action Point Solo Leveling Han Song-Yi Jin-Ah Mizushino AP12 Mint",
-     "3.90",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "​Union Arena Action Point Solo Leveling Sung Jin-Woo Yoo Jinho AP07 Mint",
-     "3.99",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "[Union Arena] [Solo Leveling] UAPR/SLG-1-030 Shadow Soldier C",
-     "6.00",
-     "EUR",
-     "FR",
-     "7.99",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UA51BT ALL CARDS CARD LIST JAP PREORDER",
-     "1.00",
-     "EUR",
-     "IT",
-     "13.00",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-021 SR Sung Jinwoo Japanisch ",
-     "7.90",
-     "EUR",
-     "DE",
-     "7.35",
-     "100.0"
-    ],
-    [
-     "Aoi Mizushino SR COLOR UA18BT/SLG-1-044 Green Union Arena Solo Leveling Mint",
-     "4.50",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "Esil SR UA18BT/SLG-1-008 Purple Union Arena Solo Leveling Mint",
-     "4.50",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling UA51BT/SLG-1-003 SR ☆ Song-Yi Han",
-     "12.99",
-     "EUR",
-     "DE",
-     "1.80",
-     "100.0"
-    ],
-    [
-     "Cha Hae-In SR UA18BT/SLG-1-058 SR Green Union Arena Solo Leveling Mint",
-     "4.90",
-     "EUR",
-     "IT",
-     "9.99",
-     "0.0"
-    ]
-   ],
-   "EBAY_DE|deliveryCountry:NL|Union Arena Solo Leveling UE17BT booster box": [
-    0
-   ],
-   "EBAY_DE|deliveryCountry:NL|Union Arena Sung Jinwoo PSA 10": [
-    1,
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "138.41",
-     "EUR",
-     "GB",
-     "21.10",
-     "100.0"
-    ]
-   ],
-   "EBAY_GB|None|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_GB|None|Union Arena Solo Leveling": [
-    50,
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.32",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.43",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Demon's Castle UE17BT/SLG-1-034 C Purple Site Card NM",
-     "1.43",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ]
-   ],
-   "EBAY_GB|None|Union Arena Solo Leveling UE17BT booster box": [
-    1,
-    [
-     "Union Arena Solo Leveling 2nd Ed English Booster Box UE17BT",
-     "312.70",
-     "GBP",
-     "GB",
-     null,
-     "100.0"
-    ]
-   ],
-   "EBAY_GB|None|Union Arena Sung Jinwoo PSA 10": [
-    47,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "85.54",
-     "GBP",
-     "US",
-     "23.55",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "95.04",
-     "GBP",
-     "US",
-     "19.65",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "120.09",
-     "GBP",
-     "GB",
-     "17.61",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "114.05",
-     "GBP",
-     "US",
-     "24.18",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "125.69",
-     "GBP",
-     "US",
-     "12.68",
-     "99.6"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "179.36",
-     "GBP",
-     "JP",
-     "6.28",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "199.03",
-     "GBP",
-     "JP",
-     "7.86",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "188.15",
-     "GBP",
-     "US",
-     "21.81",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "202.34",
-     "GBP",
-     "JP",
-     "7.86",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "209.10",
-     "GBP",
-     "US",
-     "22.63",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "261.38",
-     "GBP",
-     "US",
-     "17.74",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "256.63",
-     "GBP",
-     "US",
-     "23.32",
-     "99.9"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo 046 Release Event PSA 10",
-     "281.30",
-     "GBP",
-     "US",
-     "23.85",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Action Point Jinwoo Sung UEPB/SLG-AP01 PSA 10",
-     "284.20",
-     "GBP",
-     "US",
-     "24.54",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Action Point Jinwoo Sung UEPB/SLG-AP01 PSA 10",
-     "312.72",
-     "GBP",
-     "US",
-     "25.17",
-     "100.0"
-    ]
-   ],
-   "EBAY_GB|deliveryCountry:NL|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_GB|deliveryCountry:NL|Union Arena Solo Leveling": [
-    50,
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.23",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.32",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.41",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.43",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Demon's Castle UE17BT/SLG-1-034 C Purple Site Card NM",
-     "1.43",
-     "GBP",
-     "US",
-     "1.90",
-     "99.8"
-    ]
-   ],
-   "EBAY_GB|deliveryCountry:NL|Union Arena Solo Leveling UE17BT booster box": [
-    1,
-    [
-     "Union Arena Solo Leveling 2nd Ed English Booster Box UE17BT",
-     "312.70",
-     "GBP",
-     "GB",
-     null,
-     "100.0"
-    ]
-   ],
-   "EBAY_GB|deliveryCountry:NL|Union Arena Sung Jinwoo PSA 10": [
-    47,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "85.54",
-     "GBP",
-     "US",
-     "23.55",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "95.04",
-     "GBP",
-     "US",
-     "19.65",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "120.09",
-     "GBP",
-     "GB",
-     "17.61",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "114.05",
-     "GBP",
-     "US",
-     "24.18",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "142.90",
-     "GBP",
-     "US",
-     "20.82",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "125.69",
-     "GBP",
-     "US",
-     "12.68",
-     "99.6"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "179.36",
-     "GBP",
-     "JP",
-     "6.28",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "190.10",
-     "GBP",
-     "US",
-     "16.17",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "199.03",
-     "GBP",
-     "JP",
-     "7.86",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "188.15",
-     "GBP",
-     "US",
-     "21.81",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "202.34",
-     "GBP",
-     "JP",
-     "7.86",
-     "99.1"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "209.10",
-     "GBP",
-     "US",
-     "22.63",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "242.37",
-     "GBP",
-     "US",
-     "25.26",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "261.38",
-     "GBP",
-     "US",
-     "17.74",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "256.63",
-     "GBP",
-     "US",
-     "23.32",
-     "99.9"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo 046 Release Event PSA 10",
-     "281.30",
-     "GBP",
-     "US",
-     "23.85",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Action Point Jinwoo Sung UEPB/SLG-AP01 PSA 10",
-     "284.20",
-     "GBP",
-     "US",
-     "24.54",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Action Point Jinwoo Sung UEPB/SLG-AP01 PSA 10",
-     "312.72",
-     "GBP",
-     "US",
-     "25.17",
-     "100.0"
-    ]
-   ],
-   "EBAY_NL|None|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_NL|None|Union Arena Solo Leveling": [
-    50,
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.00",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.58",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.71",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ]
-   ],
-   "EBAY_NL|None|Union Arena Solo Leveling UE17BT booster box": [
-    29,
-    [
-     "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
-     "169.39",
-     "EUR",
-     "US",
-     "16.88",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "159.98",
-     "EUR",
-     "US",
-     "30.31",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "169.40",
-     "EUR",
-     "US",
-     "26.06",
-     "95.2"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling Booster Box Second Edition English UE17BT",
-     "169.39",
-     "EUR",
-     "US",
-     "33.00",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "178.81",
-     "EUR",
-     "US",
-     "24.48",
-     "100.0"
-    ],
-    [
-     "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
-     "183.51",
-     "EUR",
-     "US",
-     "30.20",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
-     "150.57",
-     "EUR",
-     "US",
-     "26.23",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "169.40",
-     "EUR",
-     "US",
-     "44.57",
-     "100.0"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling UE17BT Booster Box English 2nd Ed 192 9+",
-     "188.22",
-     "EUR",
-     "US",
-     "26.47",
-     "94.1"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "188.22",
-     "EUR",
-     "US",
-     "27.06",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "188.22",
-     "EUR",
-     "US",
-     "32.99",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Second Edition English Booster Box UE17BT",
-     "150.57",
-     "EUR",
-     "US",
-     "32.29",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "202.32",
-     "EUR",
-     "US",
-     "25.59",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "206.57",
-     "EUR",
-     "US",
-     "25.84",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition) English Series",
-     "186.03",
-     "EUR",
-     "CA",
-     "56.40",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs ",
-     "225.85",
-     "EUR",
-     "US",
-     "26.26",
-     "99.5"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT BOOSTER BOX Factory Sealed 16 Packs English",
-     "235.27",
-     "EUR",
-     "US",
-     "27.50",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English 1st Edition Factory Sealed Booster Box",
-     "282.32",
-     "EUR",
-     "US",
-     "21.07",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "282.28",
-     "EUR",
-     "US",
-     "33.24",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "282.28",
-     "EUR",
-     "US",
-     "37.23",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box",
-     "291.74",
-     "EUR",
-     "US",
-     "29.32",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "300.42",
-     "EUR",
-     "CA",
-     "36.94",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Booster Box First Edition UE17BT English Sealed",
-     "301.15",
-     "EUR",
-     "US",
-     "39.16",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "315.26",
-     "EUR",
-     "US",
-     "30.82",
-     "100.0"
-    ],
-    [
-     "Union Arena TCG Solo Leveling Booster Box UE17BT 16 Packs  English",
-     "329.38",
-     "EUR",
-     "US",
-     "19.11",
-     "99.9"
-    ]
-   ],
-   "EBAY_NL|None|Union Arena Sung Jinwoo PSA 10": [
-    49,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "102.48",
-     "EUR",
-     "US",
-     "28.21",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "113.86",
-     "EUR",
-     "US",
-     "23.55",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "138.41",
-     "EUR",
-     "GB",
-     "21.10",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "136.64",
-     "EUR",
-     "US",
-     "28.97",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "150.57",
-     "EUR",
-     "US",
-     "15.19",
-     "99.6"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "186.28",
-     "EUR",
-     "US",
-     "21.60",
-     "100.0"
-    ],
-    [
-     "PSA 10 Union Arena Sung Jinwoo Solo Leveling Action Point AP01 Japanese 2026",
-     "204.22",
-     "EUR",
-     "JP",
-     "5.65",
-     "99.6"
-    ],
-    [
-     "PSA 10 Sung Jinwoo AP01 Solo Leveling Union Arena Japanese Collectible 13+",
-     "217.01",
-     "EUR",
-     "JP",
-     "0.00",
-     "99.2"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "214.87",
-     "EUR",
-     "JP",
-     "7.53",
-     "100.0"
-    ],
-    [
-     "PSA10 Sung Jinwoo Solo Leveling Union Arena AP01 Action Point Star Japanese",
-     "227.74",
-     "EUR",
-     "JP",
-     "0.00",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "207.03",
-     "EUR",
-     "US",
-     "22.41",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "238.44",
-     "EUR",
-     "JP",
-     "9.41",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "242.41",
-     "EUR",
-     "JP",
-     "9.41",
-     "99.2"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "258.79",
-     "EUR",
-     "US",
-     "17.56",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "254.08",
-     "EUR",
-     "US",
-     "23.09",
-     "99.9"
-    ]
-   ],
-   "EBAY_NL|deliveryCountry:NL|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_NL|deliveryCountry:NL|Union Arena Solo Leveling": [
-    50,
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.00",
-     "EUR",
-     "DE",
-     "2.20",
-     "99.8"
-    ],
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.48",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.58",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.69",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.71",
-     "EUR",
-     "US",
-     "2.28",
-     "99.8"
-    ]
-   ],
-   "EBAY_NL|deliveryCountry:NL|Union Arena Solo Leveling UE17BT booster box": [
-    29,
-    [
-     "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
-     "169.39",
-     "EUR",
-     "US",
-     "16.88",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "159.98",
-     "EUR",
-     "US",
-     "30.31",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "169.40",
-     "EUR",
-     "US",
-     "26.06",
-     "95.2"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling Booster Box Second Edition English UE17BT",
-     "169.39",
-     "EUR",
-     "US",
-     "33.00",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "178.81",
-     "EUR",
-     "US",
-     "24.48",
-     "100.0"
-    ],
-    [
-     "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
-     "183.51",
-     "EUR",
-     "US",
-     "30.20",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
-     "150.57",
-     "EUR",
-     "US",
-     "26.23",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "169.40",
-     "EUR",
-     "US",
-     "44.57",
-     "100.0"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling UE17BT Booster Box English 2nd Ed 192 9+",
-     "188.22",
-     "EUR",
-     "US",
-     "26.47",
-     "94.1"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "188.22",
-     "EUR",
-     "US",
-     "27.06",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "188.22",
-     "EUR",
-     "US",
-     "32.99",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Second Edition English Booster Box UE17BT",
-     "150.57",
-     "EUR",
-     "US",
-     "32.29",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "202.32",
-     "EUR",
-     "US",
-     "25.59",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "206.57",
-     "EUR",
-     "US",
-     "25.84",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition) English Series",
-     "186.03",
-     "EUR",
-     "CA",
-     "56.40",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs ",
-     "225.85",
-     "EUR",
-     "US",
-     "26.26",
-     "99.5"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT BOOSTER BOX Factory Sealed 16 Packs English",
-     "235.27",
-     "EUR",
-     "US",
-     "27.50",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English 1st Edition Factory Sealed Booster Box",
-     "282.32",
-     "EUR",
-     "US",
-     "21.07",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "282.28",
-     "EUR",
-     "US",
-     "33.24",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "282.28",
-     "EUR",
-     "US",
-     "37.23",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box",
-     "291.74",
-     "EUR",
-     "US",
-     "29.32",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "300.42",
-     "EUR",
-     "CA",
-     "36.94",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Booster Box First Edition UE17BT English Sealed",
-     "301.15",
-     "EUR",
-     "US",
-     "39.16",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "315.26",
-     "EUR",
-     "US",
-     "30.82",
-     "100.0"
-    ],
-    [
-     "Union Arena TCG Solo Leveling Booster Box UE17BT 16 Packs  English",
-     "329.38",
-     "EUR",
-     "US",
-     "19.11",
-     "99.9"
-    ]
-   ],
-   "EBAY_NL|deliveryCountry:NL|Union Arena Sung Jinwoo PSA 10": [
-    49,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "102.48",
-     "EUR",
-     "US",
-     "28.21",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "113.86",
-     "EUR",
-     "US",
-     "23.55",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "138.41",
-     "EUR",
-     "GB",
-     "21.10",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "136.64",
-     "EUR",
-     "US",
-     "28.97",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "171.19",
-     "EUR",
-     "US",
-     "24.94",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "150.57",
-     "EUR",
-     "US",
-     "15.19",
-     "99.6"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "188.22",
-     "EUR",
-     "US",
-     "16.02",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "186.28",
-     "EUR",
-     "US",
-     "21.60",
-     "100.0"
-    ],
-    [
-     "PSA 10 Union Arena Sung Jinwoo Solo Leveling Action Point AP01 Japanese 2026",
-     "204.22",
-     "EUR",
-     "JP",
-     "5.65",
-     "99.6"
-    ],
-    [
-     "PSA 10 Sung Jinwoo AP01 Solo Leveling Union Arena Japanese Collectible 13+",
-     "217.01",
-     "EUR",
-     "JP",
-     "0.00",
-     "99.2"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "214.87",
-     "EUR",
-     "JP",
-     "7.53",
-     "100.0"
-    ],
-    [
-     "PSA10 Sung Jinwoo Solo Leveling Union Arena AP01 Action Point Star Japanese",
-     "227.74",
-     "EUR",
-     "JP",
-     "0.00",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "207.03",
-     "EUR",
-     "US",
-     "22.41",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "238.44",
-     "EUR",
-     "JP",
-     "9.41",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "242.41",
-     "EUR",
-     "JP",
-     "9.41",
-     "99.2"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "239.97",
-     "EUR",
-     "US",
-     "25.00",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "258.79",
-     "EUR",
-     "US",
-     "17.56",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "254.08",
-     "EUR",
-     "US",
-     "23.09",
-     "99.9"
-    ]
-   ],
-   "EBAY_US|None|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_US|None|Union Arena Solo Leveling": [
-    50,
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.39",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.06",
-     "USD",
-     "DE",
-     "2.34",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.50",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ]
-   ],
-   "EBAY_US|None|Union Arena Solo Leveling UE17BT booster box": [
-    36,
-    [
-     "8x Solo Leveling Sleeved Booster Packs Bandai Union Arena English Sealed UE17BT",
-     "120.00",
-     "USD",
-     "US",
-     "18.45",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
-     "160.00",
-     "USD",
-     "US",
-     "27.87",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Second Edition English Booster Box UE17BT",
-     "160.00",
-     "USD",
-     "US",
-     "34.31",
-     "100.0"
-    ],
-    [
-     "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
-     "179.99",
-     "USD",
-     "US",
-     "17.94",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "170.00",
-     "USD",
-     "US",
-     "32.21",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "180.00",
-     "USD",
-     "US",
-     "27.69",
-     "95.2"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling Booster Box Second Edition English UE17BT",
-     "179.99",
-     "USD",
-     "US",
-     "35.07",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "190.00",
-     "USD",
-     "US",
-     "26.01",
-     "100.0"
-    ],
-    [
-     "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
-     "195.00",
-     "USD",
-     "US",
-     "32.09",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "180.00",
-     "USD",
-     "US",
-     "47.36",
-     "100.0"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling UE17BT Booster Box English 2nd Ed 192 9+",
-     "200.00",
-     "USD",
-     "US",
-     "28.13",
-     "94.1"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "200.00",
-     "USD",
-     "US",
-     "28.75",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "200.00",
-     "USD",
-     "US",
-     "35.05",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "214.99",
-     "USD",
-     "US",
-     "27.19",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "219.50",
-     "USD",
-     "US",
-     "27.46",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition) English Series",
-     "197.68",
-     "USD",
-     "CA",
-     "59.93",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs ",
-     "239.99",
-     "USD",
-     "US",
-     "27.90",
-     "99.5"
-    ],
-    [
-     "Union Arena: SOLO LEVELING Booster Display [UE17BT]",
-     "249.00",
-     "USD",
-     "US",
-     "29.48",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT BOOSTER BOX Factory Sealed 16 Packs English",
-     "250.00",
-     "USD",
-     "US",
-     "29.22",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition)",
-     "262.28",
-     "USD",
-     "CA",
-     "24.28",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English 1st Edition Factory Sealed Booster Box",
-     "299.99",
-     "USD",
-     "US",
-     "22.39",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "299.95",
-     "USD",
-     "US",
-     "35.32",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "299.95",
-     "USD",
-     "US",
-     "39.56",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box",
-     "310.00",
-     "USD",
-     "US",
-     "31.16",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "319.22",
-     "USD",
-     "CA",
-     "39.25",
-     "100.0"
-    ]
-   ],
-   "EBAY_US|None|Union Arena Sung Jinwoo PSA 10": [
-    50,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "89.99",
-     "USD",
-     "US",
-     "24.78",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "99.99",
-     "USD",
-     "US",
-     "20.68",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "121.55",
-     "USD",
-     "GB",
-     "18.52",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "119.99",
-     "USD",
-     "US",
-     "25.44",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "160.00",
-     "USD",
-     "US",
-     "16.14",
-     "99.6"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "197.94",
-     "USD",
-     "US",
-     "22.95",
-     "100.0"
-    ],
-    [
-     "PSA 10 Union Arena Sung Jinwoo Solo Leveling Action Point AP01 Japanese 2026",
-     "217.00",
-     "USD",
-     "JP",
-     "6.00",
-     "99.6"
-    ],
-    [
-     "PSA 10 Sung Jinwoo AP01 Solo Leveling Union Arena Japanese Collectible 13+",
-     "230.59",
-     "USD",
-     "JP",
-     "0.00",
-     "99.2"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "228.32",
-     "USD",
-     "JP",
-     "8.00",
-     "100.0"
-    ],
-    [
-     "PSA10 Sung Jinwoo Solo Leveling Union Arena AP01 Action Point Star Japanese",
-     "242.00",
-     "USD",
-     "JP",
-     "0.00",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "219.99",
-     "USD",
-     "US",
-     "23.81",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "253.37",
-     "USD",
-     "JP",
-     "10.00",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "257.58",
-     "USD",
-     "JP",
-     "10.00",
-     "99.2"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "274.99",
-     "USD",
-     "US",
-     "18.66",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "269.99",
-     "USD",
-     "US",
-     "24.54",
-     "99.9"
-    ]
-   ],
-   "EBAY_US|deliveryCountry:NL|Sung Jinwoo SLG-1-022 PSA": [
-    0
-   ],
-   "EBAY_US|deliveryCountry:NL|Union Arena Solo Leveling": [
-    50,
-    [
-     "SUNG JINWOO 015 C Common - Solo Leveling Union Arena TCG - SHIPS FAST!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kang Taeshik 068 C - Union Arena Solo Leveling TCG - Purple Character NM/M",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Potion Solo Leveling Union Arena UE17BT/SLV-1-089 U Jinwoo Event Card TCG NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Park Kyunghye UA17BT/SLG-1-014 C NM Common Card!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "IZAWA IPPEI Solo Leveling Union Arena UA03BT/SLV-1-066 Common - FAST SHIPPING!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena LEE JOOHEE #036 Purple Event Card TCG - Fast Shipping",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Han Song-yi Solo Leveling Union Arena UE17BT/SLV-1-039 Common Purple Card NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Song Chiyul UE17BT/SLG-1-042 C Solo Leveling Union Arena TCG - Common NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Hoshino Minoru Union Arena Card UE17BT/SLG-1-074 U",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Go Gunhee UE17BT/SLG-1-012 U Purple Character Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Kumamoto Atsushi 065U Union Arena Solo Leveling Trading Card",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Tawata Kanae Green Foil SR UE17BT/SLG-1-061 NM Rare!",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Solo Leveling Union Arena Esil Card #081 C | Purple Common Demon Princess | NM",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Ma Dongwook 060 C Solo Leveling Union Arena TCG Fourth Jeju Island Raid Common",
-     "1.30",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling THE DANCER UE17BT/SLG-1-080 C Cha Hae-In Art NM",
-     "1.39",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "UNION ARENA Solo Leveling  UA51BT/SLG-1-031 U Near Mint",
-     "1.06",
-     "USD",
-     "DE",
-     "2.34",
-     "99.8"
-    ],
-    [
-     "Solo Leveling TANK UA17BT/SLG-1-032 U Union Arena Shadow Army Purple NM",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinah UE17BT/SLG-1-043 Common Green Character Car",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Fujishima Tatsumi UE17BT/SLG-1-070 C Solo Leveling Union Arena TCG - NM/M Green",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Lee Joohee Union Arena Solo Leveling UE17BT/SLG-1-050 C Common TCG NM/M Card",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Cha Hae-In Solo Leveling Union Arena UE17BT/SLG-1-056 U | NM |",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Choi Jong-in UE17BT/SLG-1-063 U Uncommon Green Card NM",
-     "1.49",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ],
-    [
-     "Tanaka Kenzo UE17BT/SLG-1-069 C Union Arena Solo Leveling Card TCG Green Charact",
-     "1.50",
-     "USD",
-     "US",
-     "2.00",
-     "99.8"
-    ]
-   ],
-   "EBAY_US|deliveryCountry:NL|Union Arena Solo Leveling UE17BT booster box": [
-    36,
-    [
-     "8x Solo Leveling Sleeved Booster Packs Bandai Union Arena English Sealed UE17BT",
-     "120.00",
-     "USD",
-     "US",
-     "18.45",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
-     "160.00",
-     "USD",
-     "US",
-     "27.87",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Solo Leveling Second Edition English Booster Box UE17BT",
-     "160.00",
-     "USD",
-     "US",
-     "34.31",
-     "100.0"
-    ],
-    [
-     "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
-     "179.99",
-     "USD",
-     "US",
-     "17.94",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "170.00",
-     "USD",
-     "US",
-     "32.21",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "180.00",
-     "USD",
-     "US",
-     "27.69",
-     "95.2"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling Booster Box Second Edition English UE17BT",
-     "179.99",
-     "USD",
-     "US",
-     "35.07",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "190.00",
-     "USD",
-     "US",
-     "26.01",
-     "100.0"
-    ],
-    [
-     "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
-     "195.00",
-     "USD",
-     "US",
-     "32.09",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "180.00",
-     "USD",
-     "US",
-     "47.36",
-     "100.0"
-    ],
-    [
-     "Bandai Namco Union Arena Solo Leveling UE17BT Booster Box English 2nd Ed 192 9+",
-     "200.00",
-     "USD",
-     "US",
-     "28.13",
-     "94.1"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "200.00",
-     "USD",
-     "US",
-     "28.75",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "200.00",
-     "USD",
-     "US",
-     "35.05",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "214.99",
-     "USD",
-     "US",
-     "27.19",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
-     "219.50",
-     "USD",
-     "US",
-     "27.46",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition) English Series",
-     "197.68",
-     "USD",
-     "CA",
-     "59.93",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs ",
-     "239.99",
-     "USD",
-     "US",
-     "27.90",
-     "99.5"
-    ],
-    [
-     "Union Arena: SOLO LEVELING Booster Display [UE17BT]",
-     "249.00",
-     "USD",
-     "US",
-     "29.48",
-     "99.8"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT BOOSTER BOX Factory Sealed 16 Packs English",
-     "250.00",
-     "USD",
-     "US",
-     "29.22",
-     "100.0"
-    ],
-    [
-     "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition)",
-     "262.28",
-     "USD",
-     "CA",
-     "24.28",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English 1st Edition Factory Sealed Booster Box",
-     "299.99",
-     "USD",
-     "US",
-     "22.39",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "299.95",
-     "USD",
-     "US",
-     "35.32",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
-     "299.95",
-     "USD",
-     "US",
-     "39.56",
-     "100.0"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box",
-     "310.00",
-     "USD",
-     "US",
-     "31.16",
-     "99.1"
-    ],
-    [
-     "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
-     "319.22",
-     "USD",
-     "CA",
-     "39.25",
-     "100.0"
-    ]
-   ],
-   "EBAY_US|deliveryCountry:NL|Union Arena Sung Jinwoo PSA 10": [
-    50,
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "89.99",
-     "USD",
-     "US",
-     "24.78",
-     "99.9"
-    ],
-    [
-     "Union Arena Sung Jinwoo 019 Store Tournament 2026-Winner Card PSA 10 Gem Mint",
-     "99.99",
-     "USD",
-     "US",
-     "20.68",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo Store Tournament Winner June Solo Level 019 PSA 10",
-     "121.55",
-     "USD",
-     "GB",
-     "18.52",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo Promo 019 Tournament Solo Leveling Winner PSA 10",
-     "119.99",
-     "USD",
-     "US",
-     "25.44",
-     "99.9"
-    ],
-    [
-     "2026 Sung Jinwoo Winner Foil UEPR/SLG-1-019 Union Arena Solo Leveling PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Sung Jinwoo 1-Star UE17BT/SLG-1-048 PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 Solo Leveling Union Arena Sung Jinwoo SLG-1-047 PSA 10",
-     "150.34",
-     "USD",
-     "US",
-     "21.90",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UEPR-PROMOS 019 SUNG JINWOO STORE TOURNAMENT PSA 10",
-     "160.00",
-     "USD",
-     "US",
-     "16.14",
-     "99.6"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "Bandai Union Arena Sung Jinwoo #016 Release Event-Winner Promo Foil PSA 10",
-     "200.00",
-     "USD",
-     "US",
-     "17.02",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "197.94",
-     "USD",
-     "US",
-     "22.95",
-     "100.0"
-    ],
-    [
-     "PSA 10 Union Arena Sung Jinwoo Solo Leveling Action Point AP01 Japanese 2026",
-     "217.00",
-     "USD",
-     "JP",
-     "6.00",
-     "99.6"
-    ],
-    [
-     "PSA 10 Sung Jinwoo AP01 Solo Leveling Union Arena Japanese Collectible 13+",
-     "230.59",
-     "USD",
-     "JP",
-     "0.00",
-     "99.2"
-    ],
-    [
-     "Union Arena Solo Leveling Sung Jinwoo AP PSA10",
-     "228.32",
-     "USD",
-     "JP",
-     "8.00",
-     "100.0"
-    ],
-    [
-     "PSA10 Sung Jinwoo Solo Leveling Union Arena AP01 Action Point Star Japanese",
-     "242.00",
-     "USD",
-     "JP",
-     "0.00",
-     "100.0"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 048 SUNG JINWOO 1 STAR PSA 10 GEM MINT",
-     "219.99",
-     "USD",
-     "US",
-     "23.81",
-     "99.7"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo AP01 PSA 10 Collectible 13+",
-     "253.37",
-     "USD",
-     "JP",
-     "10.00",
-     "100.0"
-    ],
-    [
-     "UNION ARENA Solo Leveling Sung Jinwoo AP psa10 D14",
-     "257.58",
-     "USD",
-     "JP",
-     "10.00",
-     "99.1"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "2026 Union Arena Solo Leveling Sung Jinwoo Winner 016 Release Event PSA 10",
-     "254.99",
-     "USD",
-     "US",
-     "26.57",
-     "100.0"
-    ],
-    [
-     "Sung Jinwoo SLG-1-048 Union Arena Solo Leveling SR* Alternate Art PSA 10 GEM MT",
-     "274.99",
-     "USD",
-     "US",
-     "18.66",
-     "99.2"
-    ],
-    [
-     "2026 UNION ARENA UE17BT/SLG SOLO LEVELING 1 STAR #048 SUNG JINWOO PSA 10",
-     "269.99",
-     "USD",
-     "US",
-     "24.54",
-     "99.9"
-    ]
-   ]
-  },
   "ue17bt": {
-   "boxes": [],
+   "boxes": [
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper diwu2014 (100.0%, 94) · incl. geschatte 21% btw",
+     "price": 217.55,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
+     "url": "https://www.ebay.com/itm/206776211864?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item3024d29998:g:9bAAAeSwlTNrJILm"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper kavuuu (100.0%, 92) · incl. geschatte 21% btw",
+     "price": 224.83,
+     "source": "eBay",
+     "title": "Bandai Union Arena Solo Leveling Second Edition English Booster Box UE17BT",
+     "url": "https://www.ebay.com/itm/407449386183?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item5edde03cc7:g:M8oAAeSwKuprKhKB"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper nikevault (100.0%, 1280) · incl. geschatte 21% btw",
+     "price": 228.92,
+     "source": "eBay",
+     "title": "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
+     "url": "https://www.ebay.com/itm/147723115369?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item2264fbdb69:g:MRoAAeSwI2FrGwCv"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper norcal_sb (100.0%, 272) · incl. geschatte 21% btw",
+     "price": 233.77,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
+     "url": "https://www.ebay.com/itm/307333663804?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item478e838c3c:g:7tgAAeSw07drHw0F"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper cedela_41 (100.0%, 102) · incl. geschatte 21% btw",
+     "price": 248.31,
+     "source": "eBay",
+     "title": "Bandai Namco Union Arena Solo Leveling Booster Box Second Edition English UE17BT",
+     "url": "https://www.ebay.com/itm/820519758771?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itembf0ac9ebb3:g:An0AAeSwM-NrLN5x"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper xi_627 (100.0%, 198) · incl. geschatte 21% btw",
+     "price": 249.38,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
+     "url": "https://www.ebay.com/itm/237225812491?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item373bc2a20b:g:ipcAAeSwSbxrEdxB"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper philspaperco (100.0%, 1360) · incl. geschatte 21% btw",
+     "price": 261.92,
+     "source": "eBay",
+     "title": "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
+     "url": "https://www.ebay.com/itm/267855493169?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item3e5d6e7831:g:XygAAeSwtrJrCIr3"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper good_luck_buys (100.0%, 794) · incl. geschatte 21% btw",
+     "price": 263.79,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
+     "url": "https://www.ebay.com/itm/940138590038?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemdae4a06f56:g:~6kAAeSw68VrD6yy"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper wenlz999 (100.0%, 2889) · incl. geschatte 21% btw",
+     "price": 270.92,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
+     "url": "https://www.ebay.com/itm/128182066870?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1dd83f1eb6:g:eVAAAeSw8Ztq79i6"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper ironchef212 (99.8%, 1072) · incl. geschatte 21% btw",
+     "price": 278.99,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
+     "url": "https://www.ebay.com/itm/327502273745?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item4c40a81cd1:g:d5AAAeSwfIxq87Db"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper mincollections (100.0%, 438) · incl. geschatte 21% btw",
+     "price": 284.4,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
+     "url": "https://www.ebay.com/itm/287675821137?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item42fad0ac51:g:CpUAAeSwD2Fq3PmP"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper pkk7h_76 (99.5%, 350) · incl. geschatte 21% btw",
+     "price": 308.08,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs ",
+     "url": "https://www.ebay.com/itm/377578415208?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item57e96d6468:g:MuMAAeSwiB5q0~4t"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper orbtradingcards (99.8%, 6735) · incl. geschatte 21% btw",
+     "price": 320.06,
+     "source": "eBay",
+     "title": "Union Arena: SOLO LEVELING Booster Display [UE17BT]",
+     "url": "https://www.ebay.com/itm/880218690329?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemccf11f5319:g:h~UAAeSwAkNrJa3P"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper hanka12312 (100.0%, 480) · incl. geschatte 21% btw",
+     "price": 320.89,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT BOOSTER BOX Factory Sealed 16 Packs English",
+     "url": "https://www.ebay.com/itm/287718317814?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item42fd591ef6:g:l08AAeSwt15q8uUO"
+    },
+    {
+     "country": "CA",
+     "edition": "second",
+     "note": "verkoper bananagameshobby (99.1%, 118) · incl. geschatte 21% btw",
+     "price": 329.2,
+     "source": "eBay",
+     "title": "Union Arena - Solo Leveling - UE17BT - Booster Box (2nd Edition)",
+     "url": "https://www.ebay.com/itm/407260153112?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item5ed298c518:g:16QAAeSw1ARrE188"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper cardboardcollectorsguild (100.0%, 294) · incl. geschatte 21% btw",
+     "price": 369.73,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English 1st Edition Factory Sealed Booster Box",
+     "url": "https://www.ebay.com/itm/960348411699?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemdf9939d733:g:m1MAAeSwqJ9rLcsF"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper 5div_buqhutq (100.0%, 6794) · incl. geschatte 21% btw",
+     "price": 384.31,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
+     "url": "https://www.ebay.com/itm/860245281345?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemc84a9d4a41:g:6-MAAeSwD-VrJZoP"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper jj100 (100.0%, 7664) · incl. geschatte 21% btw",
+     "price": 389.1,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Sealed Booster Box 1st Edition ",
+     "url": "https://www.ebay.com/itm/900151654275?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemd195383783:g:pP8AAeSwPztrFf-B"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper tmez01 (99.1%, 253) · incl. geschatte 21% btw",
+     "price": 390.97,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Booster Box",
+     "url": "https://www.ebay.com/itm/128164928931?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1dd7399da3:g:ZswAAeSwxYBq5PDO"
+    },
+    {
+     "country": "CA",
+     "edition": "first",
+     "note": "verkoper cardcastergames (100.0%, 627) · incl. geschatte 21% btw",
+     "price": 410.56,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
+     "url": "https://www.ebay.com/itm/117457001140?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1b58fb9ab4:g:gPUAAeSwEPJqySVN"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper popwellcollectible (100.0%, 2637) · incl. geschatte 21% btw",
+     "price": 414.11,
+     "source": "eBay",
+     "title": "Bandai Union Arena Solo Leveling Booster Box First Edition UE17BT English Sealed",
+     "url": "https://www.ebay.com/itm/128267957192?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1ddd5db3c8:g:cMgAAeSwRXBrLQ~r"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper gifts4lessss (100.0%, 1755) · incl. geschatte 21% btw",
+     "price": 421.06,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
+     "url": "https://www.ebay.com/itm/267883198422?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item3e5f1537d6:g:CmsAAeSwBU9q9hUh"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper tcg.kingdom (99.9%, 68316) · incl. geschatte 21% btw",
+     "price": 423.95,
+     "source": "eBay",
+     "title": "Union Arena TCG Solo Leveling Booster Box UE17BT 16 Packs  English",
+     "url": "https://www.ebay.com/itm/206113747839?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item2ffd56337f:g:uYoAAeSw7S9pqglk"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper mintyrips (100.0%, 787) · incl. geschatte 21% btw",
+     "price": 432.05,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling UE17BT English Booster Box 1st Edition Sealed",
+     "url": "https://www.ebay.com/itm/237066762791?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item373247ba27:g:TSsAAeSwE6lqpzlG"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper 5handssportscards (100.0%, 30281) · incl. geschatte 21% btw",
+     "price": 435.43,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling 1st Edition UE17BT English Sealed Booster Box",
+     "url": "https://www.ebay.com/itm/336946503971?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item4e7393a123:g:aGkAAeSwJgFrJAu-"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper toywiz.com (99.7%, 78094) · incl. geschatte 21% btw",
+     "price": 516.54,
+     "source": "eBay",
+     "title": "Union Arena Card Game Solo Leveling Booster Box UE17BT [16 Packs]",
+     "url": "https://www.ebay.com/itm/377150519617?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item57cfec3941:g:BSoAAeSw~9Bp8kun"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper hobiihouse (100.0%, 4023) · incl. geschatte 21% btw",
+     "price": 208.64,
+     "source": "eBay",
+     "title": "SEALED UE17BT Union Arena SOLO LEVELING Booster Box Display Second Edition",
+     "url": "https://www.ebay.com/itm/198845119364?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item2e4c17bb84:g:eiUAAeSw9~JrEvWo"
+    },
+    {
+     "country": "US",
+     "edition": null,
+     "note": "verkoper israel_gl (100.0%, 53) · incl. geschatte 21% btw",
+     "price": 219.96,
+     "source": "eBay",
+     "title": "Bandai Union Arena Solo Leveling UE17BT English Booster Box 16 Packs",
+     "url": "https://www.ebay.com/itm/920290919210?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemd6459d032a:g:eEAAAeSw3qxrLfqK"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper lea_2553 (99.1%, 774) · incl. geschatte 21% btw",
+     "price": 421.76,
+     "source": "eBay",
+     "title": "Union Arena TCG: Solo Leveling 1st Edition Booster Box English",
+     "url": "https://www.ebay.com/itm/336864748628?_skw=Union+Arena+Solo+Leveling+booster+box+English&hash=item4e6eb42454:g:27wAAeSwEDNq3~IN"
+    },
+    {
+     "country": "US",
+     "edition": "first",
+     "note": "verkoper the_zard_xchange (100.0%, 1199) · incl. geschatte 21% btw",
+     "price": 433.47,
+     "source": "eBay",
+     "title": "Union Arena TCG: Solo Leveling 1st Edition Booster Box English",
+     "url": "https://www.ebay.com/itm/147636293285?_skw=Union+Arena+Solo+Leveling+booster+box+English&hash=item225fcf0ea5:g:TDgAAeSwnC9q0B-a"
+    }
+   ],
+   "calls": 12,
    "ct": [],
    "marks": {
     "first": {
@@ -3745,45 +287,331 @@
      "market": 103
     }
    },
-   "seen": [],
-   "slabs": {
-    "SLG-1-021": {
-     "matched": {
-      "S1": [],
-      "S2": [],
-      "S3": [],
-      "base": []
-     },
-     "titles": []
+   "slabs": [
+    {
+     "class": "S3",
+     "country": "US",
+     "grade": 9.0,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-022:SR***@BGS9",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-022:SR***",
+     "n": 1,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-022",
+     "price": 2862.45,
+     "ratio": 0.66,
+     "raw": 4299.64,
+     "self": 4329.64,
+     "url": "https://www.ebay.com/itm/287597294315?_skw=Union+Arena+Solo+Leveling+PSA+9&hash=item42f62272eb:g:IVkAAeSwWMtrFV0i"
     },
-    "SLG-1-022": {
-     "matched": {
-      "S1": [],
-      "S2": [],
-      "S3": [],
-      "base": []
-     },
-     "titles": []
+    {
+     "class": "S3",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-022:SR***@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-022:SR***",
+     "n": 1,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-022",
+     "price": 3399.05,
+     "ratio": 0.79,
+     "raw": 4299.64,
+     "self": 4329.64,
+     "url": "https://www.ebay.com/itm/407440353751?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item5edd5669d7:g:fesAAeSwVOdrJFaz"
     },
-    "SLG-1-028": {
-     "matched": {
-      "S1": [],
-      "S2": [],
-      "S3": [],
-      "base": []
-     },
-     "titles": []
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-033:R*@PSA9",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-033:R*",
+     "n": 1,
+     "name": "Beru",
+     "number": "SLG-1-033",
+     "price": 74.85,
+     "ratio": 1.42,
+     "raw": 22.57,
+     "self": 52.57,
+     "url": "https://www.ebay.com/itm/820487219756?_skw=Union+Arena+Solo+Leveling+PSA+9&hash=itembf08d96a2c:g:St0AAeSw9QtrIhjz"
     },
-    "SLG-1-058": {
-     "matched": {
-      "S1": [],
-      "S2": [],
-      "S3": [],
-      "base": []
-     },
-     "titles": []
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-028:R*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-028:R*",
+     "n": 2,
+     "name": "Igris",
+     "number": "SLG-1-028",
+     "price": 157.05,
+     "ratio": 1.87,
+     "raw": 54.01,
+     "self": 84.01,
+     "url": "https://www.ebay.com/itm/287594764824?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda18:g:9TYAAeSwYWxqrW-x"
+    },
+    {
+     "class": "S2",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-058:SR**@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-058:SR**",
+     "n": 1,
+     "name": "Cha Hae-in",
+     "number": "SLG-1-058",
+     "price": 787.02,
+     "ratio": 2.1,
+     "raw": 345.31,
+     "self": 375.31,
+     "url": "https://www.ebay.com/itm/287594764851?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda33:g:oWkAAeSwYHRqrW-5"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-031:U*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-031:U*",
+     "n": 2,
+     "name": "Tusk",
+     "number": "SLG-1-031",
+     "price": 122.37,
+     "ratio": 2.32,
+     "raw": 22.84,
+     "self": 52.84,
+     "url": "https://www.ebay.com/itm/287594764796?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbd9fc:g:HYUAAeSwx6lqrW-3"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-029:R*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-029:R*",
+     "n": 1,
+     "name": "Kaisel",
+     "number": "SLG-1-029",
+     "price": 122.37,
+     "ratio": 2.36,
+     "raw": 21.77,
+     "self": 51.77,
+     "url": "https://www.ebay.com/itm/287594764836?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda24:g:eN0AAeSw2uxqrW-n"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-033:R*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-033:R*",
+     "n": 1,
+     "name": "Beru",
+     "number": "SLG-1-033",
+     "price": 133.93,
+     "ratio": 2.55,
+     "raw": 22.57,
+     "self": 52.57,
+     "url": "https://www.ebay.com/itm/287594764829?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda1d:g:OPYAAeSwBKJqrW-z"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-049:SR*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-049:SR*",
+     "n": 1,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-049",
+     "price": 157.05,
+     "ratio": 2.56,
+     "raw": 31.25,
+     "self": 61.25,
+     "url": "https://www.ebay.com/itm/287594764814?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda0e:g:0I0AAeSwK45qrW-q"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.5,
+     "grader": "BGS",
+     "id": "solo:UE17BT/SLG-1-011:SR*@BGS9.5",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-011:SR*",
+     "n": 2,
+     "name": "Cha Hae-in",
+     "number": "SLG-1-011",
+     "price": 145.49,
+     "ratio": 3.23,
+     "raw": 15.0,
+     "self": 45.0,
+     "url": "https://www.ebay.com/itm/287594764807?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda07:g:oq4AAeSwDG9qrW-2"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-028:R*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-028:R*",
+     "n": 2,
+     "name": "Igris",
+     "number": "SLG-1-028",
+     "price": 287.84,
+     "ratio": 3.43,
+     "raw": 54.01,
+     "self": 84.01,
+     "url": "https://www.ebay.com/itm/900203418688?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=itemd1984e1440:g:AcwAAeSwkJFrMf-H"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 9.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-044:SR*@PSA9",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-044:SR*",
+     "n": 1,
+     "name": "Sung Jinah",
+     "number": "SLG-1-044",
+     "price": 118.56,
+     "ratio": 3.45,
+     "raw": 4.34,
+     "self": 34.34,
+     "url": "https://www.ebay.com/itm/117585558546?_skw=Union+Arena+Solo+Leveling+PSA+9&hash=item1b60a53c12:g:4u4AAeSwEqVrMuS0"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-032:U*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-032:U*",
+     "n": 5,
+     "name": "Tank",
+     "number": "SLG-1-032",
+     "price": 231.27,
+     "ratio": 3.73,
+     "raw": 32.01,
+     "self": 62.01,
+     "url": "https://www.ebay.com/itm/198679354095?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item2e42365aef:g:pHAAAeSw8NZqve4W"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-003:SR*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-003:SR*",
+     "n": 1,
+     "name": "Han Song-yi",
+     "number": "SLG-1-003",
+     "price": 141.68,
+     "ratio": 4.07,
+     "raw": 4.82,
+     "self": 34.82,
+     "url": "https://www.ebay.com/itm/307354509844?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item478fc1a214:g:SOEAAeSwMSNrMF7R"
+    },
+    {
+     "class": "S2",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-021:SR**@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-021:SR**",
+     "n": 1,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-021",
+     "price": 2804.6,
+     "ratio": 4.16,
+     "raw": 644.49,
+     "self": 674.49,
+     "url": "https://www.ebay.com/itm/920243950413?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=itemd642d0534d:g:GcQAAeSwzsVrHAZE"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-031:U*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-031:U*",
+     "n": 1,
+     "name": "Tusk",
+     "number": "SLG-1-031",
+     "price": 268.7,
+     "ratio": 5.09,
+     "raw": 22.84,
+     "self": 52.84,
+     "url": "https://www.ebay.com/itm/128253248715?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item1ddc7d44cb:g:s5IAAeSwyIlrIa2x"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-029:R*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-029:R*",
+     "n": 1,
+     "name": "Kaisel",
+     "number": "SLG-1-029",
+     "price": 280.59,
+     "ratio": 5.42,
+     "raw": 21.77,
+     "self": 51.77,
+     "url": "https://www.ebay.com/itm/407418401211?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item5edc0771bb:g:M9kAAeSwtPFrF1ut"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-048:SR*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-048:SR*",
+     "n": 4,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-048",
+     "price": 280.82,
+     "ratio": 6.22,
+     "raw": 15.16,
+     "self": 45.16,
+     "url": "https://www.ebay.com/itm/147518914186?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item2258cffe8a:g:vuwAAeSwrj5qh8e~"
+    },
+    {
+     "class": "S1",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT/SLG-1-011:SR*@PSA10",
+     "image": null,
+     "key": "solo:UE17BT/SLG-1-011:SR*",
+     "n": 2,
+     "name": "Cha Hae-in",
+     "number": "SLG-1-011",
+     "price": 286.36,
+     "ratio": 6.36,
+     "raw": 15.0,
+     "self": 45.0,
+     "url": "https://www.ebay.com/itm/377739437286?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item57f30664e6:g:jasAAeSwUxZrIwlv"
     }
-   }
+   ]
   }
  },
  "cardmarket_candidates": {},
@@ -5720,6 +2548,16 @@
     "name": "Sung Jinwoo",
     "tcg": 682807,
     "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "375627",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 680636,
+    "version": "Gold Signed"
    },
    {
     "eu": [
