@@ -109,6 +109,17 @@ def boxwatch_check(out):
                 items = c.search(f"{nm} {num} PSA", "EBAY_DE")
                 slabs[num] = {"titles": [(i.get("title"), (i.get("price") or {}).get("value")) for i in items][:15],
                               "matched": {v or "base": [(p["title"], p["grade"], p["price"]) for p in (parse_listing(i, num, rate, v) for i in items) if p] for v in ("S3", "S2", "S1", "")}}
+            tries = {}
+            for mp in ("EBAY_DE", "EBAY_NL", "EBAY_US", "EBAY_GB"):
+                for flt in (None, "deliveryCountry:NL"):
+                    for q in ("Union Arena Solo Leveling UE17BT booster box", "Union Arena Solo Leveling", "Sung Jinwoo SLG-1-022 PSA", "Union Arena Sung Jinwoo PSA 10"):
+                        try:
+                            it = c.search(q, mp, extra_filter=flt)
+                            tries[f"{mp}|{flt}|{q}"] = [len(it)] + [(i.get("title"), (i.get("price") or {}).get("value"), (i.get("price") or {}).get("currency"),
+                                (i.get("itemLocation") or {}).get("country"), ((i.get("shippingOptions") or [{}])[0].get("shippingCost") or {}).get("value"), (i.get("seller") or {}).get("feedbackPercentage")) for i in it[:25]]
+                        except Exception as e:  # noqa: BLE001
+                            tries[f"{mp}|{flt}|{q}"] = str(e)[:160]
+            res["tries"] = tries
             res[name] = {"marks": marks, "seen": seen[:60], "boxes": boxes, "slabs": slabs, "ct": cardtrader_boxes(CardTrader(), cfg, acfg.get("eu_landed") or {})}
         except Exception as e:  # noqa: BLE001
             res[name] = {"error": f"{type(e).__name__} {e}"[:200]}
