@@ -260,6 +260,11 @@ def run(day, quality=None, send=True):
         else:
             _remember_ranking(latest, state)
 
+    if not msgs:
+        quiet = quiet_status(day, latest, state)
+        if quiet:
+            msgs.append(quiet)
+
     # Episodes and sent_slabs are recorded only for messages that were actually delivered: a capped or failed send must
     # not suppress the card next run. --no-send records nothing.
     log.info("%d message(s) for %s (muted: %s)", len(msgs), day, ",".join(sorted(muted)) or "-")
@@ -277,6 +282,8 @@ def run(day, quality=None, send=True):
                 photo = photo or m["album"][0][0]           # album failed: at least the #1 picture on the text
             ok = telegram.send(m["text"], photo=photo, buttons=m.get("buttons"))
             m["delivered"] = bool(ok)
+            if ok:
+                state["last_message"] = day
             if ok and m.get("on_sent"):
                 for bucket, kv in m["on_sent"].items():
                     for k, v in (kv if isinstance(kv, list) else [kv]):
@@ -284,6 +291,30 @@ def run(day, quality=None, send=True):
     store.write_json(store.alerts_path(day), {"day": day, "alerts": [{k: v for k, v in m.items() if k not in ("buttons", "on_sent")} | {"buttons": m.get("buttons")} for m in msgs]}, compact=False)
     store.write_json(store.state_path("alerts"), state, compact=False)
     return msgs
+
+
+def quiet_status(day, latest, state, after=2):
+    """✅ short sign of life after `after` nights without any message. Two silent nights (28–29 Dec) looked like a broken
+    tool to the owner while every run was fine and box prices simply had not moved. None = nothing to say yet."""
+    last = state.get("last_message")
+    if not last:
+        state["last_message"] = day                      # first run with this rule: start counting now
+        return None
+    if not latest or (dt.date.fromisoformat(day) - dt.date.fromisoformat(last)).days < after:
+        return None
+    thr = load_alerts().get("buy", {})
+    rows = []
+    for gid, g in latest["games"].items():
+        t = (thr.get("threshold_by_game") or {}).get(gid, thr.get("threshold", 0.8))
+        for s in g.get("sets", []):
+            bb = s.get("best_buy") or {}
+            if (bb.get("ratio") or 0) >= t and not set(s.get("flags") or []) & {"young", "presale", "no_cards", "manga", "story", "thin", "low_coverage"}:
+                rows.append((bb["ratio"], f"🎯 {g['short']} {s['code']} · ratio {bb['ratio']:.2f} · €{bb['price']:.0f} {bb['source']}"))
+    rows = [r for _, r in sorted(rows, reverse=True)[:4]]
+    return _m(f"quiet:{day}", "status",
+              f"✅ <b>Alles draait, geen nieuws</b>\nSinds {last[8:]}-{last[5:7]} geen nieuwe koopkans, prijsdaling of slab.\n"
+              + ("\n<b>Nog steeds koopwaardig</b>\n" + "\n".join(rows) if rows else "Geen set staat nu boven de koopgrens."),
+              buttons=[[("📊 Radar", SITE_URL)]])
 
 
 def real_buy_checks(gid, gdata, s, buy):
