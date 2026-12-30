@@ -10,6 +10,19 @@
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|1": "2026-12-24"
  },
  "health": {},
+ "rss": {
+  "rss_solo_sales": {
+   "complete union arena english release schedule joseph writer anderson": "2026-12-30",
+   "solo leveling gives first look at official tcg release ahead of season 3 comic book resources": "2026-12-30",
+   "solo leveling union arena guide booster packs starter decks outlook respawn outlook respawn": "2026-12-30",
+   "union arena bleach vol 3 release date solo leveling reprint card restrictions and new english producer joseph writer and": "2026-12-30",
+   "union arena booster pack mushoku tensei jobless reincarnation pack snkrdunk": "2026-12-30",
+   "union arena every bleach vol 3 deck ranked joseph writer anderson": "2026-12-30",
+   "union arena one punch man vol 2 arknights confirmed shadow army gets a restriction joseph writer anderson": "2026-12-30",
+   "union arena second edition solo leveling booster boxes ditch serialized cards joseph writer anderson": "2026-12-30",
+   "union arena solo leveling evangelion sword art online vol 2 announced joseph writer anderson": "2026-12-30"
+  }
+ },
  "seen": {
   "dbfw_news|https://www.dbs-cardgame.com/fw/en/events/01_486.html": {
    "date": "2026-10-16",
@@ -1623,6 +1636,13 @@
    "day": "2026-12-01",
    "lines": []
   },
+  "watch_solo_events": {
+   "day": "2026-12-30",
+   "lines": [
+    "SOLO LEVELING",
+    "©Solo Leveling Animation Partners"
+   ]
+  },
   "watch_solo_news": {
    "day": "2026-12-30",
    "lines": [
@@ -1630,13 +1650,51 @@
     "SOLO LEVELING LEVEL UP QUEST has been updated",
     "UNION ARENA Tutorial App \"SOLO LEVELING\"",
     "SOLO LEVELING [UE17BT] has been updated",
-    "[Ended]SOLO LEVELING LEAGUE has been added",
+    "SOLO LEVELING LEAGUE has been added",
     "SOLO LEVELING LEVEL UP QUEST has been added",
-    "[Ended]SOLO LEVELING [UE17BT] Release Event has been added",
-    "[Ended]SOLO LEVELING Demo Deck Event has been added",
+    "SOLO LEVELING [UE17BT] Release Event has been added",
+    "SOLO LEVELING Demo Deck Event has been added",
     "Playmat & Action Point Cards Set SOLO LEVELING has been added",
     "BOOSTER PACK SOLO LEVELING [UE17BT] has been released",
     "©Solo Leveling Animation Partners"
+   ]
+  },
+  "watch_solo_products": {
+   "day": "2026-12-30",
+   "lines": [
+    "SOLO LEVELING",
+    "©Solo Leveling Animation Partners",
+    "/na/products/boosters/slg-1.php",
+    "/na/products/other/playmat_apcard_set/slg-1.php"
+   ]
+  },
+  "watch_solo_ue17bt": {
+   "day": "2026-12-30",
+   "lines": [
+    "Release Date",
+    "*Cards included in this product are tournament legal from the pre-release date in your region."
+   ]
+  },
+  "watch_ua_retailers": {
+   "day": "2026-12-30",
+   "lines": [
+    "For retailers to purchase UNION ARENA, please contact the below official distributors.",
+    "Please note that UNION ARENA English is currently only available in North America.",
+    "OFFICIAL DISTRIBUTORS",
+    "GTS Distribution",
+    "Universal Distribution USA",
+    "Southern Hobby Distribution",
+    "Mass Market Distributors",
+    "Universal Distribution Canada",
+    "*Since products are manufactured in Japan, the order period is set approximately six months prior to the release date. Please contact your distributor for the actual order period.",
+    "Each distributor has free demo decks available!",
+    "Get free demo decks from your distributor to start your own UNION ARENA community!",
+    "*Please note that availability of these items varies by distributor, and we cannot guarantee their provision.",
+    "Become a TCG+ member, then apply for the event within the application period, and purchase the Kit from your distributor.",
+    "*Each tournament may have a minimum number of Booster Boxes the store will need to purchase for the event. Please check the regulations when you register for TCG+ and place your order with the distributor of your choice.",
+    "*Priority in distributing these items is given to stores that applied for Release Events.",
+    "*Please contact your distributor for more information.",
+    "*Apple, and the Apple logo are trademarks of Apple Inc. in North America or the local region. App Store is Apple Inc.’s service mark."
    ]
   }
  }
