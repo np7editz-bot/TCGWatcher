@@ -1085,6 +1085,4458 @@
    }
   }
  },
+ "detail": {
+  "cardtrader": [
+   {
+    "eu": [
+     [
+      1.58,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377658",
+    "n": 6,
+    "n_eu": 1,
+    "name": "Cha Hae-in",
+    "tcg": 682846,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377661",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Baek Yoonho",
+    "tcg": 680706,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      1.58,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377677",
+    "n": 8,
+    "n_eu": 1,
+    "name": "Goto Ryuji",
+    "tcg": 682880,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      0.6,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377591",
+    "n": 7,
+    "n_eu": 1,
+    "name": "Woo Jinchul",
+    "tcg": 682779,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377605",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682799,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377653",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Yoo Jinho",
+    "tcg": 682840,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377593",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Park Heejin",
+    "tcg": 682781,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377595",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Esil",
+    "tcg": 682784,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377604",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Park Kyunghye",
+    "tcg": 682798,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377614",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Sung Il-hwan",
+    "tcg": 682808,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377616",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Lee Joohee",
+    "tcg": 682810,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377666",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 682862,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377667",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 682864,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377682",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Full Recovery",
+    "tcg": 682886,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377673",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Tanaka Kenzo",
+    "tcg": 682873,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377587",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Han Song-yi",
+    "tcg": 682541,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377594",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Park Heejin",
+    "tcg": 682783,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377599",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 682787,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377602",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Go Gunhee",
+    "tcg": 682796,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377615",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Kang Taeshik",
+    "tcg": 682809,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377638",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Han Song-yi",
+    "tcg": 682827,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377639",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Song Chiyul",
+    "tcg": 682828,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377650",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Lee Joohee",
+    "tcg": 682836,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377655",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Lim Tae-gyu",
+    "tcg": 682843,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377656",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 682844,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377657",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 682845,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377669",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Kumamoto Atsushi",
+    "tcg": 682868,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377674",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Fujishima Tatsumi",
+    "tcg": 682875,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377617",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Yoo Jinho",
+    "tcg": 682811,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377652",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Yoo Jinho",
+    "tcg": 682838,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377679",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Daily Quest",
+    "tcg": 680595,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377603",
+    "n": 7,
+    "n_eu": 0,
+    "name": "Sung Jinah",
+    "tcg": 682797,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377640",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Sung Jinah",
+    "tcg": 682829,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377681",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Initiate Jeju Island Raid",
+    "tcg": 682885,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377683",
+    "n": 8,
+    "n_eu": 0,
+    "name": "Potion",
+    "tcg": 682887,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377644",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 680590,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377643",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682832,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377684",
+    "n": 6,
+    "n_eu": 0,
+    "name": "The Dancer",
+    "tcg": 682888,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377588",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Han Song-yi",
+    "tcg": 681236,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377609",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682803,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      1.58,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377610",
+    "n": 5,
+    "n_eu": 1,
+    "name": "Sung Jinwoo",
+    "tcg": 682804,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377620",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Igris",
+    "tcg": 682816,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377622",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Kaisel",
+    "tcg": 682818,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      1.58,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377629",
+    "n": 6,
+    "n_eu": 1,
+    "name": "Beru",
+    "tcg": 682821,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377671",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Tawata Kanae",
+    "tcg": 682870,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377645",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 680582,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377663",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Ma Dongwook",
+    "tcg": 680707,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377664",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Min Byung-gu",
+    "tcg": 680708,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377631",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Demons Castle",
+    "tcg": 680935,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377634",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Elixir of Life",
+    "tcg": 680946,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377636",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Shadow Monarch",
+    "tcg": 682459,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377637",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Mutilation",
+    "tcg": 682460,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377598",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 682786,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377606",
+    "n": 4,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682800,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377618",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Iron",
+    "tcg": 682813,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377632",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Monarchs Domain",
+    "tcg": 682822,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377633",
+    "n": 5,
+    "n_eu": 0,
+    "name": "I Want to Catch Up to Him",
+    "tcg": 682826,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377670",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Izawa Ippei",
+    "tcg": 682869,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377672",
+    "n": 5,
+    "n_eu": 0,
+    "name": "KEI",
+    "tcg": 682872,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377675",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Ishida Mari",
+    "tcg": 682877,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377676",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Shimizu Akari",
+    "tcg": 682879,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377678",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Hoshino Minoru",
+    "tcg": 682881,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377680",
+    "n": 6,
+    "n_eu": 0,
+    "name": "Ive Been Leveling Up This Whole Time",
+    "tcg": 682882,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377625",
+    "n": 5,
+    "n_eu": 0,
+    "name": "Tusk",
+    "tcg": 682819,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      450.64,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "380899",
+    "n": 1,
+    "n_eu": 1,
+    "name": "Solo Leveling: Playmat & Action Point Cards Set",
+    "tcg": 681230,
+    "version": "Playmat + Action Point Card"
+   },
+   {
+    "eu": [
+     [
+      48.64,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377687",
+    "n": 2,
+    "n_eu": 1,
+    "name": "\"Solo Leveling\" Action Point",
+    "tcg": 682892,
+    "version": ""
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377635",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Arise",
+    "tcg": 682458,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377608",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682802,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377627",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Tank",
+    "tcg": 682820,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      3.71,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377659",
+    "n": 3,
+    "n_eu": 1,
+    "name": "Cha Hae-in",
+    "tcg": 682848,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      15.03,
+      true,
+      false
+     ],
+     [
+      16.27,
+      false,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377600",
+    "n": 2,
+    "n_eu": 2,
+    "name": "Cha Hae-in",
+    "tcg": 682791,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377607",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682801,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377624",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Shadow Soldiers",
+    "tcg": 681949,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      27.22,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377646",
+    "n": 1,
+    "n_eu": 1,
+    "name": "Sung Jinwoo",
+    "tcg": 682834,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      27.22,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377648",
+    "n": 1,
+    "n_eu": 1,
+    "name": "Sung Jinwoo",
+    "tcg": 682835,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      19.09,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377651",
+    "n": 2,
+    "n_eu": 1,
+    "name": "Lee Joohee",
+    "tcg": 682837,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377612",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682807,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "375627",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 680636,
+    "version": "Gold Signed"
+   },
+   {
+    "eu": [
+     [
+      11.13,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377589",
+    "n": 1,
+    "n_eu": 1,
+    "name": "Han Song-yi",
+    "tcg": 681237,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      11.13,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377641",
+    "n": 2,
+    "n_eu": 1,
+    "name": "Sung Jinah",
+    "tcg": 682831,
+    "version": null
+   },
+   {
+    "eu": [
+     [
+      29.63,
+      true,
+      false
+     ]
+    ],
+    "exp": "ue17bt",
+    "id": "377695",
+    "n": 1,
+    "n_eu": 1,
+    "name": "\"Solo Leveling\" Action Point",
+    "tcg": 682900,
+    "version": ""
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377597",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Esil",
+    "tcg": 682785,
+    "version": "Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377649",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 680586,
+    "version": "Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "375626",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Lee Joohee",
+    "tcg": 680619,
+    "version": "Gold Signed"
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377668",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 682867,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377630",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Beru",
+    "tcg": 681951,
+    "version": "Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377628",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Tank",
+    "tcg": 682235,
+    "version": "Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377611",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 682805,
+    "version": null
+   },
+   {
+    "eu": [],
+    "exp": "ue17bt",
+    "id": "377693",
+    "n": 1,
+    "n_eu": 0,
+    "name": "\"Solo Leveling\" Action Point",
+    "tcg": 682898,
+    "version": ""
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380731",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Shadow Soldiers",
+    "tcg": 684694,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380754",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 684739,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380770",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Initiate Jeju Island Raid",
+    "tcg": 684745,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380728",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Lee Joohee",
+    "tcg": 684703,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380743",
+    "n": 3,
+    "n_eu": 0,
+    "name": "Song Chiyul",
+    "tcg": 684707,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380773",
+    "n": 1,
+    "n_eu": 0,
+    "name": "The Dancer",
+    "tcg": 684720,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380714",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Park Heejin",
+    "tcg": 684728,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380742",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Han Song-yi",
+    "tcg": 684738,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380734",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Tank",
+    "tcg": 684737,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380771",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Full Recovery",
+    "tcg": 684746,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380715",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Esil",
+    "tcg": 684697,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380764",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Fujishima Tatsumi",
+    "tcg": 684718,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380712",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Han Song-yi",
+    "tcg": 684695,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380767",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Hoshino Minoru",
+    "tcg": 684743,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380765",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Ishida Mari",
+    "tcg": 684719,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380713",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Park Heejin",
+    "tcg": 684696,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380766",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Shimizu Akari",
+    "tcg": 684742,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380721",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684700,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380763",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Tanaka Kenzo",
+    "tcg": 684717,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380729",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Yoo Jinho",
+    "tcg": 684735,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380716",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 684698,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380725",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684758,
+    "version": "Release Event Stamp | Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380718",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Go Gunhee",
+    "tcg": 684730,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380724",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684733,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380769",
+    "n": 1,
+    "n_eu": 0,
+    "name": "I've Been Leveling Up This Whole Time",
+    "tcg": 684744,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380751",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Yoo Jinho",
+    "tcg": 684711,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380744",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinah",
+    "tcg": 684708,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380745",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684709,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380720",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Park Kyunghye",
+    "tcg": 684699,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380726",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Il-hwan",
+    "tcg": 684734,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380719",
+    "n": 2,
+    "n_eu": 0,
+    "name": "Sung Jinah",
+    "tcg": 684731,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380717",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 684729,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380746",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684722,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380772",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Potion",
+    "tcg": 684747,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380750",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Lee Joohee",
+    "tcg": 684710,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380762",
+    "n": 1,
+    "n_eu": 0,
+    "name": "KEI",
+    "tcg": 684716,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380756",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Ma Dongwook",
+    "tcg": 684691,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [
+     [
+      19.79,
+      true,
+      false
+     ]
+    ],
+    "exp": "uepre-sl",
+    "id": "380749",
+    "n": 2,
+    "n_eu": 1,
+    "name": "Sung Jinwoo",
+    "tcg": 684748,
+    "version": "Release Event Stamp | Participation"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380758",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Choi Jong-in",
+    "tcg": 684714,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380753",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 684713,
+    "version": "Release Event Stamp"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380747",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Sung Jinwoo",
+    "tcg": 684761,
+    "version": "Release Event Stamp | Alternate Art"
+   },
+   {
+    "eu": [],
+    "exp": "uepre-sl",
+    "id": "380755",
+    "n": 1,
+    "n_eu": 0,
+    "name": "Cha Hae-in",
+    "tcg": 684763,
+    "version": "Release Event Stamp | Alternate Art"
+   }
+  ],
+  "products": [
+   {
+    "group": "UE17BT",
+    "id": 660066,
+    "name": "SOLO LEVELING - Booster Pack (First Edition)",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 18.79,
+      "marketPrice": 16.3,
+      "midPrice": 19.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT",
+    "id": 660067,
+    "name": "SOLO LEVELING - Booster Box (First Edition)",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 215.0,
+      "marketPrice": 221.74,
+      "midPrice": 226.94,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT",
+    "id": 660068,
+    "name": "SOLO LEVELING - Booster Box Case (First Edition)",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 4449.98,
+      "marketPrice": 3158.84,
+      "midPrice": 4500.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT",
+    "id": 680582,
+    "name": "Sung Jinwoo (047)",
+    "number": "UE17BT/SLG-1-047",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.09,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680583,
+    "name": "Sung Jinwoo (048) (SR*)",
+    "number": "UE17BT/SLG-1-048",
+    "prices": [
+     {
+      "lowPrice": 15.89,
+      "marketPrice": 16.21,
+      "midPrice": 17.92,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680586,
+    "name": "Sung Jinwoo (049) (SR*)",
+    "number": "UE17BT/SLG-1-049",
+    "prices": [
+     {
+      "lowPrice": 36.0,
+      "marketPrice": 33.42,
+      "midPrice": 40.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680590,
+    "name": "Sung Jinwoo (046)",
+    "number": "UE17BT/SLG-1-046",
+    "prices": [
+     {
+      "lowPrice": 0.05,
+      "marketPrice": 0.11,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680595,
+    "name": "Daily Quest",
+    "number": "UE17BT/SLG-1-075",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.1,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680613,
+    "name": "Sung Jinah (044) (SR**)",
+    "number": "UE17BT/SLG-1-044",
+    "prices": [
+     {
+      "lowPrice": 138.99,
+      "marketPrice": 155.39,
+      "midPrice": 162.82,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680619,
+    "name": "Lee Joohee (051) (SR**)",
+    "number": "UE17BT/SLG-1-051",
+    "prices": [
+     {
+      "lowPrice": 133.88,
+      "marketPrice": 151.38,
+      "midPrice": 149.95,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680625,
+    "name": "Cha Hae-in (058) (SR**)",
+    "number": "UE17BT/SLG-1-058",
+    "prices": [
+     {
+      "lowPrice": 666.69,
+      "marketPrice": 369.32,
+      "midPrice": 680.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680636,
+    "name": "Choi Jong-in (064) (SR**)",
+    "number": "UE17BT/SLG-1-064",
+    "prices": [
+     {
+      "lowPrice": 129.87,
+      "marketPrice": 147.65,
+      "midPrice": 147.65,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680706,
+    "name": "Baek Yoonho",
+    "number": "UE17BT/SLG-1-059",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680707,
+    "name": "Ma Dongwook",
+    "number": "UE17BT/SLG-1-060",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.09,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680708,
+    "name": "Min Byung-gu",
+    "number": "UE17BT/SLG-1-061",
+    "prices": [
+     {
+      "lowPrice": 0.03,
+      "marketPrice": 0.14,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680860,
+    "name": "Sung Jinwoo (021) (SR**)",
+    "number": "UE17BT/SLG-1-021",
+    "prices": [
+     {
+      "lowPrice": 750.0,
+      "marketPrice": 689.29,
+      "midPrice": 750.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680862,
+    "name": "Cha Hae-in (011) (SR*)",
+    "number": "UE17BT/SLG-1-011",
+    "prices": [
+     {
+      "lowPrice": 15.1,
+      "marketPrice": 16.04,
+      "midPrice": 20.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680934,
+    "name": "Esil (008)",
+    "number": "UE17BT/SLG-1-008",
+    "prices": [
+     {
+      "lowPrice": 0.41,
+      "marketPrice": 0.69,
+      "midPrice": 1.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680935,
+    "name": "Demon's Castle",
+    "number": "UE17BT/SLG-1-034",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 680946,
+    "name": "Elixir of Life",
+    "number": "UE17BT/SLG-1-037",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.09,
+      "midPrice": 0.18,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681236,
+    "name": "Han Song-yi (002)",
+    "number": "UE17BT/SLG-1-002",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.13,
+      "midPrice": 0.24,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681237,
+    "name": "Han Song-yi (003)",
+    "number": "UE17BT/SLG-1-003",
+    "prices": [
+     {
+      "lowPrice": 0.17,
+      "marketPrice": 0.32,
+      "midPrice": 0.68,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681946,
+    "name": "Sung Jinwoo (022) (SR**)",
+    "number": "UE17BT/SLG-1-022",
+    "prices": [
+     {
+      "lowPrice": 1450.0,
+      "marketPrice": 1481.2,
+      "midPrice": 1499.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR**"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681949,
+    "name": "Shadow Soldiers",
+    "number": "UE17BT/SLG-1-030",
+    "prices": [
+     {
+      "lowPrice": 2.0,
+      "marketPrice": 2.31,
+      "midPrice": 2.5,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681950,
+    "name": "Igris (R*)",
+    "number": "UE17BT/SLG-1-028",
+    "prices": [
+     {
+      "lowPrice": 59.0,
+      "marketPrice": 57.76,
+      "midPrice": 64.43,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 681951,
+    "name": "Beru (R*)",
+    "number": "UE17BT/SLG-1-033",
+    "prices": [
+     {
+      "lowPrice": 24.99,
+      "marketPrice": 24.14,
+      "midPrice": 29.44,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682037,
+    "name": "Kaisel (R*)",
+    "number": "UE17BT/SLG-1-029",
+    "prices": [
+     {
+      "lowPrice": 26.39,
+      "marketPrice": 23.28,
+      "midPrice": 33.86,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682039,
+    "name": "Tusk (U*)",
+    "number": "UE17BT/SLG-1-031",
+    "prices": [
+     {
+      "lowPrice": 27.99,
+      "marketPrice": 24.43,
+      "midPrice": 37.88,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "U*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682234,
+    "name": "Iron (C*)",
+    "number": "UE17BT/SLG-1-027",
+    "prices": [
+     {
+      "lowPrice": 20.0,
+      "marketPrice": 23.55,
+      "midPrice": 36.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682235,
+    "name": "Tank (U*)",
+    "number": "UE17BT/SLG-1-032",
+    "prices": [
+     {
+      "lowPrice": 29.99,
+      "marketPrice": 34.23,
+      "midPrice": 37.38,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "U*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682458,
+    "name": "Arise",
+    "number": "UE17BT/SLG-1-038",
+    "prices": [
+     {
+      "lowPrice": 0.5,
+      "marketPrice": 0.62,
+      "midPrice": 0.7,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682459,
+    "name": "Shadow Monarch",
+    "number": "UE17BT/SLG-1-039",
+    "prices": [
+     {
+      "lowPrice": 0.11,
+      "marketPrice": 0.15,
+      "midPrice": 0.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682460,
+    "name": "Mutilation",
+    "number": "UE17BT/SLG-1-040",
+    "prices": [
+     {
+      "lowPrice": 0.08,
+      "marketPrice": 0.14,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682541,
+    "name": "Han Song-yi (001)",
+    "number": "UE17BT/SLG-1-001",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.04,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682778,
+    "name": "Han Song-yi (003) (SR*)",
+    "number": "UE17BT/SLG-1-003",
+    "prices": [
+     {
+      "lowPrice": 4.04,
+      "marketPrice": 5.16,
+      "midPrice": 6.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682779,
+    "name": "Woo Jinchul",
+    "number": "UE17BT/SLG-1-004",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.17,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682780,
+    "name": "Woo Jinchul (R*)",
+    "number": "UE17BT/SLG-1-004",
+    "prices": [
+     {
+      "lowPrice": 1.34,
+      "marketPrice": 1.7,
+      "midPrice": 3.83,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682781,
+    "name": "Park Heejin (005)",
+    "number": "UE17BT/SLG-1-005",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682783,
+    "name": "Park Heejin (006)",
+    "number": "UE17BT/SLG-1-006",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682784,
+    "name": "Esil (007)",
+    "number": "UE17BT/SLG-1-007",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682785,
+    "name": "Esil (008) (SR*)",
+    "number": "UE17BT/SLG-1-008",
+    "prices": [
+     {
+      "lowPrice": 6.49,
+      "marketPrice": 7.71,
+      "midPrice": 9.52,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682786,
+    "name": "Cha Hae-in (009)",
+    "number": "UE17BT/SLG-1-009",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.18,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682787,
+    "name": "Cha Hae-in (010)",
+    "number": "UE17BT/SLG-1-010",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682791,
+    "name": "Cha Hae-in (011)",
+    "number": "UE17BT/SLG-1-011",
+    "prices": [
+     {
+      "lowPrice": 1.0,
+      "marketPrice": 1.27,
+      "midPrice": 1.78,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682796,
+    "name": "Go Gunhee",
+    "number": "UE17BT/SLG-1-012",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682797,
+    "name": "Sung Jinah (013)",
+    "number": "UE17BT/SLG-1-013",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682798,
+    "name": "Park Kyunghye",
+    "number": "UE17BT/SLG-1-014",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682799,
+    "name": "Sung Jinwoo (015)",
+    "number": "UE17BT/SLG-1-015",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682800,
+    "name": "Sung Jinwoo (016)",
+    "number": "UE17BT/SLG-1-016",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.11,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682801,
+    "name": "Sung Jinwoo (017)",
+    "number": "UE17BT/SLG-1-017",
+    "prices": [
+     {
+      "lowPrice": 0.25,
+      "marketPrice": 0.29,
+      "midPrice": 0.32,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682802,
+    "name": "Sung Jinwoo (018)",
+    "number": "UE17BT/SLG-1-018",
+    "prices": [
+     {
+      "lowPrice": 0.22,
+      "marketPrice": 0.31,
+      "midPrice": 0.32,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682803,
+    "name": "Sung Jinwoo (019)",
+    "number": "UE17BT/SLG-1-019",
+    "prices": [
+     {
+      "lowPrice": 0.09,
+      "marketPrice": 0.19,
+      "midPrice": 0.25,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682804,
+    "name": "Sung Jinwoo (020)",
+    "number": "UE17BT/SLG-1-020",
+    "prices": [
+     {
+      "lowPrice": 0.03,
+      "marketPrice": 0.15,
+      "midPrice": 0.21,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682805,
+    "name": "Sung Jinwoo (021)",
+    "number": "UE17BT/SLG-1-021",
+    "prices": [
+     {
+      "lowPrice": 2.5,
+      "marketPrice": 3.03,
+      "midPrice": 4.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682806,
+    "name": "Sung Jinwoo (022) (SR***)",
+    "number": "UE17BT/SLG-1-022",
+    "prices": [
+     {
+      "lowPrice": 4300.0,
+      "marketPrice": 4598.55,
+      "midPrice": 4300.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR***"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682807,
+    "name": "Sung Jinwoo (022)",
+    "number": "UE17BT/SLG-1-022",
+    "prices": [
+     {
+      "lowPrice": 9.3,
+      "marketPrice": 11.75,
+      "midPrice": 16.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682808,
+    "name": "Sung Il-hwan",
+    "number": "UE17BT/SLG-1-023",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682809,
+    "name": "Kang Taeshik",
+    "number": "UE17BT/SLG-1-024",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682810,
+    "name": "Lee Joohee",
+    "number": "UE17BT/SLG-1-025",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682811,
+    "name": "Yoo Jinho (026)",
+    "number": "UE17BT/SLG-1-026",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.17,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682813,
+    "name": "Iron",
+    "number": "UE17BT/SLG-1-027",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.09,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682816,
+    "name": "Igris",
+    "number": "UE17BT/SLG-1-028",
+    "prices": [
+     {
+      "lowPrice": 0.12,
+      "marketPrice": 0.22,
+      "midPrice": 0.25,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682818,
+    "name": "Kaisel",
+    "number": "UE17BT/SLG-1-029",
+    "prices": [
+     {
+      "lowPrice": 0.1,
+      "marketPrice": 0.21,
+      "midPrice": 0.25,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682819,
+    "name": "Tusk",
+    "number": "UE17BT/SLG-1-031",
+    "prices": [
+     {
+      "lowPrice": 0.08,
+      "marketPrice": 0.15,
+      "midPrice": 0.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682820,
+    "name": "Tank",
+    "number": "UE17BT/SLG-1-032",
+    "prices": [
+     {
+      "lowPrice": 0.18,
+      "marketPrice": 0.24,
+      "midPrice": 0.26,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682821,
+    "name": "Beru",
+    "number": "UE17BT/SLG-1-033",
+    "prices": [
+     {
+      "lowPrice": 0.04,
+      "marketPrice": 0.14,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682822,
+    "name": "Monarch's Domain",
+    "number": "UE17BT/SLG-1-035",
+    "prices": [
+     {
+      "lowPrice": 0.12,
+      "marketPrice": 0.21,
+      "midPrice": 0.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682826,
+    "name": "I Want to Catch Up to Him",
+    "number": "UE17BT/SLG-1-036",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682827,
+    "name": "Han Song-yi (041)",
+    "number": "UE17BT/SLG-1-041",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682828,
+    "name": "Song Chiyul",
+    "number": "UE17BT/SLG-1-042",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682829,
+    "name": "Sung Jinah (043)",
+    "number": "UE17BT/SLG-1-043",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.1,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682830,
+    "name": "Sung Jinah (044) (SR*)",
+    "number": "UE17BT/SLG-1-044",
+    "prices": [
+     {
+      "lowPrice": 3.5,
+      "marketPrice": 4.64,
+      "midPrice": 5.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682831,
+    "name": "Sung Jinah (044)",
+    "number": "UE17BT/SLG-1-044",
+    "prices": [
+     {
+      "lowPrice": 0.2,
+      "marketPrice": 0.35,
+      "midPrice": 0.82,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682832,
+    "name": "Sung Jinwoo (045)",
+    "number": "UE17BT/SLG-1-045",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682834,
+    "name": "Sung Jinwoo (048)",
+    "number": "UE17BT/SLG-1-048",
+    "prices": [
+     {
+      "lowPrice": 0.22,
+      "marketPrice": 0.43,
+      "midPrice": 0.98,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682835,
+    "name": "Sung Jinwoo (049)",
+    "number": "UE17BT/SLG-1-049",
+    "prices": [
+     {
+      "lowPrice": 0.25,
+      "marketPrice": 1.49,
+      "midPrice": 2.9,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682836,
+    "name": "Lee Joohee (050)",
+    "number": "UE17BT/SLG-1-050",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682837,
+    "name": "Lee Joohee (051)",
+    "number": "UE17BT/SLG-1-051",
+    "prices": [
+     {
+      "lowPrice": 0.59,
+      "marketPrice": 0.8,
+      "midPrice": 1.47,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682838,
+    "name": "Yoo Jinho (052)",
+    "number": "UE17BT/SLG-1-052",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682840,
+    "name": "Yoo Jinho (053)",
+    "number": "UE17BT/SLG-1-053",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682841,
+    "name": "Yoo Jinho (053) (R*)",
+    "number": "UE17BT/SLG-1-053",
+    "prices": [
+     {
+      "lowPrice": 3.0,
+      "marketPrice": 3.94,
+      "midPrice": 8.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682843,
+    "name": "Lim Tae-gyu",
+    "number": "UE17BT/SLG-1-054",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.09,
+      "midPrice": 0.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682844,
+    "name": "Cha Hae-in (055)",
+    "number": "UE17BT/SLG-1-055",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682845,
+    "name": "Cha Hae-in (056)",
+    "number": "UE17BT/SLG-1-056",
+    "prices": [
+     {
+      "lowPrice": 0.04,
+      "marketPrice": 0.13,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682846,
+    "name": "Cha Hae-in (057)",
+    "number": "UE17BT/SLG-1-057",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.1,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682848,
+    "name": "Cha Hae-in (058)",
+    "number": "UE17BT/SLG-1-058",
+    "prices": [
+     {
+      "lowPrice": 1.25,
+      "marketPrice": 1.74,
+      "midPrice": 2.48,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682851,
+    "name": "Cha Hae-in (058) (SR***)",
+    "number": "UE17BT/SLG-1-058",
+    "prices": null,
+    "rarity": "SR***"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682856,
+    "name": "Baek Yoonho (R*)",
+    "number": "UE17BT/SLG-1-059",
+    "prices": [
+     {
+      "lowPrice": 4.01,
+      "marketPrice": 4.95,
+      "midPrice": 5.88,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682860,
+    "name": "Min Byung-gu (U*)",
+    "number": "UE17BT/SLG-1-061",
+    "prices": [
+     {
+      "lowPrice": 2.0,
+      "marketPrice": 2.31,
+      "midPrice": 2.84,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "U*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682862,
+    "name": "Choi Jong-in (062)",
+    "number": "UE17BT/SLG-1-062",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682864,
+    "name": "Choi Jong-in (063)",
+    "number": "UE17BT/SLG-1-063",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.1,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682867,
+    "name": "Choi Jong-in (064)",
+    "number": "UE17BT/SLG-1-064",
+    "prices": [
+     {
+      "lowPrice": 0.45,
+      "marketPrice": 0.8,
+      "midPrice": 1.22,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "SR"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682868,
+    "name": "Kumamoto Atsushi",
+    "number": "UE17BT/SLG-1-065",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.09,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682869,
+    "name": "Izawa Ippei",
+    "number": "UE17BT/SLG-1-066",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.05,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682870,
+    "name": "Tawata Kanae",
+    "number": "UE17BT/SLG-1-067",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682872,
+    "name": "KEI",
+    "number": "UE17BT/SLG-1-068",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682873,
+    "name": "Tanaka Kenzo",
+    "number": "UE17BT/SLG-1-069",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.07,
+      "midPrice": 0.13,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682875,
+    "name": "Fujishima Tatsumi",
+    "number": "UE17BT/SLG-1-070",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682877,
+    "name": "Ishida Mari",
+    "number": "UE17BT/SLG-1-071",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682879,
+    "name": "Shimizu Akari",
+    "number": "UE17BT/SLG-1-072",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.07,
+      "midPrice": 0.17,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682880,
+    "name": "Goto Ryuji",
+    "number": "UE17BT/SLG-1-073",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.08,
+      "midPrice": 0.2,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682881,
+    "name": "Hoshino Minoru",
+    "number": "UE17BT/SLG-1-074",
+    "prices": [
+     {
+      "lowPrice": 0.08,
+      "marketPrice": 0.09,
+      "midPrice": 0.2,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682882,
+    "name": "I've Been Leveling Up This Whole Time",
+    "number": "UE17BT/SLG-1-076",
+    "prices": [
+     {
+      "lowPrice": 0.04,
+      "marketPrice": 0.13,
+      "midPrice": 0.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682885,
+    "name": "Initiate Jeju Island Raid",
+    "number": "UE17BT/SLG-1-077",
+    "prices": [
+     {
+      "lowPrice": 0.09,
+      "marketPrice": 0.17,
+      "midPrice": 0.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682886,
+    "name": "Full Recovery",
+    "number": "UE17BT/SLG-1-078",
+    "prices": [
+     {
+      "lowPrice": 0.07,
+      "marketPrice": 0.13,
+      "midPrice": 0.21,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682887,
+    "name": "Potion",
+    "number": "UE17BT/SLG-1-079",
+    "prices": [
+     {
+      "lowPrice": 0.02,
+      "marketPrice": 0.16,
+      "midPrice": 0.22,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682888,
+    "name": "The Dancer",
+    "number": "UE17BT/SLG-1-080",
+    "prices": [
+     {
+      "lowPrice": 0.01,
+      "marketPrice": 0.06,
+      "midPrice": 0.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682890,
+    "name": "Action Point Card (AP01)",
+    "number": "UE17BT/SLG-1-AP01",
+    "prices": [
+     {
+      "lowPrice": 99.0,
+      "marketPrice": 107.06,
+      "midPrice": 106.38,
+      "subTypeName": "Normal"
+     },
+     {
+      "lowPrice": 94.99,
+      "marketPrice": 135.33,
+      "midPrice": 142.5,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682891,
+    "name": "Action Point Card (AP02)",
+    "number": "UE17BT/SLG-1-AP02",
+    "prices": [
+     {
+      "lowPrice": 59.99,
+      "marketPrice": 71.56,
+      "midPrice": 75.98,
+      "subTypeName": "Foil"
+     },
+     {
+      "lowPrice": 69.51,
+      "marketPrice": 72.77,
+      "midPrice": 72.5,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682892,
+    "name": "Action Point Card (AP03)",
+    "number": "UE17BT/SLG-1-AP03",
+    "prices": [
+     {
+      "lowPrice": 25.06,
+      "marketPrice": 29.1,
+      "midPrice": 35.95,
+      "subTypeName": "Normal"
+     },
+     {
+      "lowPrice": 30.0,
+      "marketPrice": 30.14,
+      "midPrice": 54.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682893,
+    "name": "Action Point Card (AP04)",
+    "number": "UE17BT/SLG-1-AP04",
+    "prices": [
+     {
+      "lowPrice": 38.41,
+      "marketPrice": null,
+      "midPrice": 39.46,
+      "subTypeName": "Normal"
+     },
+     {
+      "lowPrice": 26.7,
+      "marketPrice": 27.06,
+      "midPrice": 27.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682894,
+    "name": "Action Point Card (AP05)",
+    "number": "UE17BT/SLG-1-AP05",
+    "prices": [
+     {
+      "lowPrice": 248.75,
+      "marketPrice": 246.65,
+      "midPrice": 350.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682895,
+    "name": "Action Point Card (AP06)",
+    "number": "UE17BT/SLG-1-AP06",
+    "prices": [
+     {
+      "lowPrice": 46.68,
+      "marketPrice": 38.01,
+      "midPrice": 49.51,
+      "subTypeName": "Foil"
+     },
+     {
+      "lowPrice": 42.6,
+      "marketPrice": 42.6,
+      "midPrice": 43.35,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682896,
+    "name": "Action Point Card (AP07)",
+    "number": "UE17BT/SLG-1-AP07",
+    "prices": [
+     {
+      "lowPrice": 0.3,
+      "marketPrice": 0.45,
+      "midPrice": 0.5,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682897,
+    "name": "Action Point Card (AP08)",
+    "number": "UE17BT/SLG-1-AP08",
+    "prices": [
+     {
+      "lowPrice": 0.34,
+      "marketPrice": 0.43,
+      "midPrice": 0.49,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682898,
+    "name": "Action Point Card (AP09)",
+    "number": "UE17BT/SLG-1-AP09",
+    "prices": [
+     {
+      "lowPrice": 3.5,
+      "marketPrice": 3.64,
+      "midPrice": 4.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682899,
+    "name": "Action Point Card (AP10)",
+    "number": "UE17BT/SLG-1-AP10",
+    "prices": [
+     {
+      "lowPrice": 0.1,
+      "marketPrice": 0.28,
+      "midPrice": 0.35,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682900,
+    "name": "Action Point Card (AP11)",
+    "number": "UE17BT/SLG-1-AP11",
+    "prices": [
+     {
+      "lowPrice": 0.88,
+      "marketPrice": 1.06,
+      "midPrice": 1.08,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 682901,
+    "name": "Action Point Card (AP12)",
+    "number": "UE17BT/SLG-1-AP12",
+    "prices": [
+     {
+      "lowPrice": 0.18,
+      "marketPrice": 0.32,
+      "midPrice": 0.45,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "AP"
+   },
+   {
+    "group": "UE17BT",
+    "id": 684984,
+    "name": "Action Point Card (AP01*) (Serial Numbered)",
+    "number": "UE17BT/SLG-1-AP01*",
+    "prices": null,
+    "rarity": "AP*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 684985,
+    "name": "Action Point Card (AP02*) (Serial Numbered)",
+    "number": "UE17BT/SLG-1-AP02*",
+    "prices": null,
+    "rarity": "AP*"
+   },
+   {
+    "group": "UE17BT",
+    "id": 685010,
+    "name": "SOLO LEVELING - Box Promotion Pack",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 5.99,
+      "marketPrice": 7.11,
+      "midPrice": 8.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT",
+    "id": 685012,
+    "name": "Sung Jinwoo (015) (Box Topper Foil)",
+    "number": "UE17BT/SLG-1-015",
+    "prices": [
+     {
+      "lowPrice": 0.1,
+      "marketPrice": 0.45,
+      "midPrice": 0.6,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 685013,
+    "name": "Shadow Soldiers (Box Topper Foil)",
+    "number": "UE17BT/SLG-1-030",
+    "prices": [
+     {
+      "lowPrice": 6.59,
+      "marketPrice": 6.37,
+      "midPrice": 6.59,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 685014,
+    "name": "Sung Jinah (043) (Box Topper Foil)",
+    "number": "UE17BT/SLG-1-043",
+    "prices": [
+     {
+      "lowPrice": 0.17,
+      "marketPrice": 0.26,
+      "midPrice": 0.4,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 685015,
+    "name": "Sung Jinwoo (045) (Box Topper Foil)",
+    "number": "UE17BT/SLG-1-045",
+    "prices": [
+     {
+      "lowPrice": 0.1,
+      "marketPrice": 0.29,
+      "midPrice": 0.4,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 685016,
+    "name": "Cha Hae-in (055) (Box Topper Foil)",
+    "number": "UE17BT/SLG-1-055",
+    "prices": [
+     {
+      "lowPrice": 0.16,
+      "marketPrice": 0.25,
+      "midPrice": 0.5,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT",
+    "id": 709842,
+    "name": "SOLO LEVELING - Booster Box (Second Edition)",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 119.9,
+      "marketPrice": 110.19,
+      "midPrice": 130.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT",
+    "id": 709843,
+    "name": "SOLO LEVELING - Booster Pack (Second Edition)",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 20.0,
+      "marketPrice": null,
+      "midPrice": 20.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 679795,
+    "name": "SOLO LEVELING - Premium Release Event Pack",
+    "number": null,
+    "prices": [
+     {
+      "lowPrice": 18.0,
+      "marketPrice": 31.67,
+      "midPrice": 31.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": null
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684691,
+    "name": "Ma Dongwook",
+    "number": "UE17BT/SLG-1-060",
+    "prices": [
+     {
+      "lowPrice": 0.4,
+      "marketPrice": 0.51,
+      "midPrice": 0.86,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684692,
+    "name": "Demon's Castle",
+    "number": "UE17BT/SLG-1-034",
+    "prices": [
+     {
+      "lowPrice": 3.98,
+      "marketPrice": 3.98,
+      "midPrice": 3.98,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684693,
+    "name": "Elixir of Life",
+    "number": "UE17BT/SLG-1-037",
+    "prices": [
+     {
+      "lowPrice": 1.99,
+      "marketPrice": 2.38,
+      "midPrice": 4.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684694,
+    "name": "Shadow Soldiers",
+    "number": "UE17BT/SLG-1-030",
+    "prices": [
+     {
+      "lowPrice": 8.0,
+      "marketPrice": 8.78,
+      "midPrice": 9.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684695,
+    "name": "Han Song-yi (001)",
+    "number": "UE17BT/SLG-1-001",
+    "prices": [
+     {
+      "lowPrice": 0.38,
+      "marketPrice": 0.46,
+      "midPrice": 0.7,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684696,
+    "name": "Park Heejin (005)",
+    "number": "UE17BT/SLG-1-005",
+    "prices": [
+     {
+      "lowPrice": 0.52,
+      "marketPrice": 0.64,
+      "midPrice": 0.67,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684697,
+    "name": "Esil (007)",
+    "number": "UE17BT/SLG-1-007",
+    "prices": [
+     {
+      "lowPrice": 0.42,
+      "marketPrice": 0.62,
+      "midPrice": 1.16,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684698,
+    "name": "Cha Hae-in (009)",
+    "number": "UE17BT/SLG-1-009",
+    "prices": [
+     {
+      "lowPrice": 0.49,
+      "marketPrice": 0.61,
+      "midPrice": 0.74,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684699,
+    "name": "Park Kyunghye",
+    "number": "UE17BT/SLG-1-014",
+    "prices": [
+     {
+      "lowPrice": 0.29,
+      "marketPrice": 0.44,
+      "midPrice": 0.54,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684700,
+    "name": "Sung Jinwoo (015)",
+    "number": "UE17BT/SLG-1-015",
+    "prices": [
+     {
+      "lowPrice": 1.99,
+      "marketPrice": 2.24,
+      "midPrice": 2.15,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684701,
+    "name": "Sung Jinwoo (016)",
+    "number": "UE17BT/SLG-1-016",
+    "prices": [
+     {
+      "lowPrice": 0.59,
+      "marketPrice": 0.73,
+      "midPrice": 0.79,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684702,
+    "name": "Kang Taeshik",
+    "number": "UE17BT/SLG-1-024",
+    "prices": [
+     {
+      "lowPrice": 0.3,
+      "marketPrice": 0.53,
+      "midPrice": 1.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684703,
+    "name": "Lee Joohee",
+    "number": "UE17BT/SLG-1-025",
+    "prices": [
+     {
+      "lowPrice": 0.99,
+      "marketPrice": 1.19,
+      "midPrice": 2.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684704,
+    "name": "Iron",
+    "number": "UE17BT/SLG-1-027",
+    "prices": [
+     {
+      "lowPrice": 0.99,
+      "marketPrice": 1.22,
+      "midPrice": 1.63,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684705,
+    "name": "Monarch's Domain",
+    "number": "UE17BT/SLG-1-035",
+    "prices": [
+     {
+      "lowPrice": 5.0,
+      "marketPrice": 8.13,
+      "midPrice": 5.57,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684706,
+    "name": "I Want to Catch Up to Him",
+    "number": "UE17BT/SLG-1-036",
+    "prices": [
+     {
+      "lowPrice": 2.41,
+      "marketPrice": 3.2,
+      "midPrice": 3.19,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684707,
+    "name": "Song Chiyul",
+    "number": "UE17BT/SLG-1-042",
+    "prices": [
+     {
+      "lowPrice": 0.76,
+      "marketPrice": 0.93,
+      "midPrice": 1.59,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684708,
+    "name": "Sung Jinah (043)",
+    "number": "UE17BT/SLG-1-043",
+    "prices": [
+     {
+      "lowPrice": 1.25,
+      "marketPrice": 1.79,
+      "midPrice": 1.85,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684709,
+    "name": "Sung Jinwoo (045)",
+    "number": "UE17BT/SLG-1-045",
+    "prices": [
+     {
+      "lowPrice": 0.4,
+      "marketPrice": 0.81,
+      "midPrice": 0.77,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684710,
+    "name": "Lee Joohee (050)",
+    "number": "UE17BT/SLG-1-050",
+    "prices": [
+     {
+      "lowPrice": 0.4,
+      "marketPrice": 0.83,
+      "midPrice": 0.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684711,
+    "name": "Yoo Jinho (052)",
+    "number": "UE17BT/SLG-1-052",
+    "prices": [
+     {
+      "lowPrice": 0.23,
+      "marketPrice": 0.53,
+      "midPrice": 0.95,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684712,
+    "name": "Lim Tae-gyu",
+    "number": "UE17BT/SLG-1-054",
+    "prices": [
+     {
+      "lowPrice": 0.2,
+      "marketPrice": 0.51,
+      "midPrice": 0.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684713,
+    "name": "Cha Hae-in (055)",
+    "number": "UE17BT/SLG-1-055",
+    "prices": [
+     {
+      "lowPrice": 0.93,
+      "marketPrice": 1.18,
+      "midPrice": 1.23,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684714,
+    "name": "Choi Jong-in (062)",
+    "number": "UE17BT/SLG-1-062",
+    "prices": [
+     {
+      "lowPrice": 1.25,
+      "marketPrice": 1.94,
+      "midPrice": 2.58,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684715,
+    "name": "Izawa Ippei",
+    "number": "UE17BT/SLG-1-066",
+    "prices": [
+     {
+      "lowPrice": 0.42,
+      "marketPrice": 0.58,
+      "midPrice": 0.83,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684716,
+    "name": "KEI",
+    "number": "UE17BT/SLG-1-068",
+    "prices": [
+     {
+      "lowPrice": 0.25,
+      "marketPrice": 0.57,
+      "midPrice": 0.62,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684717,
+    "name": "Tanaka Kenzo",
+    "number": "UE17BT/SLG-1-069",
+    "prices": [
+     {
+      "lowPrice": 0.2,
+      "marketPrice": 0.34,
+      "midPrice": 0.37,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684718,
+    "name": "Fujishima Tatsumi",
+    "number": "UE17BT/SLG-1-070",
+    "prices": [
+     {
+      "lowPrice": 0.4,
+      "marketPrice": 0.63,
+      "midPrice": 1.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684719,
+    "name": "Ishida Mari",
+    "number": "UE17BT/SLG-1-071",
+    "prices": [
+     {
+      "lowPrice": 0.79,
+      "marketPrice": 1.03,
+      "midPrice": 1.97,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684720,
+    "name": "The Dancer",
+    "number": "UE17BT/SLG-1-080",
+    "prices": [
+     {
+      "lowPrice": 0.25,
+      "marketPrice": 0.56,
+      "midPrice": 1.06,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684721,
+    "name": "Sung Jinwoo (047)",
+    "number": "UE17BT/SLG-1-047",
+    "prices": [
+     {
+      "lowPrice": 0.96,
+      "marketPrice": 1.59,
+      "midPrice": 1.59,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684722,
+    "name": "Sung Jinwoo (046)",
+    "number": "UE17BT/SLG-1-046",
+    "prices": [
+     {
+      "lowPrice": 0.6,
+      "marketPrice": 0.86,
+      "midPrice": 1.68,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684723,
+    "name": "Daily Quest",
+    "number": "UE17BT/SLG-1-075",
+    "prices": [
+     {
+      "lowPrice": 2.99,
+      "marketPrice": 4.22,
+      "midPrice": 4.35,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684724,
+    "name": "Min Byung-gu",
+    "number": "UE17BT/SLG-1-061",
+    "prices": [
+     {
+      "lowPrice": 0.5,
+      "marketPrice": 0.85,
+      "midPrice": 1.06,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684725,
+    "name": "Arise",
+    "number": "UE17BT/SLG-1-038",
+    "prices": [
+     {
+      "lowPrice": 19.74,
+      "marketPrice": 24.95,
+      "midPrice": 19.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684726,
+    "name": "Shadow Monarch",
+    "number": "UE17BT/SLG-1-039",
+    "prices": [
+     {
+      "lowPrice": 13.99,
+      "marketPrice": 13.94,
+      "midPrice": 20.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684727,
+    "name": "Mutilation",
+    "number": "UE17BT/SLG-1-040",
+    "prices": [
+     {
+      "lowPrice": 5.0,
+      "marketPrice": 8.25,
+      "midPrice": 8.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684728,
+    "name": "Park Heejin (006)",
+    "number": "UE17BT/SLG-1-006",
+    "prices": [
+     {
+      "lowPrice": 0.69,
+      "marketPrice": 0.78,
+      "midPrice": 1.31,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684729,
+    "name": "Cha Hae-in (010)",
+    "number": "UE17BT/SLG-1-010",
+    "prices": [
+     {
+      "lowPrice": 0.46,
+      "marketPrice": 0.65,
+      "midPrice": 1.9,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684730,
+    "name": "Go Gunhee",
+    "number": "UE17BT/SLG-1-012",
+    "prices": [
+     {
+      "lowPrice": 0.44,
+      "marketPrice": 0.85,
+      "midPrice": 1.18,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684731,
+    "name": "Sung Jinah (013)",
+    "number": "UE17BT/SLG-1-013",
+    "prices": [
+     {
+      "lowPrice": 0.48,
+      "marketPrice": 0.53,
+      "midPrice": 0.94,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684732,
+    "name": "Sung Jinwoo (017)",
+    "number": "UE17BT/SLG-1-017",
+    "prices": [
+     {
+      "lowPrice": 3.5,
+      "marketPrice": 5.62,
+      "midPrice": 5.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684733,
+    "name": "Sung Jinwoo (018)",
+    "number": "UE17BT/SLG-1-018",
+    "prices": [
+     {
+      "lowPrice": 1.98,
+      "marketPrice": 3.64,
+      "midPrice": 3.68,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684734,
+    "name": "Sung Il-hwan",
+    "number": "UE17BT/SLG-1-023",
+    "prices": [
+     {
+      "lowPrice": 1.99,
+      "marketPrice": 2.09,
+      "midPrice": 2.73,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684735,
+    "name": "Yoo Jinho (026)",
+    "number": "UE17BT/SLG-1-026",
+    "prices": [
+     {
+      "lowPrice": 0.3,
+      "marketPrice": 0.38,
+      "midPrice": 0.49,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684736,
+    "name": "Tusk",
+    "number": "UE17BT/SLG-1-031",
+    "prices": [
+     {
+      "lowPrice": 1.24,
+      "marketPrice": 1.69,
+      "midPrice": 1.76,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684737,
+    "name": "Tank",
+    "number": "UE17BT/SLG-1-032",
+    "prices": [
+     {
+      "lowPrice": 1.4,
+      "marketPrice": 1.91,
+      "midPrice": 1.9,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684738,
+    "name": "Han Song-yi (041)",
+    "number": "UE17BT/SLG-1-041",
+    "prices": [
+     {
+      "lowPrice": 0.6,
+      "marketPrice": 0.81,
+      "midPrice": 1.25,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684739,
+    "name": "Cha Hae-in (056)",
+    "number": "UE17BT/SLG-1-056",
+    "prices": [
+     {
+      "lowPrice": 0.94,
+      "marketPrice": 1.48,
+      "midPrice": 1.68,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684740,
+    "name": "Choi Jong-in (063)",
+    "number": "UE17BT/SLG-1-063",
+    "prices": [
+     {
+      "lowPrice": 2.48,
+      "marketPrice": 3.76,
+      "midPrice": 4.23,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684741,
+    "name": "Kumamoto Atsushi",
+    "number": "UE17BT/SLG-1-065",
+    "prices": [
+     {
+      "lowPrice": 0.75,
+      "marketPrice": 1.02,
+      "midPrice": 1.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684742,
+    "name": "Shimizu Akari",
+    "number": "UE17BT/SLG-1-072",
+    "prices": [
+     {
+      "lowPrice": 1.46,
+      "marketPrice": 1.54,
+      "midPrice": 1.77,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684743,
+    "name": "Hoshino Minoru",
+    "number": "UE17BT/SLG-1-074",
+    "prices": [
+     {
+      "lowPrice": 0.77,
+      "marketPrice": 0.84,
+      "midPrice": 0.99,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684744,
+    "name": "I've Been Leveling Up This Whole Time",
+    "number": "UE17BT/SLG-1-076",
+    "prices": [
+     {
+      "lowPrice": 1.0,
+      "marketPrice": 2.56,
+      "midPrice": 2.75,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684745,
+    "name": "Initiate Jeju Island Raid",
+    "number": "UE17BT/SLG-1-077",
+    "prices": [
+     {
+      "lowPrice": 1.38,
+      "marketPrice": 2.23,
+      "midPrice": 2.5,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684746,
+    "name": "Full Recovery",
+    "number": "UE17BT/SLG-1-078",
+    "prices": [
+     {
+      "lowPrice": 3.49,
+      "marketPrice": 4.92,
+      "midPrice": 6.8,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684747,
+    "name": "Potion",
+    "number": "UE17BT/SLG-1-079",
+    "prices": [
+     {
+      "lowPrice": 0.99,
+      "marketPrice": 2.16,
+      "midPrice": 2.97,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684748,
+    "name": "Sung Jinwoo (047) (Release Event Participation)",
+    "number": "UE17BT/SLG-1-047",
+    "prices": [
+     {
+      "lowPrice": 0.25,
+      "marketPrice": 0.42,
+      "midPrice": 1.0,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "U"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684749,
+    "name": "Sung Jinwoo (016) (Release Event Participation)",
+    "number": "UE17BT/SLG-1-016",
+    "prices": [
+     {
+      "lowPrice": 0.5,
+      "marketPrice": 0.88,
+      "midPrice": 1.41,
+      "subTypeName": "Normal"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684750,
+    "name": "Sung Jinwoo (016) (Release Event Winner)",
+    "number": "UE17BT/SLG-1-016",
+    "prices": [
+     {
+      "lowPrice": 20.0,
+      "marketPrice": 31.04,
+      "midPrice": 34.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684758,
+    "name": "Sung Jinwoo (020) (R*)",
+    "number": "UEPR/SLG-1-020",
+    "prices": [
+     {
+      "lowPrice": 84.94,
+      "marketPrice": 88.4,
+      "midPrice": 87.49,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684760,
+    "name": "Shadow Soldiers (C*)",
+    "number": "UE17BT/SLG-1-030",
+    "prices": [
+     {
+      "lowPrice": 300.0,
+      "marketPrice": 258.81,
+      "midPrice": 399.99,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "C*"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684761,
+    "name": "Sung Jinwoo (046) (U*)",
+    "number": "UE17BT/SLG-1-046",
+    "prices": [
+     {
+      "lowPrice": 45.0,
+      "marketPrice": 45.16,
+      "midPrice": 59.0,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "U*"
+   },
+   {
+    "group": "UE17BT_RE",
+    "id": 684763,
+    "name": "Cha Hae-in (057) (R*)",
+    "number": "UE17BT/SLG-1-057",
+    "prices": [
+     {
+      "lowPrice": 25.0,
+      "marketPrice": 44.54,
+      "midPrice": 44.08,
+      "subTypeName": "Foil"
+     }
+    ],
+    "rarity": "R*"
+   }
+  ],
+  "shops": {
+   "breakthecase": [
+    [
+     "Leveling Up Together, Mito - Animation Sword Art Online 10th Anniversary (Super Rare) [SAO/S100-046]",
+     "1.80",
+     true
+    ]
+   ],
+   "brickznmore": [
+    [
+     "LEGO® Star Wars™ 75243 Slave I™ – 20 Jahre LEGO Star Wars *EOL*",
+     "162.50",
+     true
+    ],
+    [
+     "Warhammer 40.000 - Kill Team: Nemesis Operatives EN (102-15EN)",
+     "30.00",
+     true
+    ]
+   ],
+   "cardcollector": [],
+   "chococards": [],
+   "collgamers": [],
+   "fantasiacards": [
+    [
+     "Epoch Con-X - Solo Leveling - Ascended - Display",
+     "49.99",
+     true
+    ],
+    [
+     "Mapniverse - Solo Leveling Volume 1 [KOR]",
+     "54.99",
+     true
+    ],
+    [
+     "Union Arena - Solo Leveling - Display [JP]",
+     "199.99",
+     true
+    ],
+    [
+     "Mapniverse - Solo Leveling Seoul Edition [KOR]",
+     "39.99",
+     true
+    ],
+    [
+     "Union Arena - Solo Leveling - Booster [JP]",
+     "12.99",
+     true
+    ],
+    [
+     "Union Arena - Solo Leveling - Booster [JP]",
+     "12.99",
+     true
+    ],
+    [
+     "Mapniverse - Solo Leveling Volume 2 - Display [KOR]",
+     "54.99",
+     true
+    ],
+    [
+     "Mapniverse - Solo Leveling Volume 2 - Booster [KOR]",
+     "5.99",
+     true
+    ]
+   ],
+   "pocketgames": "Expecting value: line 1 column 1 (char 0)",
+   "tcghaven": [],
+   "teamsamuringer": [],
+   "totalcards": [
+    [
+     "Solo Leveling - Challenger Series Deck",
+     "18.29",
+     false
+    ],
+    [
+     "Terra Mystica - Automa Solo Box",
+     "11.63",
+     false
+    ],
+    [
+     "BattleCON - Eliza Solo Fighter",
+     "7.46",
+     true
+    ],
+    [
+     "Yu-Gi-Oh! - The New Challengers - Super Edition - 1st Movement Solo (Super Rare) NECH-ENS10",
+     "0.07",
+     false
+    ],
+    [
+     "BattleCON - Anath Adrasteia - Solo Fighter",
+     "6.63",
+     false
+    ],
+    [
+     "BattleCON - Evil Hikaru Solo Fighter",
+     "6.63",
+     false
+    ],
+    [
+     "Mutants - Next Level",
+     "15.21",
+     false
+    ],
+    [
+     "BattleCON - Claus & Wyndhal Solo Fighter",
+     "7.46",
+     true
+    ],
+    [
+     "BattleCON - Lucius Solo Fighter",
+     "7.46",
+     true
+    ]
+   ]
+  }
+ },
  "groups": [
   {
    "abbreviation": "UE27BT",
@@ -1766,138 +6218,6 @@
   ]
  ],
  "news": {
-  "https://www.unionarena-tcg.com/eu/": {
-   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n<p>Additionally, a 404 Not Found\nerror was encountered while trying to use an ErrorDocument to handle the request.</p>\n</body></html>\n",
-   "lines": [
-    "404 Not Found",
-    "Not Found",
-    "The requested URL was not found on this server.",
-    "Additionally, a 404 Not Found",
-    "error was encountered while trying to use an ErrorDocument to handle the request."
-   ],
-   "status": 404
-  },
-  "https://www.unionarena-tcg.com/na/": {
-   "head": "<!doctype html>\r\n<html lang=\"en\">\r\n<head prefix=\"og: http://ogp.me/ns#\">\r\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/90bd4356-df91-41b2-8748-b702756c1830/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"90bd4356-df91-41b2-8748-b702756c1830\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-5PBB7CV');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <title>UNION ARENA｜UNIONARENA</title>\r\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n  <meta name=\"Keywords\" content=\"UNION ARENA,UNIONARENA,Trading Card Game,TCG,BANDAI\">\r\n  <meta name=\"Description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta property=\"og:type\" content=\"website\">\r\n  <meta property=\"og:title\" content=\"UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta property=\"og:url\" content=\"https://www.unionarena-tcg.com/na/\">\r\n  <meta property=\"og:site_name\" content=\"UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  <meta name=\"twitter:title\" content=\"UNION ARENA｜UNIONARENA\">\r\n  <meta name=\"twitter:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta name=\"theme-color\" content=\"#fff\">\r\n  <link rel=\"apple-touch-icon\" href=\"https://www.unionarena-tcg.com/na/webclip.png\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon_16.ico\" rel=\"icon\" sizes=\"16x16\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon.ico\" rel=\"icon\" sizes=\"any\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/ https://static.ads-twitter.com/ https://www.clarity.ms/ https://connect.facebook.net/ https://googleads.g.doubleclick.net/ https://scripts.clarity.ms/ https://cdnjs.cloudflare.com/ https://platform.twitter.com/; img-src 'self' https://t.co/ https://analytics.twitter.com/ https://cdn-apac.onetrust.com/ https://www.google.co.jp/ https://www.facebook.com/ https://www.google.com/ https://www.unionarena-tcg.com/ https://www.googletagmanager.com/ https://www.googleadservices.com/ https://connect.facebook.net/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\">\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.unionarena-tcg.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-HK\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-TW\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"sg\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"my\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"id\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"th\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-us\" href=\"https://www.unionarena-tcg.com/na/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.unionarena-tcg.com/na/\">  <link rel=\"stylesheet\" href=\"/css/lib/jquery.fancybox.min.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/simplebar.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/layout.css?261217\">\r\n  <link rel=\"stylesheet\" href=\"/na/css/layout_na.css?261217\">\r\n\r\n  <script src=\"/js/lib/jquery.min.js?v=3.6.0\"></script>\r\n  <script src=\"/js/lib/jquery.easing.1.4.min.js\"></script>\r\n  <script src=\"/js/lib/simplebar.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.fancybox.min.js\"></script>\r\n    <script src=\"/js/lib/lazyload.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.marquee.min.js\"></script>\r\n    <script src=\"/na/js/common_na.js?261217\"></script>\r\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n<link href=\"https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/swiper-bundle.min.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/jquery.mCustomScrollbar.min.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/top.css?261217\">\r\n  <link rel=\"stylesheet\" href=\"/na/css/top_na.css?261217\">\r\n  <script src=\"/js/lib/swiper-bundle.min.js\"></script>\r\n  <script src=\"/js/top.js?261217\"></script>\r\n  <script src=\"/na/js/top_na.js?261217\"></script>\r\n</head>\r\n\r\n<body id=\"top\">\r\n<!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5PBB7CV\"\r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n<div class=\"loaderWrap is-black\">\r\n  <div class=\"loader\">\r\n    <img class=\"loadLogo\" src=\"/images/common/logo_2nd_anniv_na.png\" alt=\"UNION ARENA\">\r\n    <div class=\"progBar\"><p class=\"bar\"></p></div>\r\n  </div>\r\n</div>\r\n  <header>\r\n    <div class=\"headerWrapper\">\r\n      <h1 class=\"titleLogoCol\">",
-   "lines": [
-    "UNION ARENA｜UNIONARENA",
-    "FOR BEGINNERS",
-    "PRODUCTS",
-    "GALLERY",
-    "EVENTS",
-    "CARD LIST",
-    "DECK LIST",
-    "Recommended Decks by Title",
-    "Top-Placing Decks",
-    "TITLES",
-    "FOR RETAILERS",
-    "SOCIAL MEDIA",
-    "December 25, 2026",
-    "\"PRODUCTS\" GURREN LAGANN [UE26BT] has been updated!",
-    "Japanese",
-    "Traditional Chinese",
-    "English(Asia)",
-    "English(U.S./Canada)",
-    "PICK UP",
-    "BOOSTER PACK GURREN LAGANN [UE26BT] has been updated",
-    "Dec. 25, 2026",
-    "UNION ARENA Online RARE BATTLE has been updated",
-    "Dec. 18, 2026",
-    "Top-Placing Decks has been updated",
-    "UNION ARENA Special 3on3 RARE BATTLE -My Hero Academia- has been added",
-    "BOOSTER PACK ONE PUNCH MAN Vol.2 [UEX09BT] has been added",
-    "Judge Program has been updated",
-    "Dec. 11, 2026",
-    "QUESTIONNAIRE has been updated",
-    "GALLERY has been added",
-    "CARD LIST has been added",
-    "Recommended Decks by Title has been updated",
-    "Dec. 04, 2026",
-    "Nov. 27, 2026",
-    "FAQ has been added",
-    "[Ended]My Hero Academia [UE25BT] Release Event has been added",
-    "VIDEO has been updated",
-    "Nov. 20, 2026",
-    "Championship 26-27 North America Finals has been updated",
-    "SPECIAL BOOSTER PACK My Hero Academia [UE25BT] has been updated",
-    "Nov. 13, 2026",
-    "Store Tournament 2027 Vol.1 has been added",
-    "My Hero Academia Demo Deck Event has been added",
-    "Nov. 06, 2026",
-    "CARD LIST has been updated",
-    "UNION ARENA Online RARE BATTLE has been added",
-    "Oct. 30, 2026",
-    "[Alert] Warning Regarding Unauthorized Programs Related to “Union Arena” has been added",
-    "Notice of Card Text Errata in the Union Arena BLEACH: Thousand-Year Blood War Vol.3 [UEX08BT] Booster Pack and Our Apology",
-    "UNION ARENA RARE BATTLE 2026 December has been added",
-    "BLEACH: Thousand-Year Blood War Special Release Event has been added",
-    "Oct. 23, 2026",
-    "TITLES has been added",
-    "Oct. 19, 2026",
-    "STARTER DECK ARKNIGHTS [UE31ST] has been added",
-    "SPECIAL BOOSTER PACK ARKNIGHTS [UE31BT] has been added",
-    "About Banned/Restricted Cards has been updated",
-    "Producer’s Message vol.6 has been added",
-    "Oct. 16, 2026",
-    "[Ended]UNION ARENA SPECIAL RARE BATTLE -GODDESS OF VICTORY: NIKKE- has been added",
-    "BLEACH: Thousand-Year Blood War Vol.3 [UEX08BT] has been updated",
-    "Advanced Deck BLEACH: Thousand-Year Blood War [UE01DC] has been updated",
-    "Oct. 09, 2026",
-    "Attendees of “Umamusume: Pretty Derby – 7th EVENT WORLD TOUR: THE STAGE in LOS ANGELES” Will Receive a Special Promo Card!",
-    "WELCOME TO UNION ARENA",
-    "''UNION ARENA'' is a",
-    "''COMMON RULES TRADING CARD GAME''",
-    "that allows you to play a card game",
-    "using each of your favorite characters,",
-    "and you only need to learn one set of rules.",
-    "Try out the Union Arena Trial Game",
-    "COOKIES SETTINGS",
-    "PRIVACY POLICY",
-    "CONTACT US",
-    "All images, text and data on this website may not be reproduced without permission.",
-    "Please note that the images used on this website may differ from the actual product as it is still under development.",
-    "*Apple, and the Apple logo are trademarks of Apple Inc. in North America or the local region. App Store is Apple Inc.’s service mark.",
-    "*Google Play and the Google Play logo are trademarks or registered trademarks of Google LLC.",
-    "©BANDAI",
-    "© Gege Akutami/Shueisha, JUJUTSU KAISEN Project",
-    "©P1998-2026 ©V・N・M",
-    "© Tite Kubo/Shueisha, TV TOKYO, dentsu, Pierrot",
-    "©SUNRISE／PROJECT L-GEASS",
-    "Character Design ©2006-2017 CLAMP・ST",
-    "©Koyoharu Gotoge / SHUEISHA, Aniplex, ufotable",
-    "©ONE, Yusuke Murata/SHUEISHA, Hero Association HQ",
-    "©Hiromu Arakawa/FA Project",
-    "©YUKI TABATA/SHUEISHA,TV TOKYO,BLACK CLOVER PROJECT",
-    "©2020 REKI KAWAHARA/KADOKAWA CORPORATION/SAO-P Project",
-    "©Hajime Isayama,Kodansha/\"ATTACK ON TITAN\"Production Committee. All Rights Reserved.",
-    "©Hajime Isayama, KODANSHA/\"ATTACK ON TITAN\" The Final Season Production Committee.",
-    "©Nobuhiro Watsuki/SHUEISHA, Rurouni Kenshin Committee",
-    "©SHIFT UP CORP.",
-    "© JAKDF 3rd Division © Naoya Matsumoto/SHUEISHA",
-    "© Yoshihiro Togashi 1990-1994",
-    "\"Yu Yu Hakusho\"/comics originally serialized in the WEEKLY SHONEN JUMP published by Shueisha Inc.",
-    "TV animation series \"Yu Yu Hakusho\" is produced by © Pierrot/Shueisha",
-    "©khara",
-    "©Solo Leveling Animation Partners",
-    "©Takeru Hokazono/SHUEISHA",
-    "©Sui Ishida/Shueisha,Tokyo Ghoul Production Committee",
-    "©Sui Ishida/Shueisha,Tokyo Ghoul:re Production Committee",
-    "©Tappei Nagatsuki,KADOKAWA/Re:ZERO3 PARTNERS",
-    "©Yuto Suzuki/SHUEISHA, SAKAMOTO DAYS PROJECT",
-    "©Tatsuki Fujimoto/SHUEISHA, MAPPA",
-    "© 2025 MAPPA/CHAINSAW MAN PROJECT ©Tatsuki Fujimoto/SHUEISHA",
-    "©Rumiko Takahashi / Shogakukan, Yomiuri TV, Sunrise 2009",
-    "© Taiki Kawakami, Fuse, KODANSHA/“Ten-Sura” Project",
-    "©Rikito Nakamura, Yukiko Nozawa/SHUEISHA/Production Committee Who Really, Really, Really, Really, REALLY Love You",
-    "© Kazuki Nakashima, Hiroyuki Imaishi, Project GURREN LAGANN",
-    "© Cygames, Inc.",
-    "© K. Horikoshi / Shueisha, My Hero Academia Project",
-    "©Katsura Hoshino/SHUEISHA",
-    "©Magica Quartet/Aniplex,Madoka Project",
-    "©Rifujinnamagonote/MFBOOKS/Mushoku Tensei Ⅲ Production Committee"
-   ],
-   "status": 200
-  },
   "https://www.unionarena-tcg.com/na/news/": {
    "head": "<!doctype html>\r\n<html lang=\"en\">\r\n<head prefix=\"og: http://ogp.me/ns#\">\r\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/90bd4356-df91-41b2-8748-b702756c1830/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"90bd4356-df91-41b2-8748-b702756c1830\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-5PBB7CV');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <title>NEWS｜UNION ARENA｜UNIONARENA</title>\r\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n  <meta name=\"Keywords\" content=\"UNION ARENA,UNIONARENA,Trading Card Game,TCG,BANDAI\">\r\n  <meta name=\"Description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta property=\"og:type\" content=\"article\">\r\n  <meta property=\"og:title\" content=\"NEWS｜UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta property=\"og:url\" content=\"https://www.unionarena-tcg.com/na/news/\">\r\n  <meta property=\"og:site_name\" content=\"UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  <meta name=\"twitter:title\" content=\"NEWS｜UNION ARENA｜UNIONARENA\">\r\n  <meta name=\"twitter:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta name=\"theme-color\" content=\"#fff\">\r\n  <link rel=\"apple-touch-icon\" href=\"https://www.unionarena-tcg.com/na/webclip.png\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon_16.ico\" rel=\"icon\" sizes=\"16x16\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon.ico\" rel=\"icon\" sizes=\"any\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/ https://static.ads-twitter.com/ https://www.clarity.ms/ https://connect.facebook.net/ https://googleads.g.doubleclick.net/ https://scripts.clarity.ms/ https://cdnjs.cloudflare.com/ https://platform.twitter.com/; img-src 'self' https://t.co/ https://analytics.twitter.com/ https://cdn-apac.onetrust.com/ https://www.google.co.jp/ https://www.facebook.com/ https://www.google.com/ https://www.unionarena-tcg.com/ https://www.googletagmanager.com/ https://www.googleadservices.com/ https://connect.facebook.net/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\">\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.unionarena-tcg.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-HK\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-TW\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"sg\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"my\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"id\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"th\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-us\" href=\"https://www.unionarena-tcg.com/na/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.unionarena-tcg.com/na/\">  <link rel=\"stylesheet\" href=\"/css/lib/jquery.fancybox.min.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/simplebar.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/layout.css?261217\">\r\n  <link rel=\"stylesheet\" href=\"/na/css/layout_na.css?261217\">\r\n\r\n  <script src=\"/js/lib/jquery.min.js?v=3.6.0\"></script>\r\n  <script src=\"/js/lib/jquery.easing.1.4.min.js\"></script>\r\n  <script src=\"/js/lib/simplebar.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.fancybox.min.js\"></script>\r\n    <script src=\"/js/lib/lazyload.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.marquee.min.js\"></script>\r\n    <script src=\"/na/js/common_na.js?261217\"></script>\r\n    <link rel=\"stylesheet\" href=\"/css/loader.css?261217\">\r\n  <script src=\"/js/loader.js?261217\"></script>\r\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n<link href=\"https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\r\n  <link rel=\"stylesheet\" href=\"/css/news.css?261217\">\n  <link rel=\"stylesheet\" href=\"/na/css/news_na.css?261217\">\n  <script src=\"/js/news.js?261217\"></script>\n</head>\r\n\r\n<body id=\"news\" class=\"newsIndex\">\r\n<!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5PBB7CV\"\r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n  <div class=\"loaderWrap is-black\">\r\n    <div class=\"loader\"><img class=\"loadLogo\" src=\"/images/common/logo_2nd_anniv_na.png\" alt=\"UNION ARENA\"></div>\r\n  </div>\r\n  <header>\r\n    <div class=\"headerWrapper\">\r\n      <h1 class=\"titleLogoCol\"><a class=\"titleLogo\" href=\"/na/\">UNION ARENA｜UNIONARENA</a></h1>\r\n      <div id=\"gnMenuCol\">\r\n        <span class=\"btnGnMenu js_btnGnMenu\">MENU</span>\r\n      <",
    "lines": [
@@ -2445,197 +6765,6 @@
     "Announcement in",
     "Metaverse Lobby",
     "No results",
-    "COOKIES SETTINGS",
-    "PRIVACY POLICY",
-    "CONTACT US",
-    "All images, text and data on this website may not be reproduced without permission.",
-    "Please note that the images used on this website may differ from the actual product as it is still under development.",
-    "*Apple, and the Apple logo are trademarks of Apple Inc. in North America or the local region. App Store is Apple Inc.’s service mark.",
-    "*Google Play and the Google Play logo are trademarks or registered trademarks of Google LLC.",
-    "©BANDAI",
-    "© Gege Akutami/Shueisha, JUJUTSU KAISEN Project",
-    "©P1998-2026 ©V・N・M",
-    "© Tite Kubo/Shueisha, TV TOKYO, dentsu, Pierrot",
-    "©SUNRISE／PROJECT L-GEASS",
-    "Character Design ©2006-2017 CLAMP・ST",
-    "©Koyoharu Gotoge / SHUEISHA, Aniplex, ufotable",
-    "©ONE, Yusuke Murata/SHUEISHA, Hero Association HQ",
-    "©Hiromu Arakawa/FA Project",
-    "©YUKI TABATA/SHUEISHA,TV TOKYO,BLACK CLOVER PROJECT",
-    "©2020 REKI KAWAHARA/KADOKAWA CORPORATION/SAO-P Project",
-    "©Hajime Isayama,Kodansha/\"ATTACK ON TITAN\"Production Committee. All Rights Reserved.",
-    "©Hajime Isayama, KODANSHA/\"ATTACK ON TITAN\" The Final Season Production Committee.",
-    "©Nobuhiro Watsuki/SHUEISHA, Rurouni Kenshin Committee",
-    "©SHIFT UP CORP.",
-    "© JAKDF 3rd Division © Naoya Matsumoto/SHUEISHA",
-    "© Yoshihiro Togashi 1990-1994",
-    "\"Yu Yu Hakusho\"/comics originally serialized in the WEEKLY SHONEN JUMP published by Shueisha Inc.",
-    "TV animation series \"Yu Yu Hakusho\" is produced by © Pierrot/Shueisha",
-    "©khara",
-    "©Solo Leveling Animation Partners",
-    "©Takeru Hokazono/SHUEISHA",
-    "©Sui Ishida/Shueisha,Tokyo Ghoul Production Committee",
-    "©Sui Ishida/Shueisha,Tokyo Ghoul:re Production Committee",
-    "©Tappei Nagatsuki,KADOKAWA/Re:ZERO3 PARTNERS",
-    "©Yuto Suzuki/SHUEISHA, SAKAMOTO DAYS PROJECT",
-    "©Tatsuki Fujimoto/SHUEISHA, MAPPA",
-    "© 2025 MAPPA/CHAINSAW MAN PROJECT ©Tatsuki Fujimoto/SHUEISHA",
-    "©Rumiko Takahashi / Shogakukan, Yomiuri TV, Sunrise 2009",
-    "© Taiki Kawakami, Fuse, KODANSHA/“Ten-Sura” Project",
-    "©Rikito Nakamura, Yukiko Nozawa/SHUEISHA/Production Committee Who Really, Really, Really, Really, REALLY Love You",
-    "© Kazuki Nakashima, Hiroyuki Imaishi, Project GURREN LAGANN",
-    "© Cygames, Inc.",
-    "© K. Horikoshi / Shueisha, My Hero Academia Project",
-    "©Katsura Hoshino/SHUEISHA",
-    "©Magica Quartet/Aniplex,Madoka Project",
-    "©Rifujinnamagonote/MFBOOKS/Mushoku Tensei Ⅲ Production Committee"
-   ],
-   "status": 200
-  },
-  "https://www.unionarena-tcg.com/na/products/": {
-   "head": "<!doctype html>\n<html lang=\"en\">\n<head prefix=\"og: http://ogp.me/ns#\">\n<script type=\"text/javascript\" src=\"https://cdn-apac.onetrust.com/consent/90bd4356-df91-41b2-8748-b702756c1830/OtAutoBlock.js\" ></script>\r\n<script src=\"https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js\"  type=\"text/javascript\" charset=\"UTF-8\" data-domain-script=\"90bd4356-df91-41b2-8748-b702756c1830\" ></script>\r\n<script type=\"text/javascript\">\r\nfunction OptanonWrapper() { }\r\n</script>\r\n<!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\r\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\r\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\r\n})(window,document,'script','dataLayer','GTM-5PBB7CV');</script>\r\n<!-- End Google Tag Manager -->\r\n  <meta charset=\"utf-8\">\r\n  <title>PRODUCTS｜UNION ARENA｜UNIONARENA</title>\r\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0\">\r\n  <meta name=\"format-detection\" content=\"telephone=no\">\r\n  <meta name=\"Keywords\" content=\"UNION ARENA,UNIONARENA,Trading Card Game,TCG,BANDAI\">\r\n  <meta name=\"Description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta property=\"og:type\" content=\"article\">\r\n  <meta property=\"og:title\" content=\"PRODUCTS｜UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta property=\"og:url\" content=\"https://www.unionarena-tcg.com/na/products/\">\r\n  <meta property=\"og:site_name\" content=\"UNION ARENA｜UNIONARENA\">\r\n  <meta property=\"og:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\r\n  <meta name=\"twitter:title\" content=\"PRODUCTS｜UNION ARENA｜UNIONARENA\">\r\n  <meta name=\"twitter:description\" content=\"UNION ARENA takes characters across different manga, anime and games and pit them against each other in card battles.\">\r\n  <meta name=\"twitter:image\" content=\"https://www.unionarena-tcg.com/na/ogp.png?v0\">\r\n  <meta name=\"theme-color\" content=\"#fff\">\r\n  <link rel=\"apple-touch-icon\" href=\"https://www.unionarena-tcg.com/na/webclip.png\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon_16.ico\" rel=\"icon\" sizes=\"16x16\">\r\n  <link href=\"https://www.unionarena-tcg.com/na/favicon.ico\" rel=\"icon\" sizes=\"any\">\r\n  <meta http-equiv=\"content-security-policy\" content=\"script-src 'self' 'unsafe-inline' https://cdn-apac.onetrust.com/ https://www.googletagmanager.com/ https://static.ads-twitter.com/ https://www.clarity.ms/ https://connect.facebook.net/ https://googleads.g.doubleclick.net/ https://scripts.clarity.ms/ https://cdnjs.cloudflare.com/ https://platform.twitter.com/; img-src 'self' https://t.co/ https://analytics.twitter.com/ https://cdn-apac.onetrust.com/ https://www.google.co.jp/ https://www.facebook.com/ https://www.google.com/ https://www.unionarena-tcg.com/ https://www.googletagmanager.com/ https://www.googleadservices.com/ https://connect.facebook.net/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/;\">\r\n  <link rel=\"alternate\" hreflang=\"ja\" href=\"https://www.unionarena-tcg.com/jp/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-HK\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"zh-cmn-Hant-TW\" href=\"https://www.unionarena-tcg.com/tc/\">\r\n  <link rel=\"alternate\" hreflang=\"sg\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"my\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"id\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"th\" href=\"https://www.unionarena-tcg.com/en/\">\r\n  <link rel=\"alternate\" hreflang=\"en-us\" href=\"https://www.unionarena-tcg.com/na/\">\r\n  <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.unionarena-tcg.com/na/\">  <link rel=\"stylesheet\" href=\"/css/lib/jquery.fancybox.min.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/simplebar.css\">\r\n  <link rel=\"stylesheet\" href=\"/css/layout.css?261217\">\r\n  <link rel=\"stylesheet\" href=\"/na/css/layout_na.css?261217\">\r\n\r\n  <script src=\"/js/lib/jquery.min.js?v=3.6.0\"></script>\r\n  <script src=\"/js/lib/jquery.easing.1.4.min.js\"></script>\r\n  <script src=\"/js/lib/simplebar.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.fancybox.min.js\"></script>\r\n    <script src=\"/js/lib/lazyload.min.js\"></script>\r\n      <script src=\"/js/lib/jquery.marquee.min.js\"></script>\r\n    <script src=\"/na/js/common_na.js?261217\"></script>\r\n    <link rel=\"stylesheet\" href=\"/css/loader.css?261217\">\r\n  <script src=\"/js/loader.js?261217\"></script>\r\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\r\n<link href=\"https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\" rel=\"stylesheet\">\r\n  <link rel=\"stylesheet\" href=\"/css/lib/swiper-bundle.min.css\">\n  <link rel=\"stylesheet\" href=\"/css/products.css?261217\">\n  <link rel=\"stylesheet\" href=\"/na/css/products_na.css?261217\">\n  <script src=\"/js/lib/swiper-bundle.min.js\"></script>\n  <script src=\"/na/js/products_na.js?261217\"></script>\n\n</head>\n\n<body id=\"products\" class=\"productsIndex\">\n<!-- Google Tag Manager (noscript) -->\r\n<noscript><iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-5PBB7CV\"\r\nheight=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe></noscript>\r\n<!-- End Google Tag Manager (noscript) -->\r\n  <div class=\"loaderWrap is-black\">\r\n    <div class=\"loader\"><img class=\"loadLogo\" src=\"/images/common/logo_2nd_anniv_na.png\" alt=\"UNION ARENA\"></div>\r\n  </div>\r\n  <header>\r\n    <div class=\"headerWrapper\">\r\n      <h1 class=\"titleLogoCol\"><a ",
-   "lines": [
-    "PRODUCTS｜UNION ARENA｜UNIONARENA",
-    "UNION ARENA｜UNIONARENA",
-    "FOR BEGINNERS",
-    "PRODUCTS",
-    "GALLERY",
-    "EVENTS",
-    "CARD LIST",
-    "DECK LIST",
-    "Recommended Decks by Title",
-    "Top-Placing Decks",
-    "TITLES",
-    "FOR RETAILERS",
-    "SOCIAL MEDIA",
-    "December 25, 2026",
-    "\"PRODUCTS\" GURREN LAGANN [UE26BT] has been updated!",
-    "Japanese",
-    "Traditional Chinese",
-    "English(Asia)",
-    "English(U.S./Canada)",
-    "Filter",
-    "Title Select",
-    "BLEACH: Thousand-Year Blood War",
-    "HUNTER X HUNTER",
-    "Jujutsu Kaisen",
-    "CODE GEASS Lelouch of the Rebellion",
-    "Demon Slayer: Kimetsu no Yaiba",
-    "ONE PUNCH MAN",
-    "Sword Art Online",
-    "Black Clover",
-    "FULLMETAL ALCHEMIST",
-    "Attack on Titan",
-    "Rurouni Kenshin",
-    "Kaiju No. 8",
-    "Yu Yu Hakusho: Ghost Files",
-    "GODDESS OF VICTORY: NIKKE",
-    "Evangelion: New Theatrical Edition",
-    "KAGURABACHI",
-    "SOLO LEVELING",
-    "Tokyo Ghoul",
-    "Re:ZERO -Starting Life in Another World-",
-    "SAKAMOTO DAYS",
-    "That Time I Got Reincarnated as a Slime",
-    "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
-    "CHAINSAW MAN",
-    "INUYASHA",
-    "My Hero Academia",
-    "GURREN LAGANN",
-    "Umamusume: Pretty Derby",
-    "D.Gray-man",
-    "Puella Magi Madoka Magica",
-    "Mushoku Tensei Jobless Reincarnation",
-    "ARKNIGHTS",
-    "Category",
-    "Category Select",
-    "PRECONSTRUCTED DECKS",
-    "BOOSTERS",
-    "COMING SOON",
-    "BOOSTER PACK",
-    "ONE PUNCH MAN Vol.2",
-    "Release Date",
-    "July 16, 2027",
-    "4.99USD",
-    "Special Booster Pack",
-    "June 18, 2027",
-    "Starter Deck",
-    "June 11, 2027",
-    "11.99USD",
-    "Booster Pack",
-    "May 21, 2027",
-    "April 30, 2027",
-    "March 19, 2027",
-    "February 12, 2027",
-    "February 5, 2027",
-    "January 22, 2027",
-    "No results",
-    "AVAILABLE NOW",
-    "SPECIAL BOOSTER PACK",
-    "December 11, 2026",
-    "BLEACH: Thousand-Year Blood War Vol.3",
-    "November 13, 2026",
-    "Advanced Deck",
-    "November 6, 2026",
-    "24.99USD",
-    "PRECIOUS BOOSTER PACK",
-    "October 23, 2026",
-    "5.99USD",
-    "Attack on Titan Vol.2",
-    "September 18, 2026",
-    "August 14, 2026",
-    "July 31, 2026",
-    "July 10, 2026",
-    "June 26, 2026",
-    "May 29, 2026",
-    "Tokyo Ghoul series",
-    "April 24, 2026",
-    "March 20, 2026",
-    "February 27, 2026",
-    "UNION ARENA Playmat & Action Point Cards Set",
-    "February 14, 2026",
-    "January 30, 2026",
-    "Sword Art Online Vol.2",
-    "Demon Slayer: Kimetsu no Yaiba Vol.2",
-    "December 12, 2025",
-    "November 28, 2025",
-    "October 31, 2025",
-    "UNION ARENA NEW CARD SELECTION",
-    "October 2025 onward",
-    "HUNTER X HUNTER Vol.2",
-    "September 26, 2025",
-    "UNION ARENA Official Card Sleeve",
-    "Fantasy Style",
-    "September 20, 2025",
-    "9.00USD",
-    "Sparking Style",
-    "Japanese Style",
-    "Cyber Style",
-    "CODE GEASS Lelouch of the Rebellion Vol.2",
-    "August 29, 2025",
-    "July 25, 2025",
-    "July 18, 2025",
-    "JUJUTSU KAISEN Vol.2",
-    "June 27, 2025",
-    "BLEACH: Thousand-Year Blood War Vol.2",
-    "May 30, 2025",
-    "May 2, 2025",
-    "April 25, 2025",
-    "March 7, 2025",
-    "February 28, 2025",
-    "January 24, 2025",
-    "January 17, 2025",
-    "December 13, 2024",
-    "November 22, 2024",
-    "October 4, 2024",
-    "September 27, 2024",
-    "Playmat & Half Storage Box set",
-    "September 14, 2024",
-    "9.00 USD",
-    "UNION ARENA English Ver.",
-    "Official Card Sleeve",
-    "Super pre-release Starter Deck",
-    "August 23, 2024",
     "COOKIES SETTINGS",
     "PRIVACY POLICY",
     "CONTACT US",
