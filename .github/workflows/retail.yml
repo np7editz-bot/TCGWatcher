@@ -2,7 +2,7 @@ name: retail
 
 on:
   schedule:
-    - cron: "15 */2 * * *"     # every 2 hours; ~40 lightweight requests per run
+    - cron: "23 * * * *"       # asked every hour: GitHub skips most scheduled runs (12 a day asked, ~4 came, Dec 2026)
   workflow_dispatch:
 
 concurrency:
