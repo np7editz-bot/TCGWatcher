@@ -178,7 +178,7 @@ def watch_page(source, text, state, day):
     new = [l for l in lines if l not in set(prev.get("lines", []))][:6]
     if not new:
         return None
-    game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters"}.get(source["game"], "Fusion World")
+    game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters", "solo": "Solo Leveling"}.get(source["game"], "Fusion World")
     hay = " ".join(new)
     head = ("🎟️ <b>{g} · loting/registratie-pagina gewijzigd</b>" if DRAWING.search(hay + source["url"])
             else "🏁 <b>{g} · eventpagina gewijzigd</b>" if EVENT.search(hay) else "👀 <b>{g} · pagina gewijzigd</b>").format(g=game)
@@ -302,7 +302,7 @@ def run(http=None, day=None, send=True):
                 continue
             if it.get("date") and (dt.date.fromisoformat(day) - dt.date.fromisoformat(it["date"][:10])).days > cfg.get("max_age_days", 14):
                 continue                         # a repaired/new source must not replay weeks of old articles
-            game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters"}.get(it["game"], "Fusion World")
+            game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters", "solo": "Solo Leveling"}.get(it["game"], "Fusion World")
             hay = it["title"] + " " + it["url"]
             drawing, event, cards = bool(DRAWING.search(hay)), bool(EVENT.search(hay)), bool(CARDLIST.search(hay))
             if event:
@@ -378,7 +378,7 @@ def run(http=None, day=None, send=True):
             if ck in sent_cal:
                 continue
             sent_cal[ck] = day
-            game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters"}.get(e.get("game"), "Fusion World")
+            game = {"naruto": "Naruto", "riftbound": "Riftbound", "dbs": "Masters", "solo": "Solo Leveling"}.get(e.get("game"), "Fusion World")
             msgs.append({"key": f"cal|{ck}", "kind": "news",
                          "text": f"⏰ <b>{game} · {'VANDAAG' if d == 0 else 'MORGEN'}{' ' + e['time'] if e.get('time') else ''}</b>\n{html.escape(e['title'])}",
                          "buttons": [[("Bekijk", e["url"])]] if e.get("url") else None})

@@ -195,7 +195,7 @@ def evaluate(day, latest, cfg):
     hist, sig = _load("sets.json", {}), _load("signals.json", [])
     buy = cfg.get("buy", {})
     thr = lambda gid: (buy.get("threshold_by_game") or {}).get(gid, buy.get("threshold", 0.8))   # noqa: E731
-    gname = {"dbfw": "Fusion World", "dbs": "Masters", "riftbound": "Riftbound", "naruto": "Naruto"}
+    gname = {"dbfw": "Fusion World", "dbs": "Masters", "riftbound": "Riftbound", "naruto": "Naruto", "solo": "Solo Leveling"}
     f = []
 
     oc = signal_outcomes(sig, hist, day)

@@ -69,7 +69,7 @@ def run(day, quality=None, send=True):
                     msgs.append(_m(f"new_group:{cat}:{k}", "new_group",
                                    f"🆕 <b>{g['short']} · nieuwe productlijn</b>\n<b>{grp.get('name')}</b> ({grp.get('abbreviation') or '—'})\n"
                                    f"Release {(grp.get('publishedOn') or '')[:10]} · nu in de TCGplayer-catalogus — pre-orders bij EU-shops openen meestal rond dit moment.",
-                                   buttons=[[("TCGplayer", f"https://www.tcgplayer.com/search/{ {'dbfw': 'dragon-ball-super-fusion-world', 'dbs': 'dragon-ball-super-ccg', 'riftbound': 'riftbound-league-of-legends-trading-card-game'}.get(gid, 'naruto-card-game')}/product?q={grp.get('name','').replace(' ', '%20')}"), ("Radar", SITE_URL)]]))
+                                   buttons=[[("TCGplayer", f"https://www.tcgplayer.com/search/{ {'dbfw': 'dragon-ball-super-fusion-world', 'dbs': 'dragon-ball-super-ccg', 'solo': 'union-arena', 'riftbound': 'riftbound-league-of-legends-trading-card-game'}.get(gid, 'naruto-card-game')}/product?q={grp.get('name','').replace(' ', '%20')}"), ("Radar", SITE_URL)]]))
 
     # 2b. new expansions on CardTrader (they list sets months ahead: Riftbound 'Legacy' for Jan 2027) — earliest 'what is coming'
     try:

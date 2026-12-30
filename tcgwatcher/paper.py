@@ -239,7 +239,7 @@ def report(day, latest=None, send=True):
         verdict = (f"Koopsignalen {box_pct:+.1f}% vs controlegroep {ctl_pct:+.1f}% → "
                    + ("de ratio voegt iets toe." if box_pct > ctl_pct + 2 else "geen aantoonbaar voordeel; drempel/EV-schatting herzien."))
         lines += ["", f"**Oordeel:** {verdict}"]; tg.append(verdict)
-    gname = {"dbfw": "Fusion World", "dbs": "Masters", "riftbound": "Riftbound", "naruto": "Naruto"}
+    gname = {"dbfw": "Fusion World", "dbs": "Masters", "riftbound": "Riftbound", "naruto": "Naruto", "solo": "Solo Leveling"}
     # per game: which kind works where (Riftbound boxes and DBS boxes behave differently)
     pg = {}
     for p, v, pnl, ev_now in rows:

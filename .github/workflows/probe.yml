@@ -22,6 +22,8 @@ jobs:
       - run: pip install -r requirements.txt
       - env:
           CARDTRADER_TOKEN: ${{ secrets.CARDTRADER_TOKEN }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python -m tcgwatcher probe --category ${{ inputs.category }} --slug ${{ inputs.slug }} --cm-name "${{ inputs.cm_name }}" --ct-name "${{ inputs.ct_name }}" --news ${{ inputs.news }}
       - run: |
           git config user.name "tcgwatcher-bot"; git config user.email "tcgwatcher-bot@users.noreply.github.com"

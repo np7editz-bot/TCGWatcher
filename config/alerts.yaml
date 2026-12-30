@@ -59,3 +59,20 @@ naruto_preorder:
   box: { good: 125, max: 150 }
   deck: { good: 22, max: 26 }
   double_pack: { good: 15, max: 19 }
+
+# Sets we want to own although Europe hardly sells them (boxwatch.py). Benchmark = TCGplayer market per edition.
+box_watch:
+  ue17bt:
+    game: solo
+    short: "Solo Leveling"
+    title: "Solo Leveling UE17BT · Engelse box"
+    category: 81
+    editions: { first: 660067, second: 709842 }     # TCGplayer products; the second edition lacks the serial-numbered AP card
+    cardtrader_expansion: ue17bt
+    queries: ["Union Arena Solo Leveling UE17BT booster box", "Union Arena Solo Leveling English display"]
+    good_pct: 1.10                  # ✅ up to 10% above the US market price
+    vat: 0.21
+    import_shipping_eur: 25         # shipping US → NL when you import one yourself (estimate)
+    handling_eur: 5
+    min_feedback_pct: 98
+    min_feedback_n: 50

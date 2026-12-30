@@ -25,7 +25,7 @@ PROMO = re.compile(r"\b(winner|finalist|champion(ship)?|tournament|promo|event p
 SAA_T = re.compile(r"(\bSAA\b|super\s*alt|god\s*rare|★★|\bV\.?3\b|super\s*parallel|special\s*alt)", re.I)
 AA_T = re.compile(r"(alt(ernate)?[\s-]*art|\bparallel\b|\bAA\b|\bV\.?2\b|★)", re.I)
 CLIP = 4.0
-CHASE = ("CHASE", "SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
+CHASE = ("S3", "S2", "S1", "CHASE", "SAA", "SCR_AA", "SCR", "SR_AA", "GDR", "SLR", "SPR",      # Dragon Ball
          "AA", "ON", "SIG", "ULT")                                   # Riftbound showcase layer (SPC left out: SP numbers are ambiguous on eBay)
 EU = {"AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
       "PL", "PT", "RO", "SK", "SI", "ES", "SE", "CH", "NO"}      # same set as cardtrader.EU: EU27 + CH/NO, GB excluded (import VAT)
@@ -53,18 +53,18 @@ class EbayClient:
         self.token = r.json()["access_token"]
         return self.token
 
-    def search(self, q, marketplace="EBAY_DE", limit=50, sleep=0.3):
+    def search(self, q, marketplace="EBAY_DE", limit=50, sleep=0.3, extra_filter=None):
         if not self.token:
             self.auth()
         r = self.s.get(f"{API}/buy/browse/v1/item_summary/search", timeout=40,
-                       params={"q": q, "limit": limit, "filter": "buyingOptions:{FIXED_PRICE}", "sort": "price"},
+                       params={"q": q, "limit": limit, "filter": "buyingOptions:{FIXED_PRICE}" + (f",{extra_filter}" if extra_filter else ""), "sort": "price"},
                        headers={"Authorization": f"Bearer {self.token}", "X-EBAY-C-MARKETPLACE-ID": marketplace,
                                 "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=NL,zip=5460"})
         self.calls += 1
         time.sleep(sleep)
         if r.status_code == 401:               # token expired mid-run
             self.auth()
-            return self.search(q, marketplace, limit, sleep)
+            return self.search(q, marketplace, limit, sleep, extra_filter)
         r.raise_for_status()
         return r.json().get("itemSummaries", []) or []
 
@@ -88,10 +88,25 @@ def _price_eur(item, fx_usd_eur):
     return None
 
 
+def ua_stars(title):
+    """Union Arena printings: SR, SR★, SR★★, SR★★★ (signed). Sellers write stars, asterisks, '2 star' or 'signed'."""
+    t = title or ""
+    if re.search(r"(\b3[\s-]*stars?\b|three[\s-]*star|triple[\s-]*star|signed|signature|autograph|\bauto\b)", t, re.I):
+        return 3
+    if re.search(r"(\b2[\s-]*stars?\b|two[\s-]*star|double[\s-]*star)", t, re.I):
+        return 2
+    m = re.search(r"([★☆*⭐]\s?){1,3}", t)
+    if m:
+        return min(3, len(re.findall(r"[★☆*⭐]", m.group(0))))
+    return 1 if re.search(r"(\b1[\s-]*star\b|one[\s-]*star|parallel|alt(ernate)?[\s-]*art)", t, re.I) else 0
+
+
 def variant_matches(title, variant, number=""):
     """Same number ≠ same card: base SCR, Alternate Art (★) and Super Alternate Art (★★) share a number.
     Masters (BT…) has a real 'God Rare' variant; in Fusion World sellers use 'God Rare' as a synonym for ★★.
     Riftbound (numbers like 027a/298): Showcase kinds are named in titles — alt art / overnumbered / signature / ultimate."""
+    if number.upper().startswith("SLG-"):
+        return ua_stars(title) == {"S3": 3, "S2": 2, "S1": 1}.get(variant, 0)
     if "/" in number:
         sig = bool(re.search(r"(signature|signed|\bsig\b)", title, re.I))
         on = bool(re.search(r"(over-?numbered|\bON\b)", title, re.I))
@@ -136,6 +151,8 @@ def parse_listing(item, number, fx_usd_eur, variant=""):
     if number.lower() not in title.lower():
         return None
     m = GRADE.search(title)
+    if number.upper().startswith("SLG-") and re.search(r"\b(UA|EX)\d{2}BT\b", title, re.I):
+        return None                                 # the Japanese set shares the card numbers (UE17BT = English)
     if not m or JP.search(title) or PROMO.search(title) or not variant_matches(title, variant, number):
         return None
     if ((item.get("itemLocation") or {}).get("country") or "").upper() == "JP":
@@ -296,7 +313,7 @@ def targets(latest, per_set=10, min_raw_eur=20):
     cfg = load_games()
     for gid, g in latest["games"].items():
         gc = cfg.get(gid, {})
-        if not gc.get("eu_sources", gid == "dbfw"):
+        if not (gc.get("eu_sources", gid == "dbfw") or gc.get("ebay_slabs")):
             continue
         recent = sorted((s for s in g.get("sets", [])), key=lambda s: s.get("published") or "", reverse=True)[: gc.get("ebay_sets") or 999]
         allowed = {s["code"] for s in recent} if g.get("sets") else None
@@ -309,7 +326,7 @@ def targets(latest, per_set=10, min_raw_eur=20):
           for c in cs[:per_set]:
             name = re.sub(r"\s*\(.*?\)|\s*-\s*(FB|SB|ST|BT)\d.*$|,.*$", "", c["name"]).split(" // ")[0].strip()
             sibl = [x for x in g.get("cards", []) if x["set"] == code and x["number"] == c["number"] and x["key"] != c["key"]]
-            out.append({"key": c["key"], "number": c["number"], "name": name, "set": code, "class": c["class"], "variant": c.get("variant", ""),
+            out.append({"key": c["key"], "number": c["number"].split("/")[-1] if gc.get("short_numbers") else c["number"], "name": name, "set": code, "class": c["class"], "variant": c.get("variant", ""),
                         "product_id": c.get("product_id"),
                         "sibling_images": [x["image"] for x in sibl if x.get("image")],
                         "raw_eur": round(((c.get("cm") or {}).get("avg30") or (c.get("cm") or {}).get("avg7") or (c.get("cm") or {}).get("trend")

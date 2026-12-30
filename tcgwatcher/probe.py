@@ -86,6 +86,35 @@ def detail(s, category, groups, name, ct_name):
     return out
 
 
+def boxwatch_check(out):
+    """Live eBay test of the box watch and the slab matching, no messages: what is found, and what the filters throw away."""
+    from .boxwatch import ebay_boxes, cardtrader_boxes, is_solo
+    from .config import load_alerts
+    from .cardtrader import CardTrader
+    from .ebay import EbayClient, parse_listing
+    acfg, c, res = load_alerts(), EbayClient(), {}
+    if not c.configured or not (out.get("detail") or {}).get("products"):
+        return {"skipped": True}
+    price = {p["id"]: max([x["marketPrice"] or 0 for x in p["prices"] or []] or [0]) for p in out["detail"]["products"]}
+    for name, cfg in (acfg.get("box_watch") or {}).items():
+        rate = 0.935
+        marks = {ed: {"market": round(price[i] * rate), "good": round(price[i] * rate * cfg["good_pct"]), "fair": round(price[i] * rate * (1 + cfg["vat"]) + cfg["import_shipping_eur"])}
+                 for ed, i in cfg["editions"].items() if price.get(i)}
+        try:
+            seen = [(i.get("title"), (i.get("price") or {}).get("value"), (i.get("price") or {}).get("currency"), (i.get("itemLocation") or {}).get("country"))
+                    for q in cfg["queries"] for i in c.search(q, "EBAY_DE", extra_filter="deliveryCountry:NL")]
+            boxes = ebay_boxes(c, cfg, rate, marks)
+            slabs = {}
+            for num, nm in (("SLG-1-022", "Sung Jinwoo"), ("SLG-1-021", "Sung Jinwoo"), ("SLG-1-058", "Cha Hae-in"), ("SLG-1-028", "Igris")):
+                items = c.search(f"{nm} {num} PSA", "EBAY_DE")
+                slabs[num] = {"titles": [(i.get("title"), (i.get("price") or {}).get("value")) for i in items][:15],
+                              "matched": {v or "base": [(p["title"], p["grade"], p["price"]) for p in (parse_listing(i, num, rate, v) for i in items) if p] for v in ("S3", "S2", "S1", "")}}
+            res[name] = {"marks": marks, "seen": seen[:60], "boxes": boxes, "slabs": slabs, "ct": cardtrader_boxes(CardTrader(), cfg, acfg.get("eu_landed") or {})}
+        except Exception as e:  # noqa: BLE001
+            res[name] = {"error": f"{type(e).__name__} {e}"[:200]}
+    return res
+
+
 def currencies():
     """Shopify shops quote in the visitor's currency; the Action runs in the US. What do we get, with and without a Dutch
     localization cookie?"""
@@ -181,6 +210,7 @@ def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
             out["detail"] = detail(s, category, groups, cm_name, ct_name or slug)
         except Exception as e:  # noqa: BLE001
             out["detail"] = {"error": f"{type(e).__name__} {e}"[:200]}
+    out["boxwatch"] = boxwatch_check(out)
     out["currency"] = currencies()
     # news pages: raw head so the item regex can be written from it
     out["news"] = {}
