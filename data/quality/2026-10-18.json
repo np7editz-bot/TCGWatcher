@@ -43,6 +43,16 @@
     }
    ],
    "status": "pending"
+  },
+  "solo": {
+   "findings": [
+    {
+     "code": "no_data_yet",
+     "level": "info",
+     "message": "category 81 not fetched yet"
+    }
+   ],
+   "status": "pending"
   }
  },
  "status": "ok"

@@ -45,6 +45,26 @@
    "priced": 1891,
    "products": 1940,
    "status": "warn"
+  },
+  "solo": {
+   "findings": [
+    {
+     "code": "duplicate_keys_minor",
+     "ids": [
+      "solo:UE17BT:UE17BT/SLG-1-015:",
+      "solo:UE17BT:UE17BT/SLG-1-030:",
+      "solo:UE17BT:UE17BT/SLG-1-043:",
+      "solo:UE17BT:UE17BT/SLG-1-045:",
+      "solo:UE17BT:UE17BT/SLG-1-055:"
+     ],
+     "level": "info",
+     "message": "5 non-hit keys occur more than once"
+    }
+   ],
+   "market_priced": 190,
+   "priced": 191,
+   "products": 194,
+   "status": "ok"
   }
  },
  "status": "warn"

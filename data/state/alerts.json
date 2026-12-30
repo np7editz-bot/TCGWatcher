@@ -945,6 +945,7 @@
  "drops": {
   "drop:riftbound:OGN:52": "2026-12-24"
  },
+ "last_message": "2026-12-29",
  "muted": [],
  "near": {
   "near:dbfw:FB11": {
@@ -978,7 +979,7 @@
   "SB02": 2.374,
   "ST01": 0.531
  },
- "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG|riftbound:duplicate_keys_minor:riftbound:VEN:T05 // T06:",
+ "quality_fp": "riftbound:duplicate_keys:riftbound:RAD:179*/167:SIG|riftbound:duplicate_keys_minor:riftbound:VEN:T05 // T06:|solo:duplicate_keys_minor:solo:UE17BT:UE17BT/SLG-1-015:,solo:UE17BT:UE17BT/SLG-1-030:,solo:UE17BT:UE17BT/SLG-1-043:,solo:UE17BT:UE17BT/SLG-1-045:,solo:UE17BT:UE17BT/SLG-1-055:",
  "seen_expansions": {
   "BE21": {
    "name": "Expansion Set: 5th Anniversary",
@@ -2304,6 +2305,20 @@
     "seen": "2026-12-22"
    }
   },
+  "81": {
+   "24511": {
+    "abbr": "UE17BT",
+    "name": "UE17BT: SOLO LEVELING",
+    "published": "2026-03-20",
+    "seen": "2026-12-29"
+   },
+   "24624": {
+    "abbr": "UE17BT_RE",
+    "name": "UE17BT: SOLO LEVELING Release Event Cards",
+    "published": "2026-03-20",
+    "seen": "2026-12-29"
+   }
+  },
   "89": {
    "24343": {
     "abbr": "PR",
@@ -2879,6 +2894,20 @@
    "712808": {
     "name": "Legacy - Booster Display Case",
     "seen": "2026-10-22"
+   }
+  },
+  "solo": {
+   "660066": {
+    "name": "SOLO LEVELING - Booster Pack (First Edition)",
+    "seen": "2026-12-29"
+   },
+   "660067": {
+    "name": "SOLO LEVELING - Booster Box (First Edition)",
+    "seen": "2026-12-29"
+   },
+   "660068": {
+    "name": "SOLO LEVELING - Booster Box Case (First Edition)",
+    "seen": "2026-12-29"
    }
   }
  },
