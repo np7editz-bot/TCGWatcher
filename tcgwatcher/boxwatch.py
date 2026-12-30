@@ -19,6 +19,7 @@ log = logging.getLogger("tcgwatcher.boxwatch")
 SITE_URL = "https://np7editz-bot.github.io/TCGWatcher/"
 JP = re.compile(r"(japan|\bjap\b|\bjpn?\b|\[j[ap]\]|giapponese|日本|korean|\bkor\b|chinese|\b(UA|EX)\d{2}BT\b)", re.I)
 NOT_BOX = re.compile(r"(\bcase\b(?!\s*fresh)|\blot\b|sleeved|single|empty|opened|playmat|\bdeck\b|break\b|\brip\b|topper|promo|\bx\s?[2-9]\b|\b[2-9]\s?x\b|acrylic|protector|ascended|epoch|kayou)", re.I)
+NEW_SET = re.compile(r"(\bvol(ume)?\.?\s*[2-9]\b|\bUEX\d{2}BT\b|\bUE(?!17)\d{2}BT\b)", re.I)      # a later Solo Leveling set, not UE17BT
 RANK = {"✅": 0, "🟠": 1, "⛔": 2}
 
 
@@ -35,6 +36,21 @@ def edition(title):
     if re.search(r"(\b1st\b|first|erste|eerste|\b1e?\s*ed)", t, re.I):
         return "first"
     return None
+
+
+def new_products(cfg, state, day):
+    """Sealed products that are new in the TCGplayer catalogue for our Solo Leveling groups: a third edition, a starter deck or a
+    second set is listed there months before release (the second edition was)."""
+    first, seen, out = "products" not in state, state.setdefault("products", {}), []
+    for g in store.read_json(store.groups_path(cfg["category"]), {"results": []})["results"]:
+        for p in (store.read_json(store.catalog_path(cfg["category"], g["groupId"])) or {}).get("results", []):
+            if any(e.get("name") == "Number" and e.get("value") for e in p.get("extendedData") or []) or str(p["productId"]) in seen:
+                continue
+            if first:
+                seen[str(p["productId"])] = day
+            else:
+                out.append({"id": str(p["productId"]), "name": p["name"], "set": g.get("name"), "date": (g.get("publishedOn") or "")[:10], "url": p.get("url"), "image": p.get("imageUrl")})
+    return out
 
 
 def benchmarks(cfg, day, rate):
@@ -77,7 +93,7 @@ def ebay_boxes(client, cfg, rate, marks):
         for it in client.search(q, mp, limit=100, extra_filter="deliveryCountry:NL"):
             t, loc = it.get("title") or "", ((it.get("itemLocation") or {}).get("country") or "").upper()
             s = it.get("seller") or {}
-            if (it.get("itemId") in seen or not is_solo(t) or not re.search(r"(box|display)", t, re.I) or NOT_BOX.search(t) or JP.search(t) or loc in ("JP", "KR", "CN", "HK")
+            if (it.get("itemId") in seen or not is_solo(t) or not re.search(r"(box|display)", t, re.I) or NOT_BOX.search(t) or NEW_SET.search(t) or JP.search(t) or loc in ("JP", "KR", "CN", "HK")
                     or not re.search(r"(UE17BT|engl)", t, re.I)):
                 continue
             if float(s.get("feedbackPercentage") or 0) < cfg["min_feedback_pct"] or int(s.get("feedbackScore") or 0) < cfg["min_feedback_n"]:
@@ -222,6 +238,14 @@ def run(day, send=True, ebay=None, ct=None, sender=None):
                 sent += 1
                 for ed, o, v in news:
                     st["boxes"][ed] = {"price": o["price"], "verdict": v[0], "day": day}
+        fresh_products = new_products(cfg, st, day)[:5]
+        if fresh_products:
+            txt = (f"🆕 <b>{cfg['short']} · nieuw product aangekondigd</b>\n" + "\n".join(f"• <b>{html.escape(p['name'])}</b>" for p in fresh_products)
+                   + f"\nSet: {html.escape(fresh_products[0]['set'] or '')}, release {fresh_products[0]['date']}\n"
+                   "<i>Staat nu in de TCGplayer-catalogus. Bij UE17BT verkocht Bandai zelf via Premium Bandai VS (pre-order en loting, dagen open): kijk daar nu.</i>")
+            if send and sender(txt, photo=fresh_products[0]["image"], buttons=[[("Premium Bandai VS", "https://p-bandai.com/us/"), ("TCGplayer", fresh_products[0]["url"] or SITE_URL)]]):
+                sent += 1
+                st["products"].update({p["id"]: day for p in fresh_products})
         # slabs: max 5 a day; a card/grade comes back only when at least 10% cheaper
         fresh = [s for s in slabs if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:5]
         if fresh:

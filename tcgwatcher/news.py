@@ -164,7 +164,9 @@ def watch_page(source, text, state, day):
     """Page watch: a registration/shop/landing page without an article list (Riot's drawing page said 'opens soon' for
     days, then opened). Visible text lines — filtered by `keywords` when given — are compared with the previous run;
     new lines become one message. The first run only learns."""
-    lines = _visible_lines(text)
+    lines = [re.sub(r"^\[Ended\]\s*", "", l) for l in _visible_lines(text)]      # '[Ended]' put in front of an old item is not news
+    if source.get("with_links"):               # a new product shows as a new link even when its visible title is not new
+        lines += list(dict.fromkeys(html.unescape(u) for u in re.findall(r'href="([^"#]+)"', text)))
     if source.get("with_previous"):            # a list that puts the shop's name on the line above its offer
         lines = [f"{a} {b}" for a, b in zip([""] + lines, lines)]
     kw = re.compile(source["keywords"], re.I) if source.get("keywords") else None
@@ -188,6 +190,36 @@ def watch_page(source, text, state, day):
     return {"key": f"watch|{source['id']}|{day}", "kind": "news",
             "text": f"{head}\n<b>{html.escape(source['name'])}</b>\nNieuw op de pagina:\n{body}\n<i>Snel kijken: registratievensters en drops zijn vaak kort.</i>",
             "buttons": [[("Bekijk", source["url"]), ("📊 Radar", SITE_URL)]]}
+
+
+def rss_watch(source, text, state, day):
+    """News search feed (RSS): articles about sales Bandai announces only on X or Premium Bandai, both closed to the tool.
+    Titles must match `keywords`, be at most 14 days old and not reported before. The first run only learns."""
+    kw, store_ = re.compile(source["keywords"], re.I), state.setdefault("rss", {})
+    first, seen = source["id"] not in store_, store_.setdefault(source["id"], {})
+    new = []
+    for it in re.findall(r"<item>(.*?)</item>", text, re.S):
+        g = lambda tag: (lambda m: html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else "")(re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", it, re.S))
+        title, link = g("title"), g("link")
+        try:
+            when = dt.datetime.strptime(g("pubDate")[5:16], "%d %b %Y").date()
+        except ValueError:
+            continue
+        key = re.sub(r"\W+", " ", title.lower()).strip()[:120]
+        if not kw.search(title) or key in seen or not link.startswith("http"):
+            continue
+        seen[key] = day
+        if not first and (dt.date.fromisoformat(day) - when).days <= 14:
+            new.append((title, link))
+    for k in [k for k, d in seen.items() if (dt.date.fromisoformat(day) - dt.date.fromisoformat(d)).days > 120]:
+        seen.pop(k)
+    if not new:
+        return None
+    new = new[:5]
+    head = "🎟️ <b>Solo Leveling · verkoop of loting in het nieuws</b>" if DRAWING.search(" ".join(t for t, _ in new)) else "📰 <b>Solo Leveling · nieuws over producten</b>"
+    return {"key": f"rss|{source['id']}|{day}", "kind": "news",
+            "text": head + "\n" + "\n".join("• " + html.escape(t) for t, _ in new) + "\n<i>Uit de media, niet van Bandai zelf. Controleer datum en regio (vaak alleen VS).</i>",
+            "buttons": [[(f"Lees {i}", u) for i, (_, u) in enumerate(new, 1)], [("Premium Bandai VS", "https://p-bandai.com/us/")]]}
 
 
 def parse_youtube(source, text, http=None):
@@ -270,6 +302,11 @@ def run(http=None, day=None, send=True):
             continue
         if src.get("parser") == "watch":
             m = watch_page(src, text, state, day)
+            if m:
+                msgs.append(m)
+            continue
+        if src.get("parser") == "rss":
+            m = rss_watch(src, text, state, day)
             if m:
                 msgs.append(m)
             continue

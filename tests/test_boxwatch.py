@@ -98,3 +98,40 @@ def test_only_solo_groups_are_fetched_and_classified():
     g = load_games()["solo"]
     assert re.search(g["only_groups"], "UE17BT: SOLO LEVELING") and not re.search(g["only_groups"], "UE26BT: GURREN LAGANN")
     assert classify(g, "Sung Jinwoo (022) (SR***)", "SR***") == "S3" and variant_of(g, "Sung Jinwoo (022) (SR**)") == "S2" and classify(g, "Iron (C*)", "C*") == "S1"
+
+
+def test_new_catalogue_product_once(monkeypatch):
+    prods = [{"productId": 1, "name": "Booster Box (First Edition)"}, {"productId": 9, "name": "Card", "extendedData": [{"name": "Number", "value": "SLG-1-001"}]}]
+    monkeypatch.setattr(boxwatch.store, "read_json", lambda p, d=None: {"results": [{"groupId": 5, "name": "UE17BT: SOLO LEVELING", "publishedOn": "2026-03-20"}]}
+                        if str(p).endswith("_groups.json") else {"results": prods})
+    st = {}
+    assert boxwatch.new_products(CFG, st, "d1") == [] and st["products"] == {"1": "d1"}
+    prods.append({"productId": 2, "name": "SOLO LEVELING Vol.2 - Booster Box"})
+    assert [p["name"] for p in boxwatch.new_products(CFG, st, "d2")] == ["SOLO LEVELING Vol.2 - Booster Box"]
+
+
+def test_second_set_is_not_judged_as_ue17bt(monkeypatch):
+    monkeypatch.setattr(boxwatch, "benchmarks", lambda *a: MARKS)
+    assert boxwatch.ebay_boxes(Ebay([_it("Union Arena Solo Leveling Vol.2 English booster box", 120)]), dict(CFG, queries=["q"], marketplaces=["EBAY_US"]), 0.935, MARKS) == []
+    t = {"kind": "new_listing", "status": "preorder", "retailer": "breakthecase", "title": "Union Arena Solo Leveling Vol.2 Display Englisch", "price": 99.0, "product_kind": "box",
+         "url": "https://x/p", "trusted": True}
+    assert "Nieuwe set" in retail.format_alerts([t], False, latest={"fx": {"usd_eur": 0.935}, "day": "d", "games": {}}, box_watch={"ue17bt": CFG})[0]["text"]
+
+
+def test_product_page_link_and_ended_prefix():
+    from tcgwatcher import news
+    src, s = {"id": "w", "game": "solo", "name": "n", "url": "u", "with_links": True, "keywords": "(solo leveling|slg)"}, {}
+    page = lambda x, e="": f'<div>{e}SOLO LEVELING Event</div><a href="/na/products/boosters/slg-1.php">x</a>{x}'
+    assert news.watch_page(src, page(""), s, "d1") is None and news.watch_page(src, page("", "[Ended]"), s, "d2") is None
+    assert "ex_slg.php" in news.watch_page(src, page('<a href="/na/products/boosters/ex_slg.php">SOLO LEVELING Event</a>'), s, "d3")["text"]
+
+
+def test_rss_reports_only_new_recent_sales():
+    from tcgwatcher import news
+    src = {"id": "r", "keywords": "solo leveling.*(lottery|vol)"}
+    it = lambda t, d: f"<item><title>{t}</title><link>https://n/x</link><pubDate>{d} 08:00:00 GMT</pubDate></item>"
+    old = it("Solo Leveling lottery opens", "Tue, 29 Dec 2026")
+    s = {}
+    assert news.rss_watch(src, old, s, "2026-12-30") is None
+    m = news.rss_watch(src, old + it("Solo Leveling Vol.2 lottery announced", "Wed, 30 Dec 2026") + it("Solo Leveling anime news", "Wed, 30 Dec 2026") + it("Solo Leveling lottery 2025", "Mon, 01 Dec 2025"), s, "2026-12-31")
+    assert "Vol.2" in m["text"] and "🎟️" in m["text"] and "2025" not in m["text"] and news.rss_watch(src, old, s, "2027-01-01") is None
