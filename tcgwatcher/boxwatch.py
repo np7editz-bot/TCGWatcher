@@ -177,10 +177,49 @@ def slab_offers(client, cfg, cards, rate):
     return sorted(best.values(), key=lambda x: x["ratio"])
 
 
-def _slab_line(s):
-    v = "⚠️ goedkoper dan een losse kaart: controleer foto, certificaatnummer en verkoper" if s["price"] < s["raw"] else "✅ goedkoper dan of gelijk aan zelf graden" if s["ratio"] <= 1.15 else "🟠 beperkte meerprijs" if s["ratio"] <= 1.6 else f"⛔ {s['ratio']:.1f}× zo duur als zelf graden"
-    return (f"<b>{html.escape(s['name'])} {({'S3': 'SR★★★', 'S2': 'SR★★', 'S1': '★'})[s['class']]}</b> {s['number']}\n"
-            f"{s['grader']} {s['grade']:g} <b>€{s['price']:.0f}</b> ({s['country']}) · los €{s['raw']:.0f} + graden = €{s['self']:.0f} · {v}")
+STARS = {"S3": "SR★★★", "S2": "SR★★", "S1": "★"}
+NOT_RAW = re.compile(r"(\bPSA\b|\bBGS\b|\bCGC\b|\bSGC\b|\bTAG\b|\bACE\b|graded|slab|\bset of\b|play\s?set|\bx\s?[2-9]\b|\b[2-9]\s?x\b|bundle|booster|\bbox\b|damaged|\bHP\b|\bLP\b|\bMP\b|played|choose|pick|complete)", re.I)
+
+
+def raw_offers(client, cfg, cards, slabs, rate):
+    """Ungraded copies worth grading yourself. Only cards with at least `min_top_n` PSA 10 offers, because without those nobody knows
+    what the graded card brings. net = (share_10 × cheapest PSA 10 + rest × PSA 9) × (1 − fee) − grading − landed raw price."""
+    from .ebay import EU, _price_eur, ua_stars
+    psa = {(s["key"], s["grade"]): s for s in slabs if s["grader"] == "PSA"}
+    out = []
+    for c in cards:
+        top = psa.get((c["key"], 10.0))
+        if c.get("class") not in STARS or not c.get("price") or not top or top["n"] < cfg["min_top_n"]:
+            continue
+        no, want, best = c["number"].split("-")[-1], {"S1": 1, "S2": 2, "S3": 3}[c["class"]], None
+        for mp in cfg["marketplaces"]:
+            for it in client.search(f"Union Arena Solo Leveling SLG-1-{no}", mp, limit=100, extra_filter="deliveryCountry:NL"):
+                t, loc, s = it.get("title") or "", ((it.get("itemLocation") or {}).get("country") or "").upper(), it.get("seller") or {}
+                n = CARD_NO.search(t)
+                if (not n or (n.group(1) or n.group(2)) != no or ua_stars(t) != want or not re.search(r"(solo\s*level|UE17BT)", t, re.I) or NOT_RAW.search(t) or NOT_SLAB.search(t)
+                        or JP.search(t) or loc in ("JP", "KR", "CN", "HK") or str(it.get("conditionId")) == "2750"):       # 2750 = graded
+                    continue
+                p = _price_eur(it, rate)
+                if not p or p < 0.5 * c["price"] * rate or float(s.get("feedbackPercentage") or 0) < cfg["min_feedback_pct"] or int(s.get("feedbackScore") or 0) < cfg["min_feedback_n"]:
+                    continue
+                price = landed(p, loc, cfg, EU)
+                if not best or price < best["price"]:
+                    best = {"price": price, "url": it.get("itemWebUrl"), "country": loc, "title": t}
+        if not best:
+            continue
+        nine = (psa.get((c["key"], 9.0)) or {}).get("price") or cfg["nine_vs_ten"] * top["price"]
+        nine = min(nine, top["price"])
+        net9, net10 = (round(x * (1 - cfg["fee_pct"] / 100) - cfg["grading_eur"] - best["price"]) for x in (nine, top["price"]))
+        net = round(cfg["share_10"] * net10 + (1 - cfg["share_10"]) * net9)
+        out.append({**best, "key": c["key"], "name": re.sub(r"\s*\(.*", "", c["name"]), "number": c["number"].split("/")[-1], "class": c["class"], "image": c.get("image"),
+                    "market": round(c["price"] * rate), "psa10": round(top["price"]), "n10": top["n"], "net": net, "net9": net9, "net10": net10})
+    return sorted([r for r in out if r["net"] >= cfg["min_net_eur"]], key=lambda r: -r["net"])
+
+
+def _raw_line(r):
+    return (f"<b>{html.escape(r['name'])} {STARS[r['class']]}</b> {r['number']}\n"
+            f"Los <b>€{r['price']:.0f}</b> ({r['country']}, marktprijs VS €{r['market']}) · PSA 10 vanaf €{r['psa10']} ({r['n10']}× te koop)\n"
+            f"PSA 10: {r['net10']:+d} · PSA 9: {r['net9']:+d} · verwacht gemiddeld <b>€{r['net']:+d}</b>")
 
 
 def _market(cat, day):
@@ -264,7 +303,7 @@ def run(day, send=True, ebay=None, ct=None, sender=None, today=None):
     for name, cfg in (acfg.get("box_watch") or {}).items():
         marks = benchmarks(cfg, day, rate)
         st = state.setdefault(name, {"boxes": {}, "slabs": {}})
-        offers, slabs = [], []
+        offers, slabs, raws = [], [], []
         ebay = ebay or EbayClient()
         ct = ct or CardTrader()
         try:
@@ -276,10 +315,14 @@ def run(day, send=True, ebay=None, ct=None, sender=None, today=None):
         except Exception as e:  # noqa: BLE001
             log.warning("%s slabs: %s", name, e)
         try:
+            raws = raw_offers(ebay, cfg, ((latest.get("games") or {}).get(cfg["game"]) or {}).get("cards") or [], slabs, rate) if slabs else []
+        except Exception as e:  # noqa: BLE001
+            log.warning("%s raw cards: %s", name, e)
+        try:
             offers += cardtrader_boxes(ct, cfg, acfg.get("eu_landed") or {}) if ct.token else []
         except Exception as e:  # noqa: BLE001
             log.warning("%s cardtrader: %s", name, e)
-        log.info("%s: benchmarks %s, %d box offers, %d slabs", name, marks, len(offers), len(slabs))
+        log.info("%s: benchmarks %s, %d box offers, %d slabs (prices only), %d raw cards worth grading", name, marks, len(offers), len(slabs), len(raws))
         if offers:
             going = going_rate(offers)
             marks = with_going(marks, going)
@@ -315,15 +358,17 @@ def run(day, send=True, ebay=None, ct=None, sender=None, today=None):
         if send and commit and (not txt or sender(txt, buttons=[[("📊 Radar", SITE_URL)]])):
             sent += bool(txt)
             st.update(commit)
-        # slabs: max 5 a day (this runs with every shop run); a card/grade comes back only when at least 10% cheaper
-        quota = cfg.get("slabs_per_day", 5) - (st.get("slab_count") or {}).get(today, 0)
-        fresh = [s for s in slabs if s["id"] not in st["slabs"] or s["price"] <= 0.9 * st["slabs"][s["id"]]][:max(0, quota)]
+        # ungraded cards worth grading (owner 2026-12-30: no slabs in the messages); max 5 a day, back only when ≥ 10% cheaper
+        said = st.setdefault("raws", {})
+        quota = cfg.get("raws_per_day", 5) - (st.get("raw_count") or {}).get(today, 0)
+        fresh = [r for r in raws if r["key"] not in said or r["price"] <= 0.9 * said[r["key"]]][:max(0, quota)]
         if fresh:
-            txt = f"🏆 <b>{cfg['short']} · slabs</b>\n\n" + "\n\n".join(_slab_line(s) for s in fresh) + f"\n\n<i>Prijs in NL incl. verzending en geschatte btw (geen invoerrechten). Graden gerekend op €{cfg['grading_eur']}, zonder zekerheid op een 10. Controleer taal en foto.</i>"
-            if send and sender(txt, photo=fresh[0]["image"], buttons=[[(f"🛒 {s['name'][:18]} {s['grader']} {s['grade']:g} €{s['price']:.0f}", s["url"])] for s in fresh]):
+            txt = (f"💎 <b>{cfg['short']} · losse kaarten om te laten graden</b>\n\n" + "\n\n".join(_raw_line(r) for r in fresh)
+                   + f"\n\n<i>Kaartprijs in NL incl. verzending en geschatte btw. Schatting: {cfg['share_10']:.0%} kans op PSA 10, graden €{cfg['grading_eur']}, 13% verkoopkosten. PSA 10-prijs is wat verkopers vragen, niet wat er betaald is. Vraag om scherpe foto's van hoeken en centrering.</i>")
+            if send and sender(txt, photo=fresh[0]["image"], buttons=[[(f"🛒 {r['name'][:18]} {r['number'][-3:]} €{r['price']:.0f}", r["url"])] for r in fresh] + [[("📊 Radar", SITE_URL)]]):
                 sent += 1
-                st["slabs"].update({s["id"]: s["price"] for s in fresh})
-                st["slab_count"] = {today: (st.get("slab_count") or {}).get(today, 0) + len(fresh)}
+                said.update({r["key"]: r["price"] for r in fresh})
+                st["raw_count"] = {today: (st.get("raw_count") or {}).get(today, 0) + len(fresh)}
     if send:
         store.write_json(path, state, compact=False)
     return {"messages": sent}

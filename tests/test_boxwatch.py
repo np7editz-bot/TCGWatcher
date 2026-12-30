@@ -65,8 +65,6 @@ def test_slabs_from_real_titles():
              _it("Solo Leveling Union Arena Sung Jinwoo SLG-1-022 PSA 10", 60), _it("Union Arena Solo Leveling Sung Jinwoo 022 SR** PSA 9", 1500)]
     out = boxwatch.slab_offers(Ebay(items), dict(CFG, slab_queries=["q"], marketplaces=["EBAY_US"]), CARDS, 0.935)
     assert [(s["number"], s["class"], s["grade"], s["price"], s["n"]) for s in out] == [("SLG-1-022", "S2", 9.0, 1702.02, 1), ("SLG-1-048", "S1", 10.0, 231.27, 2)]
-    assert "⚠️" in boxwatch._slab_line(dict(out[0], price=1200.0))        # graded for less than a loose copy: too good to be true?
-    assert "SR★★" in boxwatch._slab_line(out[0]) and "✅" not in boxwatch._slab_line(out[1])
 
 
 def test_page_shows_the_offers():
@@ -163,18 +161,33 @@ def test_market_overview_weekly_and_moves(monkeypatch):
     assert boxwatch.market_message(CFG, dict(st, **commit), "2026-12-30", 1.0) == (None, None)
 
 
-def test_slab_quota_counts_per_day_not_per_run(monkeypatch):
+def test_only_ungraded_cards_are_sent_with_a_daily_quota(monkeypatch):
     box, latest = {}, {"fx": {"usd_eur": 0.935}, "games": {}}
     monkeypatch.setattr(boxwatch.store, "read_json", lambda p, d=None: latest if str(p).endswith("latest.json") else box.get(str(p), d))
     monkeypatch.setattr(boxwatch.store, "write_json", lambda p, v, **k: box.__setitem__(str(p), v))
     monkeypatch.setattr(boxwatch, "benchmarks", lambda *a: MARKS)
     monkeypatch.setattr(boxwatch, "market_message", lambda *a: (None, None))
-    monkeypatch.setattr(boxwatch, "slab_offers", lambda *a: [{"id": f"c{i}", "price": 100.0, "name": "N", "class": "S1", "number": "1", "grader": "PSA", "grade": 10.0, "country": "US",
-                                                               "raw": 50, "self": 80, "ratio": 1.2, "url": "u", "image": None} for i in range(8)])
+    raws = [{"key": f"c{i}", "price": 40.0, "name": "N", "class": "S1", "number": "SLG-1-048", "country": "US", "market": 15, "psa10": 280, "n10": 4, "net": 70, "net9": 0, "net10": 170,
+             "url": "u", "image": None} for i in range(8)]
+    monkeypatch.setattr(boxwatch, "slab_offers", lambda *a: [{"id": "x", "key": "x", "grade": 10.0, "price": 50.0}])
+    monkeypatch.setattr(boxwatch, "raw_offers", lambda *a: raws)
     class CT: token = None
     sent = []
     go = lambda t: boxwatch.run("2026-12-30", ebay=Ebay([]), ct=CT(), sender=lambda x, **k: (sent.append(x), True)[1], today=t)["messages"]
     assert [go("2026-12-30"), go("2026-12-30"), go("2026-12-31"), go("2027-01-01")] == [1, 0, 1, 0]
+    assert "losse kaarten" in sent[0] and "slabs" not in sent[0]
+
+
+def test_raw_offers_skip_slabs_other_prints_and_thin_markets():
+    cards = CARDS
+    slab = lambda n, price=280.0, grade=10.0: {"key": CARDS[0]["key"], "grader": "PSA", "grade": grade, "price": price, "n": n}
+    items = [_it("Union Arena Solo Leveling Sung Jinwoo SLG-1-048 SR* PSA 10", 20), _it("Union Arena Solo Leveling Sung Jinwoo SLG-1-048 SR", 9),
+             _it("Union Arena Solo Leveling Sung Jinwoo SLG-1-049 SR*", 20), dict(_it("Solo Leveling Sung Jinwoo SLG-1-048 SR* Gem", 21), conditionId="2750"),
+             _it("Union Arena Solo Leveling Sung Jinwoo SLG-1-048 SR* NM", 30), _it("Union Arena Solo Leveling Sung Jinwoo SLG-1-048 SR* Japanese", 12)]
+    c = dict(CFG, marketplaces=["EBAY_US"])
+    out = boxwatch.raw_offers(Ebay(items), c, cards, [slab(4)], 0.935)
+    assert [(r["number"], r["price"]) for r in out] == [("SLG-1-048", 38.94)] and out[0]["net10"] == 175 and out[0]["net9"] == 4 and out[0]["net"] == 72
+    assert boxwatch.raw_offers(Ebay(items), c, cards, [slab(1)], 0.935) == [] and boxwatch.raw_offers(Ebay(items), c, cards, [slab(4, 90.0)], 0.935) == []
 
 
 def test_backfill_days_and_rows(tmp_path):

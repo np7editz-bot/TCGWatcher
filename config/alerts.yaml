@@ -79,5 +79,11 @@ box_watch:
     handling_eur: 5
     min_feedback_pct: 98
     min_feedback_n: 50
-    slabs_per_day: 5
+    # 💎 ungraded cards to grade yourself; slabs are only read as the price of the graded card and shown on the page
+    raws_per_day: 5
+    share_10: 0.40                  # same assumption as `grading.services.PSA`
+    nine_vs_ten: 0.30               # PSA 9 price when none is offered: seen 0.27-0.4 of a PSA 10 (Beru 75/~270, 2026-12-30)
+    fee_pct: 13
+    min_top_n: 2                    # fewer PSA 10 offers: no idea what it sells for
+    min_net_eur: 25
     movers: { min_usd: 40, card_pct: 20, box_pct: 10 }   # 📈 week change worth a message
