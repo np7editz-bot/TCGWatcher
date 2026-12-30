@@ -86,26 +86,21 @@ def detail(s, category, groups, name, ct_name):
     return out
 
 
-def boxwatch_check(out):
-    """Live eBay test of the box watch and the slab matching, no messages: what is found, and what the filters throw away."""
-    from .boxwatch import ebay_boxes, cardtrader_boxes, slab_offers
+def boxwatch_check():
+    """Live test of the box watch, no messages: boxes, slab prices and ungraded cards worth grading."""
+    from .boxwatch import benchmarks, ebay_boxes, slab_offers, raw_offers
+    from .build import LATEST
     from .config import load_alerts
-    from .cardtrader import CardTrader
     from .ebay import EbayClient
-    acfg, c, res = load_alerts(), EbayClient(), {}
-    if not c.configured or not (out.get("detail") or {}).get("products"):
+    latest, c, res = store.read_json(LATEST) or {}, EbayClient(), {}
+    if not c.configured:
         return {"skipped": True}
-    price = {p["id"]: max([x["marketPrice"] or 0 for x in p["prices"] or []] or [0]) for p in out["detail"]["products"]}
-    for name, cfg in (acfg.get("box_watch") or {}).items():
-        rate = 0.935
-        marks = {ed: {"market": round(price[i] * rate), "good": round(price[i] * rate * cfg["good_pct"]), "fair": round(price[i] * rate * (1 + cfg["vat"]) + cfg["import_shipping_eur"])}
-                 for ed, i in cfg["editions"].items() if price.get(i)}
-        cards = [{"key": f"solo:{p['number']}:{p['rarity']}", "number": p["number"], "name": p["name"], "price": price[p["id"]],
-                  "class": {"SR***": "S3", "SR**": "S2"}.get(p["rarity"], "S1" if str(p["rarity"]).endswith("*") else "SR")}
-                 for p in out["detail"]["products"] if p["number"] and p["group"] == "UE17BT" and "AP" not in str(p["rarity"])]
+    rate = latest["fx"]["usd_eur"]
+    for name, cfg in (load_alerts().get("box_watch") or {}).items():
         try:
-            res[name] = {"marks": marks, "boxes": ebay_boxes(c, cfg, rate, marks), "slabs": slab_offers(c, cfg, cards, rate),
-                         "ct": cardtrader_boxes(CardTrader(), cfg, acfg.get("eu_landed") or {}), "calls": c.calls}
+            marks, cards = benchmarks(cfg, latest["day"], rate), latest["games"][cfg["game"]]["cards"]
+            slabs = slab_offers(c, cfg, cards, rate)
+            res[name] = {"marks": marks, "boxes": ebay_boxes(c, cfg, rate, marks), "slabs": slabs, "raws": raw_offers(c, dict(cfg, min_net_eur=-9999), cards, slabs, rate), "calls": c.calls}
         except Exception as e:  # noqa: BLE001
             res[name] = {"error": f"{type(e).__name__} {e}"[:200]}
     return res
@@ -206,7 +201,7 @@ def run(category, slug, cm_name=None, news_urls=(), ct_name=None):
             out["detail"] = detail(s, category, groups, cm_name, ct_name or slug)
         except Exception as e:  # noqa: BLE001
             out["detail"] = {"error": f"{type(e).__name__} {e}"[:200]}
-    out["boxwatch"] = boxwatch_check(out)
+    out["boxwatch"] = boxwatch_check()
     out["currency"] = currencies()
     # news pages: raw head so the item regex can be written from it
     out["news"] = {}
