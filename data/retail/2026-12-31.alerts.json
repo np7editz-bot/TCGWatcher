@@ -1,5 +1,59 @@
 {
  "day": "2026-12-31",
  "messages": [],
- "transitions": []
+ "transitions": [
+  {
+   "first_seen": "2026-10-19T08:00:42Z",
+   "kind": "in_stock->sold_out",
+   "old_price": 4.99,
+   "price": 4.99,
+   "price_obs": 280,
+   "product_kind": "pack",
+   "retailer": "fantasiacards",
+   "seen": "2026-12-31T19:07:53Z",
+   "status": "sold_out",
+   "title": "Dragon Ball Super Card Game - Fusion World - FB04 - Ultra Limit - Booster [ENG]",
+   "trusted": true,
+   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-fusion-world-ultra-limit-fb04-eng"
+  },
+  {
+   "first_seen": "2026-12-31T19:07:53Z",
+   "kind": "new_listing",
+   "price": 70.0,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-31T19:07:53Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Fusion World Energy Marker Son Goku E01-01 Alternate Art PSA 9 Mint - Englisch (EN)",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-fusion-world-energy-marker-son-goku-e01-01-alternate-art-psa-9-mint-englisch-en"
+  },
+  {
+   "first_seen": "2026-12-31T19:07:53Z",
+   "kind": "new_listing",
+   "price": 200.0,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-31T19:07:53Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Fusion World Energy Marker Son Goku E01-05 Alternate Art PSA 10 Gem Mint - Englisch (EN)",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-fusion-world-energy-marker-son-goku-e01-05-alternate-art-psa-10-gem-mint-englisch-en"
+  },
+  {
+   "first_seen": "2026-12-31T19:07:53Z",
+   "kind": "new_listing",
+   "price": 200.0,
+   "price_obs": 1,
+   "product_kind": "other",
+   "retailer": "breakthecase",
+   "seen": "2026-12-31T19:07:53Z",
+   "status": "in_stock",
+   "title": "Dragon Ball Super Fusion World Energy Marker Vegeta E01-02 Alternate Art PSA 10 Gem Mint - Englisch (EN)",
+   "trusted": true,
+   "url": "https://www.breakthecase.de/products/dragon-ball-super-fusion-world-energy-marker-vegeta-e01-02-alternate-art-psa-10-gem-mint-englisch-en"
+  }
+ ]
 }
