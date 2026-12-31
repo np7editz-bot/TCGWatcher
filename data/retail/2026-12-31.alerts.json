@@ -1,20 +1,5 @@
 {
  "day": "2026-12-31",
  "messages": [],
- "transitions": [
-  {
-   "first_seen": "2026-10-19T08:00:42Z",
-   "kind": "in_stock->sold_out",
-   "old_price": 29.99,
-   "price": 29.99,
-   "price_obs": 277,
-   "product_kind": "pack",
-   "retailer": "fantasiacards",
-   "seen": "2026-12-31T02:01:19Z",
-   "status": "sold_out",
-   "title": "Dragon Ball Super Card Game - Masters - Critical Blow - Premium Pack [ENG]",
-   "trusted": true,
-   "url": "https://fantasiacards.de/products/dragon-ball-super-card-game-masters-critical-blow-premium-pack-eng"
-  }
- ]
+ "transitions": []
 }
