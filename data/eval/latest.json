@@ -1,5 +1,5 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "findings": [
   {
    "area": "signalen",
@@ -24,12 +24,12 @@
   {
    "area": "young",
    "level": "little",
-   "text": "EV van nieuwe sets: week 1 → week 5 mediaan -33% (n=1) — te weinig data"
+   "text": "EV van nieuwe sets: week 1 → week 5 mediaan -34% (n=1) — te weinig data"
   },
   {
    "area": "slabs",
    "level": "ok",
-   "text": "29/65 slab-kansen zijn 30 d na melding nog rendabel"
+   "text": "29/67 slab-kansen zijn 30 d na melding nog rendabel"
   },
   {
    "area": "data",
@@ -44,7 +44,7 @@
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: briefing 2, buy 7, drop 1, near 6, new_group 11, new_sealed 6, slab 9"
+   "text": "berichten 30 d: briefing 2, buy 7, drop 1, near 6, new_group 11, new_sealed 6, slab 8"
   }
  ],
  "samples": {
