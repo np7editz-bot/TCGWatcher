@@ -9,13 +9,7 @@
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|0": "2026-12-25",
   "2026-12-25|BT32 Chromatic Ascension uit de young-periode — eerste echte KOOP-check|1": "2026-12-24"
  },
- "health": {
-  "yt_naruto": {
-   "error": "no items parsed (page layout changed?)",
-   "fails": 1,
-   "since": "2027-01-01T07:46:31Z"
-  }
- },
+ "health": {},
  "rss": {
   "rss_solo_sales": {
    "complete union arena english release schedule joseph writer anderson": "2026-12-30",
@@ -23,6 +17,7 @@
    "solo leveling union arena guide booster packs starter decks outlook respawn outlook respawn": "2026-12-30",
    "union arena bleach vol 3 release date solo leveling reprint card restrictions and new english producer joseph writer and": "2026-12-30",
    "union arena booster pack mushoku tensei jobless reincarnation pack snkrdunk": "2026-12-30",
+   "union arena booster pack the 100 girlfriends who really really really really really love you box snkrdunk": "2027-01-01",
    "union arena every bleach vol 3 deck ranked joseph writer anderson": "2026-12-30",
    "union arena one punch man vol 2 arknights confirmed shadow army gets a restriction joseph writer anderson": "2026-12-30",
    "union arena second edition solo leveling booster boxes ditch serialized cards joseph writer anderson": "2026-12-30",
@@ -1612,7 +1607,9 @@
   },
   "watch_naruto_shops": {
    "day": "2027-01-01",
-   "lines": []
+   "lines": [
+    "Team-Samuringer (Germany, Eschweiler): Starter Deck Gaara (ST-03) · €24.99 · pre-order · pay on the site"
+   ]
   },
   "watch_rb_registration": {
    "day": "2027-01-01",
