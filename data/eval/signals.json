@@ -808,5 +808,13 @@
   "net": 162.67,
   "raw": 100,
   "ref": "dbfw:SB01:SB01-025:AA"
+ },
+ {
+  "day": "2026-12-31",
+  "gid": "dbfw",
+  "kind": "slab",
+  "net": 321.8,
+  "raw": 145.05,
+  "ref": "dbfw:SB02:SB02-033:GOLD"
  }
 ]
