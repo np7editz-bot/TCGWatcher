@@ -58,7 +58,7 @@
     {
      "country": "US",
      "edition": "second",
-     "note": "verkoper nikevault (100.0%, 1283) · incl. geschatte 21% btw",
+     "note": "verkoper nikevault (100.0%, 1284) · incl. geschatte 21% btw",
      "price": 231.0,
      "source": "eBay",
      "title": "Solo Leveling Booster Box Second Edition Union Arena UE17BT English - FREE SHIP",
@@ -76,7 +76,7 @@
     {
      "country": "US",
      "edition": null,
-     "note": "verkoper momiji-k (100.0%, 3047) · incl. geschatte 21% btw",
+     "note": "verkoper momiji-k (100.0%, 3117) · incl. geschatte 21% btw",
      "price": 238.93,
      "source": "eBay",
      "title": "Union Arena Solo Leveling Re-Print Booster Box English *New/Sealed*",
@@ -481,6 +481,14 @@
     "n": 30
    },
    "2026-12-31": {
+    "going": {
+     "first": 393,
+     "second": 227
+    },
+    "low": 210.53,
+    "n": 28
+   },
+   "2027-01-01": {
     "going": {
      "first": 393,
      "second": 227
