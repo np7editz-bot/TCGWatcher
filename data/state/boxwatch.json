@@ -85,15 +85,6 @@
     {
      "country": "US",
      "edition": "second",
-     "note": "verkoper xi_627 (100.0%, 199) · incl. geschatte 21% btw",
-     "price": 251.92,
-     "source": "eBay",
-     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
-     "url": "https://www.ebay.com/itm/237225812491?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item373bc2a20b:g:ipcAAeSwSbxrEdxB"
-    },
-    {
-     "country": "US",
-     "edition": "second",
      "note": "verkoper philspaperco (100.0%, 1360) · incl. geschatte 21% btw",
      "price": 264.59,
      "source": "eBay",
@@ -108,6 +99,15 @@
      "source": "eBay",
      "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
      "url": "https://www.ebay.com/itm/940138590038?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=itemdae4a06f56:g:~6kAAeSw68VrD6yy"
+    },
+    {
+     "country": "US",
+     "edition": "second",
+     "note": "verkoper wenlz999 (100.0%, 2891) · incl. geschatte 21% btw",
+     "price": 273.69,
+     "source": "eBay",
+     "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT New & Sealed",
+     "url": "https://www.ebay.com/itm/128182066870?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1dd83f1eb6:g:eVAAAeSw8Ztq79i6"
     }
    ],
    "day": "2026-12-31",
@@ -460,7 +460,7 @@
      "second": 227
     },
     "low": 210.76,
-    "n": 28
+    "n": 27
    }
   }
  }
