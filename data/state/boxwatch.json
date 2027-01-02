@@ -76,7 +76,7 @@
     {
      "country": "US",
      "edition": null,
-     "note": "verkoper momiji-k (100.0%, 3123) · incl. geschatte 21% btw",
+     "note": "verkoper momiji-k (100.0%, 3124) · incl. geschatte 21% btw",
      "price": 239.2,
      "source": "eBay",
      "title": "Union Arena Solo Leveling Re-Print Booster Box English *New/Sealed*",
@@ -283,6 +283,23 @@
      "url": "https://www.ebay.com/itm/117585558546?_skw=Union+Arena+Solo+Leveling+PSA+9&hash=item1b60a53c12:g:4u4AAeSwEqVrMuS0"
     },
     {
+     "class": "S2",
+     "country": "US",
+     "grade": 10.0,
+     "grader": "PSA",
+     "id": "solo:UE17BT:UE17BT/SLG-1-021:S2@PSA10",
+     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680860_200w.jpg",
+     "key": "solo:UE17BT:UE17BT/SLG-1-021:S2",
+     "n": 1,
+     "name": "Sung Jinwoo",
+     "number": "SLG-1-021",
+     "price": 2424.89,
+     "ratio": 3.56,
+     "raw": 651.19,
+     "self": 681.19,
+     "url": "https://www.ebay.com/itm/920243950413?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=itemd642d0534d:g:GcQAAeSwzsVrHAZE"
+    },
+    {
      "class": "S1",
      "country": "US",
      "grade": 10.0,
@@ -315,23 +332,6 @@
      "raw": 4.87,
      "self": 34.87,
      "url": "https://www.ebay.com/itm/307354509844?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item478fc1a214:g:SOEAAeSwMSNrMF7R"
-    },
-    {
-     "class": "S2",
-     "country": "US",
-     "grade": 10.0,
-     "grader": "PSA",
-     "id": "solo:UE17BT:UE17BT/SLG-1-021:S2@PSA10",
-     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680860_200w.jpg",
-     "key": "solo:UE17BT:UE17BT/SLG-1-021:S2",
-     "n": 1,
-     "name": "Sung Jinwoo",
-     "number": "SLG-1-021",
-     "price": 2833.74,
-     "ratio": 4.16,
-     "raw": 651.19,
-     "self": 681.19,
-     "url": "https://www.ebay.com/itm/920243950413?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=itemd642d0534d:g:GcQAAeSwzsVrHAZE"
     },
     {
      "class": "S1",
