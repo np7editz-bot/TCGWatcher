@@ -31,7 +31,7 @@
     {
      "country": "US",
      "edition": "second",
-     "note": "verkoper diwu2014 (100.0%, 94) · incl. geschatte 21% btw",
+     "note": "verkoper diwu2014 (100.0%, 92) · incl. geschatte 21% btw",
      "price": 219.76,
      "source": "eBay",
      "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT Booster Box SEALED",
@@ -85,7 +85,7 @@
     {
      "country": "US",
      "edition": "second",
-     "note": "verkoper philspaperco (100.0%, 1360) · incl. geschatte 21% btw",
+     "note": "verkoper philspaperco (100.0%, 1356) · incl. geschatte 21% btw",
      "price": 264.59,
      "source": "eBay",
      "title": "Brand New Sealed Union Arena Solo Leveling Booster Box UE17BT 2nd Edition ENG",
@@ -94,7 +94,7 @@
     {
      "country": "US",
      "edition": "second",
-     "note": "verkoper good_luck_buys (100.0%, 797) · incl. geschatte 21% btw",
+     "note": "verkoper good_luck_buys (100.0%, 773) · incl. geschatte 21% btw",
      "price": 266.49,
      "source": "eBay",
      "title": "Union Arena Solo Leveling Booster Box Second Edition UE17BT 16 Packs SEALED",
@@ -110,7 +110,7 @@
      "url": "https://www.ebay.com/itm/128182066870?_skw=Union+Arena+Solo+Leveling+UE17BT+booster+box&hash=item1dd83f1eb6:g:eVAAAeSw8Ztq79i6"
     }
    ],
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "slabs": [
     {
      "class": "S3",
@@ -210,8 +210,8 @@
      "number": "SLG-1-031",
      "price": 123.59,
      "ratio": 2.33,
-     "raw": 23.08,
-     "self": 53.08,
+     "raw": 23.14,
+     "self": 53.14,
      "url": "https://www.ebay.com/itm/287594764796?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbd9fc:g:HYUAAeSwx6lqrW-3"
     },
     {
@@ -227,8 +227,8 @@
      "number": "SLG-1-029",
      "price": 123.59,
      "ratio": 2.38,
-     "raw": 21.99,
-     "self": 51.99,
+     "raw": 21.98,
+     "self": 51.98,
      "url": "https://www.ebay.com/itm/287594764836?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda24:g:eN0AAeSw2uxqrW-n"
     },
     {
@@ -244,8 +244,8 @@
      "number": "SLG-1-011",
      "price": 146.96,
      "ratio": 3.26,
-     "raw": 15.03,
-     "self": 45.03,
+     "raw": 15.07,
+     "self": 45.07,
      "url": "https://www.ebay.com/itm/287594764807?_skw=Union+Arena+Solo+Leveling+BGS&hash=item42f5fbda07:g:oq4AAeSwDG9qrW-2"
     },
     {
@@ -294,9 +294,9 @@
      "name": "Tank",
      "number": "SLG-1-032",
      "price": 233.63,
-     "ratio": 3.76,
-     "raw": 32.1,
-     "self": 62.1,
+     "ratio": 3.78,
+     "raw": 31.86,
+     "self": 61.86,
      "url": "https://www.ebay.com/itm/198679354095?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item2e42365aef:g:pHAAAeSw8NZqve4W"
     },
     {
@@ -346,8 +346,8 @@
      "number": "SLG-1-031",
      "price": 271.44,
      "ratio": 5.11,
-     "raw": 23.08,
-     "self": 53.08,
+     "raw": 23.14,
+     "self": 53.14,
      "url": "https://www.ebay.com/itm/128253248715?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item1ddc7d44cb:g:s5IAAeSwyIlrIa2x"
     },
     {
@@ -363,8 +363,8 @@
      "number": "SLG-1-029",
      "price": 283.46,
      "ratio": 5.45,
-     "raw": 21.99,
-     "self": 51.99,
+     "raw": 21.98,
+     "self": 51.98,
      "url": "https://www.ebay.com/itm/407418401211?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item5edc0771bb:g:M9kAAeSwtPFrF1ut"
     },
     {
@@ -379,9 +379,9 @@
      "name": "Sung Jinwoo",
      "number": "SLG-1-048",
      "price": 283.7,
-     "ratio": 6.28,
-     "raw": 15.16,
-     "self": 45.16,
+     "ratio": 6.26,
+     "raw": 15.3,
+     "self": 45.3,
      "url": "https://www.ebay.com/itm/147518914186?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item2258cffe8a:g:vuwAAeSwrj5qh8e~"
     },
     {
@@ -397,13 +397,17 @@
      "number": "SLG-1-011",
      "price": 289.29,
      "ratio": 6.42,
-     "raw": 15.03,
-     "self": 45.03,
+     "raw": 15.07,
+     "self": 45.07,
      "url": "https://www.ebay.com/itm/377739437286?_skw=Union+Arena+Solo+Leveling+PSA+10&hash=item57f30664e6:g:jasAAeSwUxZrIwlv"
     }
    ]
   },
-  "market_day": "2026-12-31",
+  "market_day": "2027-01-01",
+  "moved": {
+   "681946": "2027-01-01",
+   "709842": "2027-01-01"
+  },
   "overview_day": "2026-12-29",
   "products": {
    "660066": "2026-12-29",
@@ -455,6 +459,14 @@
     "n": 28
    },
    "2027-01-01": {
+    "going": {
+     "first": 393,
+     "second": 227
+    },
+    "low": 210.76,
+    "n": 27
+   },
+   "2027-01-02": {
     "going": {
      "first": 393,
      "second": 227

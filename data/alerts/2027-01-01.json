@@ -1,0 +1,99 @@
+{
+ "alerts": [
+  {
+   "at": "2027-01-02T02:16:31Z",
+   "buttons": [
+    [
+     [
+      "🛒 €124 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/363127"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "drop:riftbound:UNL",
+   "kind": "drop",
+   "photo": null,
+   "text": "📉 <b>GOEDKOPER · Riftbound · UNL Unleashed</b>\n€146 → <b>€124</b> (-15% in 7 dagen) bij CardTrader Zero\nRatio nu <b>0.84</b> (drempel 0.9) · KOOP vanaf €116"
+  },
+  {
+   "album": [
+    [
+     "https://tcgplayer-cdn.tcgplayer.com/product/670293_in_1000x1000.jpg",
+     "<b>#1 · SS Rose Goku Black BT29-150 SCR</b> · Masters BT29\nraw €135 → netto €110"
+    ]
+   ],
+   "at": "2027-01-02T02:16:31Z",
+   "buttons": [
+    [
+     [
+      "🛒 #1 €135 · Cardmarket",
+      "https://www.cardmarket.com/en/DragonBallSuper/Products/Singles/Fearsome-Rivals/SS-Ros-Goku-Black-Justice-Enforcer?language=1"
+     ]
+    ],
+    [
+     [
+      "📊 Alle slabs",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "slab_new:2027-01-01",
+   "kind": "slab",
+   "photo": "https://tcgplayer-cdn.tcgplayer.com/product/670293_in_1000x1000.jpg",
+   "text": "🏆 <b>1 nieuwe slab-kansen · Masters</b>\n\n<b>#1 · SS Rose Goku Black BT29-150 SCR</b> · Masters BT29\nraw <b>€135</b> (Cardmarket) → PSA 10 €409 (3 listings) · netto <b>€110</b>\n\n<i>Raw all-in naar NL; netto na grading en fees, aanname 40% PSA 10, vraagprijzen als proxy. Eerder gemelde (73) staan op de radar met 📨.</i>"
+  },
+  {
+   "at": "2027-01-02T02:16:31Z",
+   "buttons": [
+    [
+     [
+      "🛒 €177 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/330791"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:riftbound:OGN",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Riftbound · OGN Origins</b>\nRatio <b>0.86</b> (drempel 0.9) · nu €177 bij CardTrader Zero\n→ <b>KOOP vanaf €169</b> (hits €152 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  },
+  {
+   "at": "2027-01-02T02:16:31Z",
+   "buttons": [
+    [
+     [
+      "🛒 €124 · CardTrader Zero",
+      "https://www.cardtrader.com/cards/363127"
+     ]
+    ],
+    [
+     [
+      "📊 Radar",
+      "https://np7editz-bot.github.io/TCGWatcher/"
+     ]
+    ]
+   ],
+   "delivered": true,
+   "key": "near:riftbound:UNL",
+   "kind": "near",
+   "photo": null,
+   "text": "👀 <b>BIJNA KOOP · Riftbound · UNL Unleashed</b>\nRatio <b>0.84</b> (drempel 0.9) · nu €124 bij CardTrader Zero\n→ <b>KOOP vanaf €116</b> (hits €104 per box)\n<i>Je krijgt een 🎯/🟢 zodra de prijs daaronder zakt.</i>"
+  }
+ ],
+ "day": "2027-01-01"
+}

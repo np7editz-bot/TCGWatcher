@@ -39,16 +39,16 @@
   {
    "area": "data",
    "level": "ok",
-   "text": "nachtruns met data: 29/30 dagen (laatste week 6/7)"
+   "text": "nachtruns met data: 30/30 dagen (laatste week 7/7)"
   },
   {
    "area": "berichten",
    "level": "info",
-   "text": "berichten 30 d: briefing 2, buy 6, drop 1, near 6, new_group 10, new_sealed 3, slab 9"
+   "text": "berichten 30 d: briefing 2, buy 6, drop 2, near 8, new_group 10, new_sealed 3, slab 10"
   }
  ],
  "samples": {
   "sets": 35,
-  "signals": 98
+  "signals": 102
  }
 }

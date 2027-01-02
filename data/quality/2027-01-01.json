@@ -1,0 +1,71 @@
+{
+ "day": "2027-01-01",
+ "games": {
+  "dbfw": {
+   "findings": [],
+   "market_priced": 4519,
+   "priced": 4737,
+   "products": 4823,
+   "status": "ok"
+  },
+  "dbs": {
+   "findings": [],
+   "market_priced": 9894,
+   "priced": 11700,
+   "products": 12238,
+   "status": "ok"
+  },
+  "naruto": {
+   "findings": [],
+   "market_priced": 3,
+   "priced": 4,
+   "products": 15,
+   "status": "ok"
+  },
+  "riftbound": {
+   "findings": [
+    {
+     "code": "duplicate_keys",
+     "ids": [
+      "riftbound:RAD:179*/167:SIG"
+     ],
+     "level": "warn",
+     "message": "1 hit-card keys occur more than once"
+    },
+    {
+     "code": "duplicate_keys_minor",
+     "ids": [
+      "riftbound:VEN:T05 // T06:"
+     ],
+     "level": "info",
+     "message": "1 non-hit keys occur more than once"
+    }
+   ],
+   "market_priced": 1869,
+   "priced": 1893,
+   "products": 1944,
+   "status": "warn"
+  },
+  "solo": {
+   "findings": [
+    {
+     "code": "duplicate_keys_minor",
+     "ids": [
+      "solo:UE17BT:UE17BT/SLG-1-015:",
+      "solo:UE17BT:UE17BT/SLG-1-030:",
+      "solo:UE17BT:UE17BT/SLG-1-043:",
+      "solo:UE17BT:UE17BT/SLG-1-045:",
+      "solo:UE17BT:UE17BT/SLG-1-055:"
+     ],
+     "level": "info",
+     "message": "5 non-hit keys occur more than once"
+    }
+   ],
+   "market_priced": 190,
+   "priced": 191,
+   "products": 194,
+   "status": "ok"
+  }
+ },
+ "status": "warn"
+}

@@ -816,5 +816,43 @@
   "net": 321.8,
   "raw": 145.05,
   "ref": "dbfw:SB02:SB02-033:GOLD"
+ },
+ {
+  "day": "2027-01-01",
+  "ev": 104.5,
+  "gid": "riftbound",
+  "kind": "drop",
+  "price": 123.64,
+  "ratio": 0.845,
+  "ref": "UNL",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2027-01-01",
+  "gid": "dbs",
+  "kind": "slab",
+  "net": 110.46,
+  "raw": 135,
+  "ref": "dbs:BT29:BT29-150:"
+ },
+ {
+  "day": "2027-01-01",
+  "ev": 151.83,
+  "gid": "riftbound",
+  "kind": "near",
+  "price": 176.58,
+  "ratio": 0.86,
+  "ref": "OGN",
+  "source": "CardTrader Zero"
+ },
+ {
+  "day": "2027-01-01",
+  "ev": 104.5,
+  "gid": "riftbound",
+  "kind": "near",
+  "price": 123.64,
+  "ratio": 0.845,
+  "ref": "UNL",
+  "source": "CardTrader Zero"
  }
 ]
